@@ -12,6 +12,8 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  for(const width of [1440,390,320].filter(w=>!process.env.TEST_WIDTH||w===Number(process.env.TEST_WIDTH))){
  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
+ // Matrix tests must never send actual email, including against production.
+ await page.route('**/api/inquiry',route=>route.fulfill({status:202,contentType:'application/json',body:JSON.stringify({ok:true})}));
  await page.goto(origin+'/kalkulator');
  await page.locator('#summary-price').filter({hasText:'netto'}).waitFor();
  if(await page.locator('#pf-consent-reject').isVisible())await page.locator('#pf-consent-reject').click();
@@ -77,8 +79,8 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  await page.locator('#summary-price').filter({hasText:'netto'}).waitFor();
  assert.equal(await page.locator('[name=height]').inputValue(),'180');assert.equal(await page.locator('[name=length]').inputValue(),'25');
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow');
- // Native validation must block preparation; a valid form prepares mail only.
- await page.evaluate(()=>{window.inquiries=0;document.addEventListener('profence:inquiry-prepared',()=>window.inquiries++);});
+ // Native validation blocks submission; valid forms emit success after a mocked 202.
+ await page.evaluate(()=>{window.inquiries=0;document.addEventListener('profence:inquiry-submitted',()=>window.inquiries++);});
  const submit=page.locator('button[type=submit]');
  await submit.click();assert.equal(await page.evaluate(()=>window.inquiries),0);
  await fill('email','invalid');await submit.click();assert.equal(await page.evaluate(()=>window.inquiries),0);
@@ -86,9 +88,9 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  await fill('postal','00-001');
  await page.locator('#calc-files').setInputFiles({name:'test-plan.pdf',mimeType:'application/pdf',buffer:Buffer.from('%PDF-1.4 test fixture')});
  assert.equal(await page.locator('#calc-file-list').innerText(),'test-plan.pdf');
- await submit.click();await page.locator('#calc-status').waitFor({state:'visible'});
+ await submit.click();await page.waitForFunction(()=>window.inquiries===1);
  assert.equal(await page.evaluate(()=>window.inquiries),1);
- assert.match(await page.locator('#calc-status').innerText(),/nie zostało jeszcze wysłane/);
+ assert.match(await page.locator('#calc-status').innerText(),/Zapisaliśmy Twoje zapytanie/);
  await page.locator('#summary-price').scrollIntoViewIfNeeded();
  await page.screenshot({path:`output/calculator-audit/${engine.name()}-${width}.png`,fullPage:true});
  assert.deepEqual(errors,[]);

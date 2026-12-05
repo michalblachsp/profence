@@ -32,7 +32,7 @@ export const submitInquiry = onRequest({ region, maxInstances:3, concurrency:20,
     const hour = Math.floor(Date.now()/3600000);
     const key = (value:string)=>createHmac('sha256',SMTP_PASS.value()).update(value).digest('hex');
     const store = new InquiryStore(db());
-    await store.accept(requestId,payload,[key(`ip:${req.ip}:${hour}`),key(`email:${payload.email}:${hour}`),key(`global:${hour}`)]);
+    await store.accept(requestId,payload,[key(`ip:${req.ip}:${hour}`),key(`email:${payload.email}:${hour}`),key(`global:${hour}`)], req.body.attribution, { origin, pagePath: req.body.pagePath });
     res.status(202).json({ok:true,requestId});
   } catch(error) {
     if (error instanceof InputError || error instanceof SubmissionError) { res.status(error instanceof SubmissionError?error.status:400).json({ok:false,error:error.message}); return; }
@@ -52,7 +52,7 @@ export const sendInquiryEmails = onSchedule({ region, schedule:'every 1 minutes'
 });
 export const cleanupInquiries = onSchedule({region,schedule:'every day 03:00',timeZone:'Europe/Warsaw',maxInstances:1,timeoutSeconds:120},async()=>{
   const database = db();
-  for (const collection of ['inquiries','inquiryLimits']) {
+  for (const collection of ['inquiries','inquiryLimits','leadConversions','leads']) {
     for (let page=0; page<100; page++) {
       const expired = await database.pipeline().collection(collection).where(Pipelines.field('expiresAt').lessThanOrEqual(Date.now())).limit(400).execute();
       if (!expired.results.length) break;

@@ -1,0 +1,13 @@
+{
+  "fileKey": "5IO9Nx6mE9Do1xyIROFeSp",
+  "assets": [
+    { "source": "profence-landscape.png", "nodeId": "19:4201", "width": 1200, "height": 630, "output": "profence-figma.jpg" },
+    { "source": "profence-square.png", "nodeId": "19:4323", "width": 1200, "height": 1200, "output": "profence-figma-square.jpg" },
+    { "source": "sizes/landscape-600.png", "nodeId": "19:4232", "width": 600, "height": 315, "output": "sizes/profence-600x315.jpg" },
+    { "source": "sizes/landscape-360.png", "nodeId": "19:4259", "width": 360, "height": 189, "output": "sizes/profence-360x189.jpg" },
+    { "source": "sizes/landscape-300.png", "nodeId": "19:4286", "width": 300, "height": 158, "output": "sizes/profence-300x158.jpg" },
+    { "source": "sizes/square-300.png", "nodeId": "19:4346", "width": 300, "height": 300, "output": "sizes/profence-300x300.jpg" },
+    { "source": "sizes/square-96.png", "nodeId": "19:4365", "width": 96, "height": 96, "output": "sizes/profence-96x96.jpg" },
+    { "source": "sizes/square-64.png", "nodeId": "19:4384", "width": 64, "height": 64, "output": "sizes/profence-64x64.jpg" }
+  ]
+}

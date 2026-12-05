@@ -59,10 +59,18 @@ test('transaction deduplicates request IDs, rejects changed payload and enforces
  const store=new InquiryStore(db),p=validateInquiry(base()).payload,id=randomUUID();
  await store.accept(id,p,['ip','email','global']);await store.accept(id,p,['ip','email','global']);
  assert.equal(docs.get('inquiryLimits/ip').count,1);
+ assert.equal([...docs.keys()].filter(k=>k.startsWith('leadConversions/')).length,1);
+ assert.equal(docs.get(`leadConversions/${hash(id)}`).channel,'unattributed');
+ assert.equal(docs.get(`leadConversions/${hash(id)}`).payload,undefined);
  await assert.rejects(()=>store.accept(id,{...p,email:'other@example.com'},['ip','email','global']),e=>e.status===409);
  for(let i=0;i<4;i++)await store.accept(randomUUID(),p,['ip','email','global']);
  const rejected=randomUUID();await assert.rejects(()=>store.accept(rejected,p,['ip','email','global']),e=>e.status===429);
  assert.equal(docs.has(`inquiries/${hash(rejected)}`),false);
+ assert.equal(docs.has(`leadConversions/${hash(rejected)}`),false);
+ docs.delete(`inquiries/${hash(id)}`);
+ await store.accept(id,p,['ip','email','global']);
+ assert.equal(docs.has(`inquiries/${hash(id)}`),false);
+ assert.equal(docs.get('inquiryLimits/ip').count,5);
 });
 
 test('HTTP endpoint rejects forbidden origins, methods, non-JSON and oversized input before database access',async()=>{
@@ -91,4 +99,23 @@ test('plot dimensions recompute perimeter and four sections; submitted length ca
  }
  for(const patch of [{plotWidth:''},{plotLength:'0'},{plotLength:'-1'},{plotWidth:'NaN'},{plotWidth:'1.234'},{plotLength:'499',plotWidth:'499'}])assert.throws(()=>validateInquiry({...base(),lengthMode:'plot',plotLength:'30',plotWidth:'20',...patch}));
  assert.throws(()=>validateInquiry({...base(),kind:'contact',lengthMode:'direct',length:''}));
+});
+
+test('attribution validates consent, dates and allowlisted fields; channels distinguish paid from organic',async()=>{
+ const {sanitizeAttribution,channelFor}=await import('../lib/attribution.js');
+ const t={source:'google',medium:'cpc',campaign:'ogrodzenia',campaign_id:'123456789',time:Date.now(),landing_page:'/kontakt?email=private@example.com',referrer:'https://example.com/?email=private@example.com',email:'private@example.com'};
+ const raw={version:1,consent:{analytics:true,version:'2026-12-05.3'},first:t,last:t};
+ const result=sanitizeAttribution(raw);assert.equal(result.last.campaign_id,'123456789');assert.equal(result.last.landing_page,'/');assert.equal(result.last.referrer,'https://example.com');assert.equal(result.last.email,undefined);
+ assert.equal(channelFor(result.last),'google_ads');assert.equal(channelFor({...result.last,source:'facebook',medium:'social'}),'other');assert.equal(channelFor({...result.last,source:'meta',medium:'paid_social'}),'meta_ads');
+ assert.equal(sanitizeAttribution({...raw,consent:{analytics:false}}),null);
+ assert.equal(sanitizeAttribution({...raw,last:{...t,time:Date.now()+86400000}}),null);
+});
+
+test('CTA attribution strips personal fields and rejects pre-campaign and malformed CTA data',async()=>{
+ const {sanitizeAttribution}=await import('../lib/attribution.js');const now=Date.now();
+ const touch={source:'google',medium:'cpc',time:now-1000};
+ const cta={cta_id:'home_colors_contact',cta_page:'/',cta_placement:'kolory',cta_target:'contact',time:now,email:'private@example.com'};
+ const raw={version:1,consent:{analytics:true,version:'2026-12-05.3'},first:touch,last:touch,cta:{last:cta,submit:{...cta,cta_id:'contact_submit',cta_page:'/kontakt',cta_target:'submit_form'}}};
+ const a=sanitizeAttribution(raw);assert.equal(a.cta.last.cta_id,'home_colors_contact');assert.equal(a.cta.submit.cta_id,'contact_submit');assert.equal(a.cta.last.email,undefined);
+ for(const patch of [{time:now-2000},{cta_page:'/kontakt?email=private@example.com'},{cta_id:'private@example.com'}])assert.equal(sanitizeAttribution({...raw,cta:{last:{...cta,...patch}}}).cta.last,null);
 });

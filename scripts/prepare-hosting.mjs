@@ -2,6 +2,7 @@ import { cp, mkdir, rm, readFile, readdir } from 'node:fs/promises';
 
 // Validate the built output before it can enter the deployment directory.
 await import('./check-seo.mjs');
+await import('./check-public-pricing.mjs');
 
 const source = new URL('../dist/', import.meta.url);
 const destination = new URL('../output/firebase-profence/', import.meta.url);

@@ -1,0 +1,187 @@
+[
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_seller_call",
+    "element": "<a class=\"pf-button light\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_seller_quote",
+    "element": "<a class=\"pf-button caramel\" href=\"/kalkulator\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_seller_email",
+    "element": "<a href=\"mailto:m.blach@sppro.io\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_seller_phone",
+    "element": "<a href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_process_quote",
+    "element": "<a class=\"pf-button caramel\" href=\"/kalkulator\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_price_quote",
+    "element": "<a class=\"pf-button caramel\" href=\"/kalkulator\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_gate_quote",
+    "element": "<a class=\"pf-button\" href=\"/kalkulator?gate=1\" data-extra=\"gate\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_surfaces_contact",
+    "element": "<a class=\"pf-button light\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_surfaces_quote",
+    "element": "<a class=\"pf-button caramel\" href=\"/kalkulator\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_colors_contact",
+    "element": "<a class=\"pf-button\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_material_models",
+    "element": "<a class=\"pf-button caramel\" href=\"#modele\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_model_quote",
+    "element": "<a href={`/kalkulator?model=${encodeURIComponent(model.name)}`} data-model={model.name} class=\"pf-button\">"
+  },
+  {
+    "file": "src/pages/index.astro",
+    "id": "home_hero_models",
+    "element": "<a class=\"pf-button light\" href=\"#modele\">"
+  },
+  {
+    "file": "src/pages/kontakt.astro",
+    "id": "contact_submit",
+    "element": "<button class=\"pf-button walnut\" type=\"submit\">"
+  },
+  {
+    "file": "src/pages/kontakt.astro",
+    "id": "contact_call",
+    "element": "<a class=\"pf-button\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/kontakt.astro",
+    "id": "contact_email",
+    "element": "<a class=\"ed-contact-link\" href=\"mailto:m.blach@sppro.io\">"
+  },
+  {
+    "file": "src/pages/kontakt.astro",
+    "id": "contact_phone",
+    "element": "<a class=\"ed-contact-link\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/kalkulator.astro",
+    "id": "calculator_call",
+    "element": "<a class=\"pf-button caramel\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/kalkulator.astro",
+    "id": "calculator_submit",
+    "element": "<button type=\"submit\" class=\"pf-button walnut\">"
+  },
+  {
+    "file": "src/pages/kalkulator.astro",
+    "id": "calculator_summary_send",
+    "element": "<a class=\"pf-button walnut\" href=\"#wysylka\">"
+  },
+  {
+    "file": "src/pages/kalkulator.astro",
+    "id": "calculator_noscript_email",
+    "element": "<a href=\"mailto:m.blach@sppro.io\">"
+  },
+  {
+    "file": "src/pages/dla-inwestorow.astro",
+    "id": "investors_bottom_contact",
+    "element": "<a class=\"pf-button caramel\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/dla-inwestorow.astro",
+    "id": "investors_middle_contact",
+    "element": "<a class=\"pf-button\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/dla-inwestorow.astro",
+    "id": "investors_hero_call",
+    "element": "<a class=\"pf-button light\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/pages/dla-inwestorow.astro",
+    "id": "investors_hero_contact",
+    "element": "<a class=\"pf-button caramel\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/poradnik/[slug].astro",
+    "id": "article_email",
+    "element": "<a href=\"mailto:m.blach@sppro.io\">"
+  },
+  {
+    "file": "src/pages/poradnik/[slug].astro",
+    "id": "article_phone",
+    "element": "<a href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/components/editorial/GuideCTA.astro",
+    "id": "guide_contact",
+    "element": "<a class=\"pf-button caramel\" href=\"/kontakt#zapytanie\">"
+  },
+  {
+    "file": "src/components/layout/Footer.astro",
+    "id": "footer_contact",
+    "element": "<a class=\"footer-contact\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/components/layout/Footer.astro",
+    "id": "footer_email",
+    "element": "<a class=\"footer-contact\" href=\"mailto:m.blach@sppro.io\">"
+  },
+  {
+    "file": "src/components/layout/Footer.astro",
+    "id": "footer_phone",
+    "element": "<a class=\"footer-contact\" href=\"tel:+48607268457\">"
+  },
+  {
+    "file": "src/components/layout/Footer.astro",
+    "id": "footer_quote",
+    "element": "<a class=\"pf-button caramel footer-cta\" href=\"/kalkulator\">"
+  },
+  {
+    "file": "src/components/layout/Header.astro",
+    "id": "header_mobile_quote",
+    "element": "<a class=\"pf-button\" href={quoteHref}>"
+  },
+  {
+    "file": "src/components/layout/Header.astro",
+    "id": "header_desktop_quote",
+    "element": "<a class=\"pf-button desktop-quote\" href={quoteHref}>"
+  },
+  {
+    "file": "src/pages/poradnik/autorzy/kacper-mielczarek.astro",
+    "id": "author_contact",
+    "element": "<a class=\"pf-button\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/poradnik/autorzy/michal-blach.astro",
+    "id": "author_contact",
+    "element": "<a class=\"pf-button\" href=\"/kontakt\">"
+  },
+  {
+    "file": "src/pages/poradnik/autorzy/konrad-szymonow.astro",
+    "id": "author_contact",
+    "element": "<a class=\"pf-button\" href=\"/kontakt\">"
+  }
+]

@@ -19,7 +19,7 @@ Przetwarzamy dane, które przekażesz: adres e-mail, opcjonalny numer telefonu, 
 | Odpowiedź na zapytanie o ofertę i działania przed zawarciem umowy na Twoje żądanie | Dane kontaktowe, wymagania dotyczące ogrodzenia, korespondencja | Art. 6 ust. 1 lit. b — gdy jesteś potencjalną stroną umowy |
 | Kontakt z przedstawicielami firm i odpowiedzi na inne pytania | Dane zawodowe, kontaktowe i treść wiadomości | Art. 6 ust. 1 lit. f — uzasadniony interes w prowadzeniu korespondencji i obsłudze zapytań |
 | Udostępnienie i zabezpieczenie strony, diagnostyka nadużyć | Adres IP, informacje o żądaniu HTTP, przeglądarce, czasie i błędach | Art. 6 ust. 1 lit. f — bezpieczne i sprawne działanie serwisu |
-| Statystyki Google Analytics 4 | Pseudonimowe identyfikatory, odsłony, źródła ruchu, informacje o urządzeniu i interakcjach | Art. 6 ust. 1 lit. a — dobrowolna zgoda |
+| Statystyki Google Analytics 4 i skuteczności kampanii | Pseudonimowe identyfikatory, odsłony, źródła ruchu, oznaczenia kampanii przy zapytaniu, informacje o urządzeniu i interakcjach | Art. 6 ust. 1 lit. a — dobrowolna zgoda |
 | Mapy kliknięć i nagrania sesji Microsoft Clarity | Interakcje, przewijanie, widok strony, dane techniczne i pseudonimowe identyfikatory | Art. 6 ust. 1 lit. a — osobno wybierana zgoda |
 | Zapamiętanie i obsługa decyzji dotyczącej prywatności | Wersja komunikatu, data, losowy identyfikator decyzji i wybrane cele | Art. 6 ust. 1 lit. c w związku z art. 7 ust. 1 RODO; niezbędny zapis techniczny wyboru |
 | Ustalenie, dochodzenie lub obrona roszczeń | Niezbędny zakres korespondencji i dokumentów związanych ze sprawą | Art. 6 ust. 1 lit. f — ochrona praw administratora |
@@ -35,6 +35,8 @@ Microsoft Clarity odtwarza przebieg korzystania ze strony i tworzy mapy interakc
 Narzędzia uruchamiają się tylko po właściwej zgodzie. Domyślne sygnały reklamowe pozostają wyłączone. Nie prowadzimy remarketingu, nie stosujemy Google Signals i nie przekazujemy danych formularzy jako rozszerzonych konwersji. Nazwy kampanii w linkach mogą służyć do analizy źródła wejścia; nie powinny zawierać danych osobowych.
 
 Dane techniczne nie są tym samym co dane anonimowe: identyfikatory i adres IP mogą stanowić dane osobowe. Nie zapewniamy, że analityka jest całkowicie anonimowa.
+
+Za zgodą na statystyki do zapytania przypisujemy pierwsze źródło wejścia oraz ostatnie źródło inne niż wejście bezpośrednie z okresu do 90 dni. Obejmuje to oznaczenia kampanii (UTM), ścieżkę strony wejścia, domenę odsyłającą i czas. Mierzymy także wyświetlenia i kliknięcia przycisków zachęcających do działania (CTA) oraz zapisujemy ostatni kliknięty CTA przy zapytaniu, oddzielnie od przycisku wysyłki formularza. Zapis ostatniego CTA w przeglądarce jest ważny do 90 dni od kliknięcia i zostaje usunięty po wycofaniu zgody. Rejestr konwersji nie zawiera adresu e-mail, telefonu, wiadomości ani załączników. Zawiera pseudonimowy identyfikator powiązany ze zgłoszeniem, datę, rodzaj formularza, stan obsługi i źródło, jeśli udzielono zgody. Służy do zliczania przyjętych zapytań bez duplikatów i porównania z kosztami kampanii. Bez zgody źródło pozostaje nieustalone.
 
 ## 5. Odbiorcy i dostawcy
 
@@ -52,7 +54,9 @@ Informacje o zabezpieczeniach i możliwości uzyskania ich kopii możesz otrzyma
 
 ## 7. Jak długo przechowujemy dane
 
-- Kopia zgłoszenia i załączników w bazie formularzy: 30 dni od przyjęcia, usuwana w codziennym cyklu porządkowania. Skróty techniczne wykorzystywane do ograniczania liczby zgłoszeń: 24 godziny, usuwane w codziennym cyklu.
+- Archiwum zgłoszeń i wycen w Firestore (dane kontaktowe, konfiguracja, zapisany szacunek, daty i statusy wysyłki): 12 miesięcy od przyjęcia zgłoszenia. Metadane źródła kampanii zapisujemy wyłącznie po zgodzie na analitykę.
+- Robocza kopia zgłoszenia i treść załączników w kolejce wysyłkowej: 30 dni od przyjęcia, usuwana w codziennym cyklu porządkowania. Skróty techniczne wykorzystywane do ograniczania liczby zgłoszeń: 24 godziny, usuwane w codziennym cyklu.
+- Rejestr konwersji bez danych kontaktowych i treści zapytania: do 365 dni od przyjęcia, usuwany w codziennym cyklu. Zapis źródeł w przeglądarce: do 90 dni bez przedłużania, usuwany po odmowie lub wycofaniu zgody na statystyki.
 - Korespondencja dotycząca zapytania: przez czas jego obsługi, a po zamknięciu zasadniczo do 12 miesięcy od ostatniego kontaktu. Jeśli sprawa wymaga zachowania dowodów, niezbędny zakres przechowujemy przez właściwy okres przedawnienia roszczeń. Dane dotyczące ewentualnej późniejszej umowy podlegają osobnym obowiązkom i terminom.
 - Logi dostawcy hostingu: zgodnie z cyklem bezpieczeństwa i retencji właściwej usługi; nie prowadzimy dodatkowego własnego rejestru odwiedzin identyfikującego osoby bez zgody na analitykę. Informacje o aktualnych okresach dostawcy można uzyskać przez kontakt z nami.
 - Google Analytics: szczegółowe dane użytkowników i zdarzeń przez okres ustawiony w usłudze — 2 miesiące. Ten limit nie dotyczy standardowych raportów zagregowanych. Cookies GA4 na naszej stronie mają ustawioną ważność do 180 dni bez automatycznego przedłużania przy każdej wizycie.

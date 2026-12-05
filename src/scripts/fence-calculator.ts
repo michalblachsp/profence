@@ -1,6 +1,6 @@
 import { bindFenceDimensions } from './fence-dimensions';
 import { bindInquiryForm } from './inquiry-form';
-import { estimateFence, automaticLengthLimit, type DeliveryMode } from '../data/fence-pricing';
+import { estimateFence, automaticLengthLimit, type DeliveryMode } from '../data/fence-retail';
 const form=document.querySelector<HTMLFormElement>('#calculator-form');
 if(form){
  const number=(name:string)=>form.querySelector<HTMLInputElement>(`[name="${name}"]`)!;
@@ -22,12 +22,20 @@ if(form){
   const result=estimateFence({length:length.valueAsNumber,height:height.valueAsNumber,wickets:number('wickets').valueAsNumber,model:String(data.get('model')),delivery:String(data.get('delivery')) as DeliveryMode,sections,gate:data.has('gate')});
   const estimate=valid&&number('wickets').validity.valid&&result.status!=='manual'?result:null;
   const complete=estimate?.status==='estimated';
-  text('summary-price',complete?`${money(estimate.net)} netto`:'Wycena indywidualna');
-  text('summary-gross',complete?`${money(estimate.gross)} brutto (VAT 23%)`:'Prześlij konfigurację, aby otrzymać ofertę.');
-  text('summary-partial',estimate?.status==='partial'?`Częściowy szacunek bez bramy: ${money(estimate.net)} netto / ${money(estimate.gross)} brutto. Cena bramy i suma całego zamówienia wymagają oferty.`:'');
-  text('summary-fence-price',estimate?money(estimate.fence):'—');
-  text('summary-wicket-price',estimate?money(estimate.wicket):'—');
-  text('summary-per-meter',estimate?money(estimate.perMeter):'—');
+  const investor=data.get('customerType')==='investor';
+  const fenceGross=estimate?Math.round(estimate.fence*1.23*100)/100:0;
+  const wicketGross=estimate?Math.round((estimate.gross-fenceGross)*100)/100:0;
+  const linePrice=(net:number,gross:number)=>investor?`${money(net)} netto / ${money(gross)} brutto`:money(gross);
+  text('customer-price-note',investor?'Pokazujemy ceny netto i brutto (VAT 23%).':'Wszystkie ceny pokazujemy brutto, z VAT 23%.');
+  text('summary-price',complete?`${money(investor?estimate.net:estimate.gross)} ${investor?'netto':'brutto'}`:'Wycena indywidualna');
+  text('summary-gross',complete?(investor?`${money(estimate.gross)} brutto (VAT 23%)`:'Cena zawiera VAT 23%.'):'Prześlij konfigurację, aby otrzymać ofertę.');
+  text('summary-partial',estimate?.status==='partial'?`Częściowy szacunek bez bramy: ${investor?linePrice(estimate.net,estimate.gross):`${money(estimate.gross)} brutto`}. Cena bramy i suma całego zamówienia wymagają oferty.`:'');
+  text('summary-fence-label',`Przęsła z dostawą${investor?'':' brutto'}`);
+  text('summary-wicket-label',`Furtki z dostawą${investor?'':' brutto'}`);
+  text('summary-meter-label',`Cena przęseł${investor?'':' brutto'} / mb`);
+  text('summary-fence-price',estimate?linePrice(estimate.fence,fenceGross):'—');
+  text('summary-wicket-price',estimate?linePrice(estimate.wicket,wicketGross):'—');
+  text('summary-per-meter',estimate?linePrice(estimate.perMeter,Math.round(fenceGross/length.valueAsNumber*100)/100):'—');
   text('summary-modules',estimate?String(estimate.modules):'—');
   text('summary-delivery',!valid||!number('wickets').validity.valid?'Uzupełnij poprawne wymiary i całkowitą liczbę furtek.':result.reason);
   text('summary-price-scope',estimate?(data.has('gate')?'Materiał z budżetem dostawy. Brama do osobnej wyceny.':'Materiał z budżetem dostawy. Bez montażu, fundamentów i rozładunku.'):'Zakres i cenę potwierdzimy w indywidualnej ofercie.');

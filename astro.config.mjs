@@ -8,6 +8,6 @@ export default defineConfig({
   site: process.env.SEO_SITE_URL || productionOrigin,
   trailingSlash: "never",
   compressHTML: true,
-  build: { inlineStylesheets: "never" },
+  build: { inlineStylesheets: "auto" },
   vite: { plugins: [tailwindcss()] },
 });

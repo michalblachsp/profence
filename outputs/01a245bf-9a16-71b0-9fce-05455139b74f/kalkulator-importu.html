@@ -1,0 +1,78 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ProFence — kalkulator importu i marży</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f5;color:#183346;font:16px/1.6 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:36px 24px}h1{font-size:clamp(28px,5vw,44px);line-height:1.15}h2{font-size:22px;margin-top:30px}.eyebrow{color:#866340;font-weight:700}section,details{background:white;border:1px solid #d5dddd;border-radius:14px;padding:24px;margin-top:20px}.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:7px}input,select{width:100%;padding:11px;border:1px solid #aebdc4;border-radius:7px;font:inherit;color:#183346;background:#fff}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{padding:18px;background:#edf3f4;border-radius:10px}.card strong{display:block;font-size:26px}.card small{font-size:13px}.note{border-left:4px solid #ac7c42;padding:12px 18px;background:#fff6e8}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:right;padding:10px;border-bottom:1px solid #dce3e5;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{background:#edf3f4}summary{cursor:pointer;font-weight:700}#error{color:#8f2929;font-weight:700}a{color:#195f77}button{background:#183346;color:white;padding:12px 18px;border:0;border-radius:8px;cursor:pointer;font:inherit}@media(max-width:720px){.fields,.cards{grid-template-columns:1fr}main{padding:24px 12px}section{padding:18px}}@media print{body{background:white}button{display:none}section{break-inside:avoid}.fields{grid-template-columns:repeat(3,1fr)}}
+</style><main><p class="eyebrow">PROFENCE · ANALIZA WEWNĘTRZNA · 05.12.2026</p><h1>Koszt importu rośnie inaczej niż metraż</h1><p>Pełny F-02 2 × 1,8 m. Porównaj osobny import z udziałem w większej partii. Ceny wynikają z kosztów i wybranej marży.</p><p class="note">Model budżetowy oparty na historycznym EXW i odczytach MAG Qingdao–Gdańsk z 05.12.2026 i kursie NBP 4,1175 z 04.12.2026. Nie jest aktualną ofertą producenta ani spedytora. Nie stosować do innych modeli i wysokości bez nowej specyfikacji.</p>
+<section><label>Sposób realizacji<select id="mode"><option value="dedicated">Osobny import zamówienia</option><option value="shared">Udział w potwierdzonej partii zbiorczej</option></select></label><p>W trybie osobnym każde zamówienie ponosi wszystkie koszty stałe. W zbiorczym koszty partii są dzielone wartością zakupu, a dodatkowy dowóz odbiorcy liczony osobno.</p><div class="fields"><label>Długość samych przęseł (m)<input id="length" type="number" min="0" step="1" value="140" required></label><label>Furtki (szt.)<input id="gates" type="number" min="0" step="1" value="4" required></label><label>Docelowa marża (%)<input id="margin" type="number" min="0" step="0.1" value="25" required></label><label>Porównawcza cena przęseł netto/mb<input id="sale" type="number" min="0" step="1" value="399" required></label><label>Porównawcza cena furtki netto<input id="gateSale" type="number" min="0" step="1" value="1590" required></label><label>Cała partia zbiorcza — metry<input id="batchLength" type="number" min="0" step="1" value="140" required></label><label>Cała partia zbiorcza — furtki<input id="batchGates" type="number" min="0" step="1" value="4" required></label><label>Dodatkowy dowóz odbiorcy w partii zbiorczej (PLN)<input id="lastMile" type="number" min="0" step="1" value="250" required></label><label>Kurs PLN/USD<input id="rate" type="number" min="0" step="0.0001" value="4.1175" required></label><label>EXW zestawu 2 m (USD)<input id="exw" type="number" min="0" step="0.000001" value="99.643" required></label><label>Zakup furtki (PLN)<input id="gateCost" type="number" min="0" step="1" value="850" required></label><label>Mnożnik objętości opakowania<input id="packing" type="number" min="0" step="0.01" value="1" required></label><label>Minimalne płatne W/M<input id="minimumWM" type="number" min="0" step="0.1" value="1" required></label><label>Odbiór EXW i eksport (PLN/partia)<input id="origin" type="number" min="0" step="1" value="1800" required></label><label>Agencja i ubezpieczenie (PLN/partia)<input id="agency" type="number" min="0" step="1" value="450" required></label><label>Transport krajowy całej partii (PLN)<input id="domestic" type="number" min="0" step="1" value="1600" required></label><label>Rezerwa referencyjna dla zakupu 33 734,18 zł<input id="reserveBase" type="number" min="0" step="1" value="2650" required></label><label>VAT sprzedaży (%)<input id="vat" type="number" min="0" step="0.1" value="23" required></label></div><p>Długość dotyczy jednego ciągu bez otworów furtek. Moduły zaokrąglamy w górę do 2 m. Przy kilku odcinkach potrzebny jest rozkrój każdego z nich. Parametry partii zbiorczej i dodatkowego dowozu nie wpływają na tryb osobnego importu.</p></section>
+<p id="error" role="alert"></p><div id="results" aria-live="polite"></div>
+<section><h2>Jak zmienia się koszt przy mniejszych zamówieniach?</h2><p>Tabela bez furtek, z bieżącym kursem, kosztami i wybraną marżą. W trybie zbiorczym uwzględnia wybraną partię i dodatkowy dowóz; pomija zamówienia większe od tej partii.</p><div class="scroll"><table><thead><tr><th>Metry</th><th>Koszt/mb</th><th>Cena netto/mb</th><th>Brutto/mb</th><th>Marża przy cenie porównawczej</th></tr></thead><tbody id="scenarios"></tbody></table></div></section>
+<details open><summary>Założenia i zasady wyceny</summary><p>Stałe koszty bazowe: 3 850 zł/partia. Zmienna rezerwa: 2 650 zł × wartość zakupu / 33 734,18 zł. To rezerwa budżetowa, nie stawka celna. Podstawa i stawka cła wymagają osobnego ustalenia.</p><p>W/M = maksimum objętości m³ i masy w tonach. Interpolacja budżetowa frachtu i portu: 2,6451 → 436 USD; 9,5 → 1 459 USD. Poniżej pierwszego punktu: 35 USD + (401/2,6451) × płatne W/M (szacunek). Powyżej 9,5 W/M wymagana nowa wycena. MAG dla 11 m³ odsyła do oferty MIX. Port nadania Qingdao jest założeniem nowej dostawy; historyczny packing list wskazuje Tianjin–Bergen. EXW standardowego przęsła: 1 992,86 / 20 = 99,643 USD (oferta 2024, do potwierdzenia). Pakowanie proporcjonalne pozostaje szacunkiem z mieszanej partii. <a href="https://drobnicamorska.pl/">MAG</a> · <a href="https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/">NBP</a></p><p>Furtka: zakup 850 zł, objętość ok. 0,3624 m³ i masa 85,9 kg to założenia. Alokacja wspólnych kosztów według wartości zakupu nie zastępuje kosztorysu pakowania. Cena = koszt / (1 − marża). Brutto = netto × (1 + VAT).</p><p>Poza modelem: montaż, fundamenty, rozładunek, magazynowanie, kapitał, marketing i koszty stałe firmy. VAT importowy pominięto jako odzyskiwalny. Dodatkowe koszty muszą zostać ujęte przed wiążącą ofertą. Parametry nie zapisują się po odświeżeniu; użyj drukowania dla utrwalenia symulacji.</p><p><a href="https://drive.google.com/file/d/1tIxYWg7T6xUEVyb12cgOpIpeZwI8_RTu/view">Arkusz źródłowy: Kalkulacja WPC LCL</a></p></details><p><button onclick="window.print()">Drukuj / zapisz symulację jako PDF</button></p></main>
+<script>const defaults = {
+  rate: 4.1175, exw: 1992.86 / 20, gateCost: 850, origin: 1800,
+  agency: 450, domestic: 1600, reserveBase: 2650, minimumWM: 1,
+  packing: 1, margin: 25, sale: 399, gateSale: 1590, vat: 23,
+  length: 140, gates: 4, mode: 'dedicated', batchLength: 140,
+  batchGates: 4, lastMile: 250,
+};
+const points = [[2.6451,436],[9.5,1459]];
+function freight(wm, minimumWM) {
+  const q = Math.max(wm, minimumWM);
+  if(q <= points[0][0]) return 35 + (points[0][1] - 35) * q / points[0][0];
+  for(let i=1;i<points.length;i++) if(q<=points[i][0]) {
+    const [x0,y0]=points[i-1], [x1,y1]=points[i];
+    return y0+(y1-y0)*(q-x0)/(x1-x0);
+  }
+  throw new Error('Powyżej 9,5 W/M potrzebna indywidualna wycena LCL/MIX/FCL.');
+}
+function shipment(length,gates,p) {
+  const modules=Math.ceil(length/2);
+  const goods=modules*p.exw*p.rate+gates*p.gateCost;
+  const volume=(modules*2.6451/23+gates*((9.5-70*2.6451/23)/4))*p.packing;
+  const tonnes=(modules*1530/23+gates*((5000-70*1530/23)/4))/1000;
+  const wm=Math.max(volume,tonnes);
+  const shipping=freight(wm,p.minimumWM)*p.rate;
+  // Budget reserve indexed to purchase value; NOT a customs duty rate.
+  const reserve=p.reserveBase*goods/(70*(2442.4/23)*4.0808+3400);
+  const total=goods+shipping+p.origin+p.agency+p.domestic+reserve;
+  return {modules,goods,volume,tonnes,wm,shipping,reserve,total};
+}
+function calculate(p) {
+  for(const [key,value] of Object.entries(p)) if(key!=='mode' && (!Number.isFinite(value)||value<0)) throw new Error('Wpisz poprawne nieujemne liczby.');
+  if(p.length<=0||p.rate<=0||p.exw<=0||p.packing<=0||p.margin>=100) throw new Error('Długość, kurs, EXW i opakowanie muszą być dodatnie, marża poniżej 100%.');
+  if(!Number.isInteger(p.gates)||!Number.isInteger(p.batchGates)) throw new Error('Liczba furtek musi być całkowita.');
+  if(!['dedicated','shared'].includes(p.mode)) throw new Error('Nieznany tryb importu.');
+  const own=shipment(p.length,p.gates,p);
+  let batch=own, share=1, cost=own.total;
+  if(p.mode==='shared') {
+    if(p.batchLength<p.length||p.batchGates<p.gates) throw new Error('Partia zbiorcza musi obejmować co najmniej całe zamówienie.');
+    batch=shipment(p.batchLength,p.batchGates,p);
+    share=own.goods/batch.goods;
+    cost=batch.total*share+p.lastMile;
+  }
+  const net=cost/(1-p.margin/100), minimum=cost/.8;
+  const fenceShare=own.modules*p.exw*p.rate/own.goods;
+  const costMeter=cost*fenceShare/p.length;
+  const costGate=p.gates ? cost*(1-fenceShare)/p.gates : null;
+  const revenue=p.length*p.sale+p.gates*p.gateSale;
+  return {own,batch,share,cost,net,minimum,gross:net*(1+p.vat/100),costMeter,
+    netMeter:costMeter/(1-p.margin/100),costGate,
+    netGate:costGate===null?null:costGate/(1-p.margin/100),revenue,
+    actualMargin:revenue ? (revenue-cost)/revenue : null,
+    profit:revenue-cost,over11:batch.wm>11};
+}
+
+const fmt=n=>new Intl.NumberFormat('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n);
+const pct=n=>n===null?'—':fmt(n*100)+'%';
+function update(){try{
+ const p={...defaults,mode:document.getElementById('mode').value};
+ for(const key of Object.keys(defaults))if(key!=='mode'){const el=document.getElementById(key);p[key]=el.valueAsNumber;}
+ const r=calculate(p);document.getElementById('error').textContent='';
+ document.getElementById('results').innerHTML='<section><div class="cards">'+[
+ ['Koszt całego zamówienia',fmt(r.cost)+' zł','Budżet kosztu po sprowadzeniu'],
+ ['Cena dla marży '+fmt(p.margin)+'%',fmt(r.net)+' zł','Netto; brutto '+fmt(r.gross)+' zł'],
+ ['Marża przy cenie porównawczej',pct(r.actualMargin),'Sprzedaż '+fmt(r.revenue)+' zł netto'],
+ ['Cena przęseł dla wybranej marży',fmt(r.netMeter)+' zł/mb','Netto; koszt '+fmt(r.costMeter)+' zł/mb'],
+ ['Cena furtki dla wybranej marży',r.netGate===null?'—':fmt(r.netGate)+' zł','Netto; alokacja kosztu wspólnego'],
+ ['Próg sprzedaży dla 20% marży',fmt(r.minimum)+' zł','Netto za całe zamówienie']
+ ].map(c=>'<div class="card"><small>'+c[0]+'</small><strong>'+c[1]+'</strong><small>'+c[2]+'</small></div>').join('')+'</div><p>Zamówienie: '+r.own.modules+' pełnych modułów; '+fmt(r.own.volume)+' m³. Partia importowa: '+fmt(r.batch.volume)+' m³ / '+fmt(r.batch.tonnes)+' t; fracht i port '+fmt(r.batch.shipping)+' zł; rezerwa partii '+fmt(r.batch.reserve)+' zł. Udział wartości zamówienia w partii: '+pct(r.share)+'.</p>'+(r.actualMargin!==null&&r.actualMargin<.2?'<p class="note">Cena porównawcza nie zapewnia minimum 20% marży. Zmień cenę, koszty lub sposób realizacji.</p>':'')+(r.over11?'<p class="note">Partia przekracza 11 W/M. Cena frachtu jest ekstrapolacją: przed ofertą uzyskaj wycenę LCL i FCL.</p>':'')+'</section>';
+ document.getElementById('scenarios').innerHTML=[10,20,40,46,70,100,140,200].filter(n=>p.mode!=='shared'||n<=p.batchLength).map(length=>{try {const s=calculate({...p,length,gates:0});return '<tr><td>'+length+' m'+(s.over11?' *':'')+'</td><td>'+fmt(s.costMeter)+'</td><td>'+fmt(s.netMeter)+'</td><td>'+fmt(s.netMeter*(1+p.vat/100))+'</td><td>'+pct(s.actualMargin)+'</td></tr>';}catch(e){return '<tr><td>'+length+' m</td><td colspan="4">Wycena indywidualna transportu</td></tr>';}}).join('');
+ }catch(e){document.getElementById('error').textContent=e.message;document.getElementById('results').innerHTML='';document.getElementById('scenarios').innerHTML='';}}
+document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',update));update();</script></html>

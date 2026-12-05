@@ -94,13 +94,13 @@
     "slug": "co-obejmuje-wycena-ogrodzenia",
     "title": "Ile kosztuje ogrodzenie kompozytowe? Przykładowa wycena 25, 50 i 100 metrów",
     "category": "Wycena",
-    "description": "Porównaj szacunki dla pełnego F-02 o wysokości 160 cm. Zobacz, jak długość ogrodzenia i sposób dostawy wpływają na cenę.",
+    "description": "Porównaj szacunki dla pełnego F-02 o wysokości 180 cm. Zobacz, jak długość ogrodzenia i sposób dostawy wpływają na cenę.",
     "summary": "Cena za metr zależy od konfiguracji i wielkości dostawy. Poniżej porównujemy ten sam model przy trzech długościach, osobno pokazując dostawę indywidualną i warunkową dostawę łączoną.",
     "sections": [
       {
         "id": "zalozenia",
         "title": "Co dokładnie porównujemy?",
-        "html": "<p>Przykłady dotyczą <strong>pełnego modelu F-02 o wysokości 160 cm</strong>, jednego prostego odcinka oraz zamówienia bez furtki i bramy. Kwoty powstają z tej samej kalkulacji co wynik na stronie kalkulatora. Stan założeń: 5 grudnia 2026.</p><p>To szacunki budżetowe, a nie potwierdzona oferta. Aktualną konfigurację, komplet elementów, dostępność, transport pod wskazany adres i cenę końcową uzgadniamy przed zamówieniem. Nie przeliczamy automatycznie tych kwot na inny model lub wysokość.</p>",
+        "html": "<p>Przykłady dotyczą <strong>pełnego modelu F-02 o wysokości 180 cm</strong>, jednego prostego odcinka oraz zamówienia bez furtki i bramy. Kwoty powstają z tej samej kalkulacji co wynik na stronie kalkulatora. Stan założeń: 5 grudnia 2026.</p><p>To szacunki budżetowe, a nie potwierdzona oferta. Aktualną konfigurację, komplet elementów, dostępność, transport pod wskazany adres i cenę końcową uzgadniamy przed zamówieniem. Nie przeliczamy automatycznie tych kwot na inny model lub wysokość.</p>",
         "kind": ""
       },
       {
@@ -422,13 +422,13 @@
       {
         "id": "roznice",
         "title": "Sztacheta, deska i przęsło — co właściwie kupujesz?",
-        "html": "<p>Sztacheta jest pojedynczym elementem wypełnienia. W pionowym ogrodzeniu powtarza się wzdłuż poprzecznych elementów konstrukcji. Przęsło oznacza odcinek ogrodzenia pomiędzy słupkami. Może zawierać pionowe sztachety lub deski układane poziomo.</p><p>W katalogu MacroTech pokazano zarówno pionowy układ na podkonstrukcji aluminiowej, jak i poziome systemy pełne oraz z prześwitami. Samo słowo „kompozytowe” opisuje materiał wypełnienia — nie mówi, jak będzie zbudowane ogrodzenie ani co obejmuje cena.</p>",
+        "html": "<p>Sztacheta jest pojedynczym elementem wypełnienia. W pionowym ogrodzeniu powtarza się wzdłuż poprzecznych elementów konstrukcji. Przęsło oznacza odcinek ogrodzenia pomiędzy słupkami. Może zawierać pionowe sztachety lub deski układane poziomo.</p><p>W dokumentacji systemu pokazano zarówno pionowy układ na podkonstrukcji aluminiowej, jak i poziome systemy pełne oraz z prześwitami. Samo słowo „kompozytowe” opisuje materiał wypełnienia — nie mówi, jak będzie zbudowane ogrodzenie ani co obejmuje cena.</p>",
         "kind": ""
       },
       {
         "id": "sztachety",
         "title": "Jak zbudowane jest ogrodzenie ze sztachet?",
-        "html": "<p>Katalogowy wariant pionowy wykorzystuje profile WPC o przekroju 115 × 10 mm oraz cztery aluminiowe elementy podkonstrukcji. Na ilustracji widać pionowy rytm wypełnienia i prześwity. To konkretny przykład systemu producenta, a nie uniwersalny rozstaw mocowań dla każdego płotu.</p><p>Przy zamówieniu trzeba ustalić liczbę i długość sztachet, konstrukcję nośną, słupki oraz sposób mocowania. Jeżeli chcesz wykorzystać istniejącą konstrukcję, prześlij jej zdjęcia i wymiary. Możliwość zastosowania nowego wypełnienia wymaga oceny; podobny wygląd profilu nie potwierdza zgodności.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowe sztachety WPC z prześwitami na aluminiowej podkonstrukcji\" loading=\"lazy\" /><figcaption>Przykład producenta MacroTech: pionowe wypełnienie na podkonstrukcji. Przekrój profilu pokazano na pełnej stronie katalogu. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-24.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "html": "<p>Katalogowy wariant pionowy wykorzystuje profile WPC o przekroju 115 × 10 mm oraz cztery aluminiowe elementy podkonstrukcji. Na ilustracji widać pionowy rytm wypełnienia i prześwity. To konkretny przykład systemu producenta, a nie uniwersalny rozstaw mocowań dla każdego płotu.</p><p>Przy zamówieniu trzeba ustalić liczbę i długość sztachet, konstrukcję nośną, słupki oraz sposób mocowania. Jeżeli chcesz wykorzystać istniejącą konstrukcję, prześlij jej zdjęcia i wymiary. Możliwość zastosowania nowego wypełnienia wymaga oceny; podobny wygląd profilu nie potwierdza zgodności.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowe sztachety WPC z prześwitami na aluminiowej podkonstrukcji\" loading=\"lazy\" /><figcaption>Przykład systemu ogrodzeniowego: pionowe wypełnienie na podkonstrukcji. Przekrój profilu potwierdzamy w dokumentacji wybranej konfiguracji.</figcaption></figure>",
         "kind": ""
       },
       {
@@ -451,7 +451,7 @@
       }
     ],
     "sources": [],
-    "sourceNote": "Podstawa produktowa: katalog MacroTech, strony PDF 17–24 (schemat sztachet: strona drukowana 19). Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "sourceNote": "Dokumentacja systemu ogrodzeniowego. Pokazane warianty i ilustracje są poglądowe; dostępność oraz wyposażenie konfiguracji potwierdzamy przed zamówieniem.",
     "minutes": 3,
     "wordCount": 351
   },
@@ -465,7 +465,7 @@
       {
         "id": "budowa",
         "title": "Z czego składa się furtka kompozytowa?",
-        "html": "<p>WPC tworzy wypełnienie skrzydła, natomiast rama, zawiasy i słupki pełnią odrębne funkcje konstrukcyjne. Katalog MacroTech pokazuje aluminiowe słupki i ramę, panele WPC, zawiasy, narożniki łączące elementy ramy, śruby oraz zamek. Dlatego przy porównaniu ofert warto sprawdzić cały zestaw, a nie tylko kolor desek.</p><p>Rysunek producenta pomaga nazwać elementy, ale nie jest listą wyposażenia każdej oferty. Przed zamówieniem potwierdzamy zakres konkretnej konfiguracji: co jest w komplecie, jakie okucia zastosowano i jakie prace pozostają po stronie montażu.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/wicket.webp\" alt=\"Furtka MacroTech z ramą, słupkami i wypełnieniem WPC\" loading=\"lazy\" /><figcaption>Furtka z katalogu MacroTech. Schemat elementów jest dostępny na pełnej stronie katalogu. Wyposażenie zamówienia wymaga potwierdzenia. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-26.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "html": "<p>WPC tworzy wypełnienie skrzydła, natomiast rama, zawiasy i słupki pełnią odrębne funkcje konstrukcyjne. Dokumentacja systemu pokazuje aluminiowe słupki i ramę, panele WPC, zawiasy, narożniki łączące elementy ramy, śruby oraz zamek. Dlatego przy porównaniu ofert warto sprawdzić cały zestaw, a nie tylko kolor desek.</p><p>Rysunek producenta pomaga nazwać elementy, ale nie jest listą wyposażenia każdej oferty. Przed zamówieniem potwierdzamy zakres konkretnej konfiguracji: co jest w komplecie, jakie okucia zastosowano i jakie prace pozostają po stronie montażu.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/wicket.webp\" alt=\"Furtka z ramą, słupkami i wypełnieniem WPC\" loading=\"lazy\" /><figcaption>Furtka z dokumentacji systemu. Zakres elementów potwierdzamy w ofercie. Wyposażenie zamówienia wymaga potwierdzenia.</figcaption></figure>",
         "kind": ""
       },
       {
@@ -500,7 +500,7 @@
       }
     ],
     "sources": [],
-    "sourceNote": "Podstawa produktowa: katalog MacroTech, strona PDF 26, strona drukowana 21. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "sourceNote": "Dokumentacja systemu ogrodzeniowego. Pokazane warianty i ilustracje są poglądowe; dostępność oraz wyposażenie konfiguracji potwierdzamy przed zamówieniem.",
     "minutes": 3,
     "wordCount": 392
   },
@@ -513,8 +513,8 @@
     "sections": [
       {
         "id": "katalog",
-        "title": "Jaką bramę pokazuje katalog MacroTech?",
-        "html": "<p>Producent prezentuje przesuwną bramę z wypełnieniem WPC, w której pełna dolna część łączy się z poziomymi prześwitami u góry. Wskazuje profile 90 × 20 mm i 160 × 20 mm oraz możliwość dopasowania specyfikacji. W opisie ramy wymienia wariant ocynkowany lub aluminiowy.</p><p>To podstawa do rozmowy o wyglądzie i konstrukcji. Katalog nie potwierdza jednak wyposażenia każdej bramy ProFence ani parametrów konkretnego napędu. Materiał ramy, sposób prowadzenia i zakres automatyki powinny być zapisane w ofercie.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/sliding-gate.webp\" alt=\"Brama przesuwna MacroTech z pełnym wypełnieniem WPC i prześwitami w górnej części\" loading=\"lazy\" /><figcaption>Przykład bramy producenta MacroTech. Zdjęcie nie określa kompletnego zakresu dostawy ani wymagań montażowych. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-25.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "title": "Jaką bramę pokazuje dokumentacja systemu?",
+        "html": "<p>Producent prezentuje przesuwną bramę z wypełnieniem WPC, w której pełna dolna część łączy się z poziomymi prześwitami u góry. Wskazuje profile 90 × 20 mm i 160 × 20 mm oraz możliwość dopasowania specyfikacji. W opisie ramy wymienia wariant ocynkowany lub aluminiowy.</p><p>To podstawa do rozmowy o wyglądzie i konstrukcji. Katalog nie potwierdza jednak wyposażenia każdej bramy ProFence ani parametrów konkretnego napędu. Materiał ramy, sposób prowadzenia i zakres automatyki powinny być zapisane w ofercie.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/sliding-gate.webp\" alt=\"Brama przesuwna z pełnym wypełnieniem WPC i prześwitami w górnej części\" loading=\"lazy\" /><figcaption>Przykład bramy systemu ogrodzeniowego. Zdjęcie nie określa kompletnego zakresu dostawy ani wymagań montażowych.</figcaption></figure>",
         "kind": ""
       },
       {
@@ -549,7 +549,7 @@
       }
     ],
     "sources": [],
-    "sourceNote": "Podstawa produktowa: katalog MacroTech, strona PDF 25, strona drukowana 20. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "sourceNote": "Dokumentacja systemu ogrodzeniowego. Pokazane warianty i ilustracje są poglądowe; dostępność oraz wyposażenie konfiguracji potwierdzamy przed zamówieniem.",
     "minutes": 3,
     "wordCount": 411
   },
@@ -563,13 +563,13 @@
       {
         "id": "poziomy",
         "title": "Jak wygląda ogrodzenie poziome?",
-        "html": "<p>Poziome deski prowadzą wzrok wzdłuż linii ogrodzenia. W pełnym wariancie tworzą wyraźną płaszczyznę, a w układzie z prześwitami — powtarzające się pasy. W katalogu MacroTech znajdziesz oba rozwiązania, więc można porównać nie tylko kierunek, lecz również sposób wypełnienia przęsła.</p><p>Oceń ten układ przy dłuższych liniach elewacji, zadaszeniu i krawędzi tarasu. Jest to wskazówka kompozycyjna, a nie zasada mówiąca, że poziome deski pasują wyłącznie do nowoczesnego domu. O końcowym efekcie decydują też proporcje i kolor.</p>",
+        "html": "<p>Poziome deski prowadzą wzrok wzdłuż linii ogrodzenia. W pełnym wariancie tworzą wyraźną płaszczyznę, a w układzie z prześwitami — powtarzające się pasy. W dokumentacji systemu znajdziesz oba rozwiązania, więc można porównać nie tylko kierunek, lecz również sposób wypełnienia przęsła.</p><p>Oceń ten układ przy dłuższych liniach elewacji, zadaszeniu i krawędzi tarasu. Jest to wskazówka kompozycyjna, a nie zasada mówiąca, że poziome deski pasują wyłącznie do nowoczesnego domu. O końcowym efekcie decydują też proporcje i kolor.</p>",
         "kind": ""
       },
       {
         "id": "pionowy",
         "title": "Co zmienia pionowy układ sztachet?",
-        "html": "<p>Pionowe sztachety tworzą rytm kolejnych wąskich elementów. Katalog pokazuje taki wariant na aluminiowej podkonstrukcji, z odstępami pomiędzy profilami. W odbiorze wizualnym znaczenie ma zarówno szerokość sztachety, jak i widoczne za nią tło.</p><p>Porównaj ten rytm z podziałami okien, słupami przy wejściu lub pionowymi detalami elewacji. Nie musisz powtarzać każdego podziału domu w ogrodzeniu. Warto natomiast sprawdzić, czy zestawienie kilku różnych rytmów nie staje się zbyt intensywne.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowy układ sztachet WPC na przykładzie ogrodzenia MacroTech\" loading=\"lazy\" /><figcaption>Pionowe sztachety w realizacji pokazanej przez producenta. Widoczne przerwy są częścią tego konkretnego wariantu. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-24.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "html": "<p>Pionowe sztachety tworzą rytm kolejnych wąskich elementów. Katalog pokazuje taki wariant na aluminiowej podkonstrukcji, z odstępami pomiędzy profilami. W odbiorze wizualnym znaczenie ma zarówno szerokość sztachety, jak i widoczne za nią tło.</p><p>Porównaj ten rytm z podziałami okien, słupami przy wejściu lub pionowymi detalami elewacji. Nie musisz powtarzać każdego podziału domu w ogrodzeniu. Warto natomiast sprawdzić, czy zestawienie kilku różnych rytmów nie staje się zbyt intensywne.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowy układ sztachet WPC na przykładzie ogrodzenia\" loading=\"lazy\" /><figcaption>Pionowe sztachety w realizacji pokazanej przez producenta. Widoczne przerwy są częścią tego konkretnego wariantu.</figcaption></figure>",
         "kind": ""
       },
       {
@@ -598,7 +598,7 @@
       }
     ],
     "sources": [],
-    "sourceNote": "Podstawa produktowa: katalog MacroTech, strony PDF 17–24. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "sourceNote": "Dokumentacja systemu ogrodzeniowego. Pokazane warianty i ilustracje są poglądowe; dostępność oraz wyposażenie konfiguracji potwierdzamy przed zamówieniem.",
     "minutes": 3,
     "wordCount": 424
   }

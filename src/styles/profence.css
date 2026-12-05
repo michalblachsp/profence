@@ -283,3 +283,7 @@ h3 { font-size:20px; line-height:28px; font-weight:800; letter-spacing:-.4px; }
 
 .colors-fence-preview figure { margin:0; min-width:0; }
 .colors-fence-preview figcaption { margin-top:14px; text-align:center; font-size:14px; line-height:20px; font-weight:700; color:var(--color-navy); }
+
+/* Compact section rhythm: preserve readable cards and touch targets. */
+main .section-pad { padding-block: 64px; }
+@media(max-width:900px) { main .section-pad { padding-block: 40px; } }

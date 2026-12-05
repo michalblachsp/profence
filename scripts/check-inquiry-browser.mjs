@@ -10,7 +10,7 @@ try {
    await route.fulfill({status:fail?503:202,contentType:'application/json',body:JSON.stringify(fail?{ok:false,error:'Test chwilowej awarii'}:{ok:true})});
   });
   for(const [path,id] of [['kontakt','contact-inquiry'],['kalkulator','calculator-form']]) {
-   await page.goto(`http://127.0.0.1:4324/${path}`);
+   await page.goto(`${process.env.INQUIRY_TEST_URL || 'http://127.0.0.1:4324'}/${path}`);
    const reject=page.locator('#pf-consent-reject');if(await reject.isVisible())await reject.click();
    const form=page.locator(`#${id}`);await form.locator('[name=email]').fill('browser-test@example.com');
    if(path==='kalkulator')await form.locator('#calc-files').setInputFiles({name:'szkic.pdf',mimeType:'application/pdf',buffer:Buffer.from('%PDF-1.7\ntest')});

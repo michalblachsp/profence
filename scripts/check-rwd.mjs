@@ -70,6 +70,8 @@ try {
     await page.locator("[name=length]").fill("20");
     assert.equal(await page.locator("[data-range=length]").inputValue(), "20");
     await page.locator("[name=height]").fill("180");
+    assert.match(await page.locator("#summary-price").innerText(), /zł brutto/);
+    await page.locator("[name=height]").fill("160");
     assert.equal(
       await page.locator("#summary-price").innerText(),
       "Wycena indywidualna",

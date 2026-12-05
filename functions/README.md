@@ -4,7 +4,7 @@ Backend adaptuje wzorzec trwałej kolejki i osobnych stanów dostarczenia z `ust
 
 - `submitInquiry`: POST `/api/inquiry`; walidacja, limity, idempotencja, trwały zapis. HTTP 202 oznacza zapis, nie dostarczenie poczty.
 - `sendInquiryEmails`: co minutę wysyła do `m.blach@sppro.io`, następnie potwierdzenie klientowi. Do 12 prób z rosnącą przerwą; po wyczerpaniu `state=failed` i log `inquiry_delivery_failed` wymagają interwencji. Aby wznowić po naprawie SMTP, ustaw w dokumencie `state=pending`, `attempts=0`, `nextAttempt=0`; zachowaj flagi dostarczenia.
-- `cleanupInquiries`: codziennie usuwa zgłoszenia po 30 dniach i liczniki po 24 h. Kopie w skrzynkach podlegają zasadom retencji korespondencji.
+- `cleanupInquiries`: codziennie usuwa roboczą kolejkę z treścią załączników po 30 dniach, archiwum `leads` i `leadConversions` po 365 dniach oraz liczniki po 24 h. Kopie w skrzynkach podlegają zasadom retencji korespondencji.
 
 Dane: dedykowana baza `profence-inquiries` w `profence-lp`, Enterprise Native, lokalizacja `europe-west1`. Wyszukiwanie kolejki używa Firestore Pipelines. Reguły odmawiają wszelkiego dostępu z przeglądarki; Admin SDK działa przez IAM. Żadne dane zgłoszeń ani sekrety nie trafiają do logów i analityki. `generate_lead` jest wysyłane wyłącznie po odpowiedzi potwierdzającej zapis i po zgodzie na analitykę.
 
@@ -61,3 +61,16 @@ node scripts/preview-inquiry-emails.mjs
 ```
 
 Wyniki: `output/email/*.html` i `output/pdf/*.pdf` (poza Gitem). Zweryfikowano HTML przy 390/800 px, wszystkie grafiki CID, składanie MIME z PDF, stany manual/partial, render PDF i polskie znaki. Nie wykonywano rzeczywistej wysyłki ani testów w aplikacjach Gmail/Outlook. Aby uruchomić nowe szablony produkcyjnie, konieczne jest wdrożenie funkcji.
+
+
+## Archiwum zgłoszeń i wycen w Firestore
+
+Nowe zgłoszenie tworzy atomowo `inquiries/{id}`, `leads/{id}` i `leadConversions/{id}` przed odpowiedzią HTTP 202. `id` to SHA-256 requestId. Ponowienie tego samego żądania nie tworzy drugiego leada; nowy formularz tworzy osobny zapis nawet dla tego samego adresu klienta. Reguły pozostają zamknięte; dostęp przez uprawnienia projektu Firebase.
+
+`leads` zastępuje na razie prosty rejestr CRM: `customer` (email, telefon, kod pocztowy), `fields` (wszystkie zwalidowane dane formularza), `formId`, `stage=new`, daty serwerowe w milisekundach Unix (`createdAt`, `updatedAt`, `expiresAt`), metadane plików (nazwa, MIME, bajty, SHA-256). Treść plików pozostaje wyłącznie w 30-dniowej kolejce.
+
+`quote` zawiera numer, datę wygenerowania szacunku, PLN, VAT, pełny wynik (także manual/partial), zakres i kopię założeń cennika z hashem. Ten sam wynik zapisany w `payload.quoteSnapshot` zasila email oraz PDF, również po aktualizacji cennika i przy ponowieniu. Formularz kontaktowy ma `quote=null`; nie wymyślamy ceny ani danych klienta, których nie podał. Snapshot z przeglądarki jest ignorowany.
+
+`source` zawiera dozwolony origin, ścieżkę bez query/hash i atrybucję kampanii po zgodzie na analitykę. Brak zgody nie blokuje zapisu zgłoszenia. Nie zbieramy dodatkowo jawnych IP, cookies ani fingerprintu urządzenia; pole `fingerprint` oznacza wyłącznie hash treści formularza do idempotencji.
+
+`delivery` przechowuje stan, liczbę prób, osobne znaczniki czasu wysyłki do obsługi/klienta, stałe Message-ID i datę zakończenia. Status sent oznacza akceptację przez SMTP, nie potwierdzenie odczytu ani doręczenia do skrzynki. Stan archiwum i kolejki aktualizuje jedna transakcja. Archiwum obejmuje nowe zgłoszenia po wdrożeniu; starych wycen nie rekonstruujemy z dzisiejszych cen.

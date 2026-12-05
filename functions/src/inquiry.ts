@@ -1,10 +1,12 @@
 import { customerEmail } from './email-template.js';
-import { quoteFor, quoteNumber, scope } from './quote.js';
+import { quoteFor, quoteNumber } from './quote.js';
 
 export class InputError extends Error {}
 export const MAX_FILES_BYTES = 500 * 1024;
 export type Attachment = { filename: string; contentType: string; content: string };
 export type Inquiry = {
+  /** Server-generated only; validateInquiry never accepts this from the browser. */
+  quoteSnapshot?: ReturnType<typeof import("./fence-pricing.js").estimateFence>;
   kind: 'contact' | 'calculator'; email: string; fields: Record<string, string>;
   attachments: Attachment[];
 };
@@ -102,7 +104,7 @@ export function buildEmail(payload: Inquiry, recipient: 'owner'|'customer', id: 
   if (recipient === 'customer') {
     const rows: [string,string][] = [['E-mail',payload.email], ...Object.entries(labels).filter(([key])=>key !== 'message' && payload.fields[key]).map(([key,label]): [string,string]=>[label,key === 'delivery' ? (payload.fields[key] === 'shared' ? 'łączona' : 'osobna') : key === 'gate' ? 'Tak' : payload.fields[key]])];
     const email = customerEmail(payload,id,rows,createdAt);
-    return { subject: email.subject, html: email.html, text: `${text}\n\nCO DALEJ?\n${email.stepsText}\n\n${payload.kind === 'calculator' ? `Zestawienie PDF w załączniku: ${quoteNumber(id)}.pdf.\n${scope}\nWażność i warunki oferty wymagają indywidualnego potwierdzenia.` : 'Odpisz na tę wiadomość i dołącz projekt lub zdjęcia miejsca montażu.'}` };
+    return { subject: email.subject, html: email.html, text: email.text };
   }
-  return { subject: `ProFence — ${title}`, text, html: `<div style="font-family:Arial,sans-serif;max-width:640px;margin:auto;color:#0f2a43"><h1>ProFence</h1><h2>${title}</h2><p style="white-space:pre-wrap">${escape(text)}</p></div>` };
+  return { subject: `ProFence — ${title} · ${payload.kind === "calculator" ? quoteFor(payload).status === "manual" ? "Do wyceny" : quoteFor(payload).status === "partial" ? "Bez bramy" : "Szacunek" : "Kontakt"} · ${quoteNumber(id)}`, text, html: `<div style="font-family:Arial,sans-serif;max-width:640px;margin:auto;color:#0f2a43"><h1>ProFence</h1><h2>${title}</h2><p style="white-space:pre-wrap">${escape(text)}</p></div>` };
 }

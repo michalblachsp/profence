@@ -7,7 +7,7 @@ try {
   let request;
   await page.route('**/api/inquiry',async route=>{request=route.request().postDataJSON();await route.fulfill({status:202,contentType:'application/json',body:'{"ok":true}'});});
   for(const path of ['kontakt','kalkulator']) {
-   await page.goto(`http://127.0.0.1:4324/${path}`);
+   await page.goto(`${process.env.INQUIRY_TEST_URL || 'http://127.0.0.1:4324'}/${path}`);
    const reject=page.locator('#pf-consent-reject');if(await reject.isVisible())await reject.click();
    const form=page.locator('form');
    await form.locator('[name=length]').fill('42');

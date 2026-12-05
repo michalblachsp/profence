@@ -10,7 +10,7 @@ Zapis decyzji o prywatności jest niezbędny do zapamiętania Twojego wyboru. Go
 
 ## 3. Wybór jednym kliknięciem
 
-- **„Akceptuję analitykę”** włącza oba wyraźnie opisane cele: statystyki GA4 oraz analizę zachowania i nagrania Clarity.
+- **„Akceptuję analitykę”** włącza oba wyraźnie opisane cele: statystyki GA4 i źródeł zapytań oraz analizę zachowania i nagrania Clarity.
 - **„Odrzucam”** pozostawia oba narzędzia wyłączone.
 - **„Dostosuj”** pozwala włączyć wyłącznie wybrane narzędzie. Opcjonalne przełączniki są domyślnie wyłączone.
 
@@ -21,6 +21,8 @@ Nie uznajemy przewijania, dalszego czytania, bezczynności ani samego otwarcia u
 | Nazwa | Dostawca / technologia | Cel | Okres | Warunek |
 | --- | --- | --- | --- | --- |
 | `profence.consent.v2` | ProFence / localStorage | Zapamiętanie wersji komunikatu, decyzji, daty i losowego identyfikatora decyzji | Uznawany za ważny przez 180 dni; zastępowany kolejnym wyborem | Zapis niezbędny do obsługi decyzji |
+| `profence.attribution.v1` | ProFence / localStorage | Pierwsze i ostatnie źródło inne niż wejście bezpośrednie: oznaczenia kampanii, strona wejścia, domena odsyłająca i czas | Do 90 dni od pierwszego zapisu, bez przedłużania; usuwany po odmowie lub wycofaniu zgody | Zgoda na statystyki i skuteczność kampanii |
+| `profence.cta.v1` | ProFence / localStorage | Ostatni kliknięty przycisk zachęcający do działania: identyfikator, strona, sekcja i czas; powiązanie z zapytaniem | Do 90 dni od kliknięcia; zastępowany kolejnym kliknięciem, usuwany po odmowie lub wycofaniu zgody | Zgoda na statystyki i skuteczność kampanii |
 | `_ga` | Google Analytics / cookie własne | Rozróżnienie przeglądarek w statystykach | Do 180 dni w konfiguracji strony | Zgoda na GA4 |
 | `_ga_F8EKWQ3239` | Google Analytics / cookie własne | Stan sesji pomiarowej | Do 180 dni w konfiguracji strony | Zgoda na GA4 |
 | `_clck` | Microsoft Clarity / cookie własne | Pseudonimowy identyfikator przeglądarki i preferencje Clarity | Zwykle do 1 roku; usuwany przez stronę po wycofaniu zgody w zakresie dostępnym skryptowi | Zgoda na Clarity |
@@ -38,6 +40,8 @@ Clarity analizuje widok strony, kliknięcia i przewijanie; pola i formularze są
 
 Szczegóły odbiorców, transferów poza EOG, retencji po stronie dostawców i praw są w [polityce prywatności](/polityka-prywatnosci).
 
+Za zgodą na statystyki zapisujemy w naszej bazie źródło zapytania i oznaczenia kampanii razem z pseudonimowym numerem konwersji. Służy to porównywaniu liczby zapytań i kosztu reklam. Nie zapisujemy surowych identyfikatorów kliknięć reklam. Bez zgody zapytanie zostaje przyjęte, a źródło oznaczone jako nieustalone. Nie włączamy piksela Meta ani remarketingu.
+
 ## 6. Zmiana i wycofanie
 
 Otwórz **„Ustawienia prywatności”** w stopce. Możesz wybrać „Odrzucam” lub zmienić pojedyncze cele i kliknąć „Zapisz wybór”. Wycofanie jest dostępne w tym samym panelu co akceptacja. Jeśli narzędzie już działa, strona odświeży się, aby zatrzymać jego dalsze działanie. Dokończ wcześniej wypełnianie formularza.
@@ -50,4 +54,4 @@ Możesz pobrać z panelu potwierdzenie bieżącej decyzji w formacie JSON. Zawie
 
 Opcjonalne zapisy i odczyty wymagają uprzedniej zgody zgodnie z art. 399 Prawa komunikacji elektronicznej, a związane z nimi przetwarzanie danych opieramy na art. 6 ust. 1 lit. a RODO. Zapis wyboru służy wyłącznie obsłudze ustawień prywatności.
 
-Wersja dokumentu i panelu: **2026-12-05.2**. Istotna zmiana celów powoduje ponowne zapytanie o zgodę. Więcej: [cookies GA4](https://support.google.com/analytics/answer/11397207), [prywatność Google](https://policies.google.com/privacy), [prywatność Microsoft](https://www.microsoft.com/pl-pl/privacy/privacystatement).
+Wersja dokumentu i panelu: **2026-12-05.3**. Istotna zmiana celów powoduje ponowne zapytanie o zgodę. Więcej: [cookies GA4](https://support.google.com/analytics/answer/11397207), [prywatność Google](https://policies.google.com/privacy), [prywatność Microsoft](https://www.microsoft.com/pl-pl/privacy/privacystatement).

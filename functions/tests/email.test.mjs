@@ -42,14 +42,19 @@ test("customer variants escape input, have no placeholders and preserve pricing 
       const q = quoteFor(p);
       assert.match(mail.html, /6\.12\.2026/);
       if (q.status === "manual") {
-        assert.match(mail.html, /Wycena indywidualna/);
-        assert.doesNotMatch(mail.html, /Razem brutto/);
+        assert.match(mail.html, /Przygotujemy indywidualną wycenę/);
+        assert.doesNotMatch(
+          mail.html,
+          /Szacunek brutto|Sprawdź wycenę|Wycena PDF/,
+        );
+        assert.match(mail.subject, /Konfiguracja przyjęta/);
+        assert.match(mail.text, /bez ceny/);
       } else {
         assert.ok(mail.html.includes(money(q.net)));
         assert.ok(mail.html.includes(money(q.gross)));
       }
       if (q.status === "partial")
-        assert.match(mail.html, /Częściowy szacunek bez bramy/);
+        assert.match(mail.html, /Szacunek brutto bez bramy/);
     } else assert.doesNotMatch(mail.html, /PDF w załączniku/);
   }
 });
@@ -123,4 +128,33 @@ test("PDF handles manual, partial, Polish text and maximum free-form input", asy
     assert.ok(pdf.content.length > 5000);
     assert.ok(pdf.content.length < 500000);
   }
+});
+
+test("short plot sections fit one PDF page; long descriptions paginate", async () => {
+  const pageCount = async (patch) => {
+    const attachments = await buildInquiryAttachments(
+      payload(patch),
+      "customer",
+      id,
+      date,
+    );
+    const pdf = attachments.find(
+      (a) => a.contentType === "application/pdf",
+    ).content;
+    return [...pdf.toString("latin1").matchAll(/\/Type \/Page\b/g)].length;
+  };
+  assert.equal(
+    await pageCount({
+      lengthMode: "plot",
+      plotLength: "30",
+      plotWidth: "20",
+      color: "Teak",
+      surface: "Szczotkowana",
+      ground: "Beton",
+    }),
+    1,
+  );
+  assert.ok(
+    (await pageCount({ message: "Linia opisu inwestycji\n".repeat(170) })) > 2,
+  );
 });

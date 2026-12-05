@@ -9,8 +9,8 @@ const links = [{label:"Modele ogrodzeń",href:"/#modele"},{label:"Bramy i furtki
   <div class="pf-wrap header-inner">
     <Brand dark={overlay} />
     <nav class="desktop-nav" aria-label="Nawigacja główna">{links.map(link => <a href={link.href} aria-current={Astro.url.pathname.startsWith(link.href) && !link.href.startsWith('/#') ? 'page' : undefined}>{link.label}</a>)}</nav>
-    <a class="pf-button desktop-quote" href={quoteHref}>Wyceń ogrodzenie</a>
-    <details class="mobile-nav"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Nawigacja mobilna">{links.map(link => <a href={link.href} aria-current={Astro.url.pathname.startsWith(link.href) && !link.href.startsWith('/#') ? 'page' : undefined}>{link.label}</a>)}<a class="pf-button" href={quoteHref}>Wyceń ogrodzenie</a></nav></details>
+    <a class="pf-button desktop-quote" href={quoteHref} data-cta-id="header_desktop_quote">Wyceń ogrodzenie</a>
+    <details class="mobile-nav"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Nawigacja mobilna">{links.map(link => <a href={link.href} aria-current={Astro.url.pathname.startsWith(link.href) && !link.href.startsWith('/#') ? 'page' : undefined}>{link.label}</a>)}<a class="pf-button" href={quoteHref} data-cta-id="header_mobile_quote">Wyceń ogrodzenie</a></nav></details>
   </div>
 </header>
 <script>

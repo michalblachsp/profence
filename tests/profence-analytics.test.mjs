@@ -4,14 +4,14 @@ import {randomUUID} from 'node:crypto';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 const source=readFileSync(new URL('../public/profence/privacy.js',import.meta.url),'utf8');
-const saved=(analytics,recordings,time=Date.now())=>({version:'2026-12-05.2',analytics,recordings,time});
-function boot(consent=null,hostname='profence-lp.web.app'){
- const elements=new Map(),scripts=[],storage=new Map(consent?[['profence.consent.v2',JSON.stringify(consent)]]:[]);let reloads=0;
+const saved=(analytics,recordings,time=Date.now())=>({version:'2026-12-05.3',analytics,recordings,time});
+function boot(consent=null,hostname='profence-lp.web.app',options={}){
+ const listeners={}; const elements=new Map(),scripts=[],storage=new Map(consent?[['profence.consent.v2',JSON.stringify(consent)]]:[]);let reloads=0; for(const [k,v] of Object.entries(options.storage||{}))storage.set(k,v);
  const element=id=>{if(!elements.has(id))elements.set(id,{hidden:true,checked:false,setAttribute(){},addEventListener(k,v){this[k]=v;},focus(){}});return elements.get(id);};
- const document={getElementById:element,querySelectorAll:()=>[],createElement:()=>({}),head:{appendChild:s=>scripts.push(s)},cookie:'',referrer:'https://example.com/?email=private@example.com',addEventListener(){}};
+ const document={getElementById:element,querySelectorAll:()=>[],createElement:()=>({}),head:{appendChild:s=>scripts.push(s)},cookie:'',referrer:'https://example.com/?email=private@example.com',addEventListener(k,v){listeners[k]=v;}};
  const window={addEventListener(){}};
- runInNewContext(source,{window,document,location:{hostname,origin:'https://'+hostname,pathname:'/kontakt',search:'?email=private@example.com&utm_source=google&utm_campaign=user@example.com',reload:()=>reloads++},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},crypto:{randomUUID},URL,URLSearchParams,Date,Element:class{}});
- return{element,scripts,window,storage,reloads:()=>reloads};
+ runInNewContext(source,{window,document,location:{hostname,origin:'https://'+hostname,pathname:'/kontakt',search:options.search??'?email=private@example.com&utm_source=google&utm_campaign=user@example.com',reload:()=>reloads++},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},crypto:{randomUUID},URL,URLSearchParams,Date,Element:class{}});
+ return{element,scripts,window,storage,listeners,reloads:()=>reloads};
 }
 test('no tracking before choice; one-click acceptance and equally direct rejection',()=>{
  const a=boot();assert.equal(a.scripts.length,0);assert.equal(a.element('pf-consent').hidden,false);
@@ -39,4 +39,22 @@ test('campaign, URL, event parameters exclude personal payloads',()=>{
 });
 test('production custom domain enables consented analytics',()=>{
  for(const host of ['profence.pro','www.profence.pro'])assert.equal(boot(saved(true,true),host).scripts.length,2);
+});
+
+test('attribution requires consent, strips PII and survives internal navigation without resetting the window',()=>{
+ const denied=boot();assert.equal(denied.window.profenceAttribution(),null);assert.equal(denied.storage.has('profence.attribution.v1'),false);
+ const a=boot(saved(true,false),'profence.pro',{search:'?utm_source=google&utm_medium=cpc&utm_id=123456789&utm_campaign=ogrodzenia&utm_content=user@example.com&email=private@example.com'});
+ const attr=a.window.profenceAttribution();assert.equal(attr.last.campaign_id,'123456789');assert.equal(attr.last.content,'');assert.equal(JSON.stringify(attr).includes('private@example.com'),false);
+ const b=boot(saved(true,false),'profence.pro',{search:'',storage:{'profence.attribution.v1':a.storage.get('profence.attribution.v1')}});
+ // The stub uses an external referrer; last touch changes but first touch and expiry remain.
+ assert.equal(b.window.profenceAttribution().first.source,'google');assert.equal(JSON.parse(b.storage.get('profence.attribution.v1')).expiresAt,JSON.parse(a.storage.get('profence.attribution.v1')).expiresAt);
+ a.element('pf-consent-reject').click();assert.equal(a.window.profenceAttribution(),null);assert.equal(a.storage.has('profence.attribution.v1'),false);
+});
+test('accepted lead emits once per submission ID; invalid signals and no-consent never emit',()=>{
+ const a=boot(saved(true,false));const id=randomUUID();const before=a.window.dataLayer.length;
+ a.listeners['profence:inquiry-submitted']({detail:{formId:'contact',requestId:id}});
+ a.listeners['profence:inquiry-submitted']({detail:{formId:'contact',requestId:id}});
+ a.listeners['profence:inquiry-submitted']({detail:{formId:'contact'}});
+ assert.equal(a.window.dataLayer.length,before+1);assert.equal(a.window.dataLayer.at(-1)[1],'generate_lead');
+ const denied=boot();denied.listeners['profence:inquiry-submitted']({detail:{formId:'contact',requestId:id}});assert.equal(denied.window.dataLayer.filter(x=>x[1]==='generate_lead').length,0);
 });

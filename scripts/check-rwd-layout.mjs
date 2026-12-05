@@ -7,25 +7,13 @@ const browser = await (engine === "webkit"
   ? webkit.launch()
   : chromium.launch({ channel: "chrome", headless: true }));
 const origin = process.env.RWD_URL || "http://127.0.0.1:4323";
-const seed = await browser.newPage();
-await seed.goto(origin + "/poradnik");
-const articles = await seed
-  .locator('a[href^="/poradnik/"]')
-  .evaluateAll((es) => [...new Set(es.map((e) => e.getAttribute("href")))]);
-await seed.close();
-const routes = [
-  "/",
-  "/kalkulator",
-  "/kontakt",
-  "/dla-inwestorow",
-  "/poradnik",
-  ...articles,
-  "/poradnik/autorzy/michal-blach",
-  "/cookies",
-  "/polityka-prywatnosci",
-  "/regulamin",
-  "/404",
-];
+const sitemapResponse = await fetch(new URL('/sitemap.xml', origin));
+if (!sitemapResponse.ok) throw new Error(`Sitemap HTTP ${sitemapResponse.status}`);
+const sitemap = await sitemapResponse.text();
+const routes = [...new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
+  .map(([, url]) => new URL(url).pathname))];
+if (!routes.length) throw new Error('No routes found in sitemap');
+routes.push('/404');
 const results = [];
 for (const width of engine === "webkit"
   ? [320, 390, 768, 1440]
@@ -38,7 +26,10 @@ for (const width of engine === "webkit"
     const errors = [];
     const handler = (e) => errors.push(e.message);
     page.on("pageerror", handler);
-    const res = await page.goto(origin + route);
+    // Test the fallback for a missing URL: requesting /404 directly may return
+    // HTTP 200 on a static preview server even though missing pages return 404.
+    const requestPath = route === '/404' ? '/__profence_missing_page__' : route;
+    const res = await page.goto(origin + requestPath);
     await page.evaluate(() => document.fonts.ready);
     if (await page.locator("#pf-consent-reject").isVisible())
       await page.locator("#pf-consent-reject").click();
