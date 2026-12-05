@@ -1,0 +1,43 @@
+---
+import policy from '../../config/consent-policy.json';
+---
+<section id="consent-banner" class="consent-banner" aria-label="Ustawienia prywatności" hidden>
+  <strong>{policy.title}</strong>
+  <p>{policy.description} Wybierając „Akceptuj wszystkie”, zgadzasz się na analitykę Google Analytics 4 i Microsoft Clarity oraz pomiar skuteczności reklam Google Ads. Personalizacja reklam i remarketing pozostają wyłączone. <a href="/cookies">Szczegóły cookies</a>.</p>
+  <div class="consent-actions">
+    <button type="button" data-consent-action="reject">Odrzuć opcjonalne</button>
+    <button type="button" data-consent-action="open">Dostosuj</button>
+    <button type="button" data-consent-action="accept">Akceptuj wszystkie</button>
+  </div>
+  <p data-consent-status role="status"></p>
+</section>
+<dialog id="consent-dialog" class="consent-dialog" aria-labelledby="consent-heading">
+  <h2 id="consent-heading">Ustawienia prywatności</h2>
+  <p>Administratorem danych jest Software Partner sp. z o.o. Wybór jest dobrowolny. Możesz go zmienić w stopce strony.</p>
+  <div class="consent-option"><strong>Niezbędne: zawsze aktywne</strong><p>Zapis decyzji o zgodzie i obsługa formularzy. Nie wymagają zgody na analitykę.</p></div>
+  <label class="consent-option consent-toggle"><input type="checkbox" id="consent-statistics" /><span><strong>Analityka: opcjonalna</strong><span>{policy.statistics}. Pomiar odwiedzin i kliknięć oraz nagrania sesji z maskowanymi formularzami.</span></span></label>
+  <label class="consent-option consent-toggle"><input type="checkbox" id="consent-ads-measurement" /><span><strong>Pomiar skuteczności reklam Google Ads: opcjonalny</strong><span>{policy.adsMeasurement}</span></span></label>
+  <div class="consent-option"><strong>Personalizacja reklam: wyłączona</strong><p>{policy.marketing}</p></div>
+  <p>Decyzję zapamiętujemy na {policy.validDays} dni. Potwierdzenia decyzji przechowujemy w Firestore przez maksymalnie {policy.receiptDays} dni, z uwzględnieniem czasu automatycznego usuwania. Nie dołączamy do nich danych z formularzy.</p>
+  <p>Wycofanie zgody odświeży stronę, aby zatrzymać działające skrypty. Niezapisane dane formularza mogą zostać utracone.</p>
+  <p><a href="/polityka-prywatnosci">Polityka prywatności</a> · <a href="/cookies">Lista cookies i technologii</a></p>
+  <small id="consent-receipt-info"></small>
+  <div class="consent-actions">
+    <button type="button" data-consent-action="reject">Odrzuć opcjonalne</button>
+    <button type="button" data-consent-action="save">Zapisz wybór</button>
+    <button type="button" data-consent-action="close">Zamknij</button>
+  </div>
+  <p data-consent-status role="status"></p>
+</dialog>
+<style>
+  .consent-banner,.consent-dialog{font-family:"Geist",Arial,sans-serif;background:#fff;color:#334155;border:1px solid #cbd5e1;border-radius:18px;padding:24px;box-shadow:0 8px 40px #0f172a26;font-size:16px;line-height:1.5}
+  .consent-banner{position:fixed;bottom:20px;left:20px;width:min(680px,calc(100% - 40px));max-height:85dvh;overflow:auto;z-index:150}
+  .consent-banner[hidden]{display:none}.consent-banner>strong{font-size:20px}.consent-banner p,.consent-dialog p{margin:10px 0}
+  .consent-dialog{width:min(660px,calc(100% - 32px));max-height:90dvh;margin:auto;overflow:auto}.consent-dialog::backdrop{background:#0f172a80}
+  .consent-dialog h2{font-size:24px;font-weight:700;margin:0 0 12px}.consent-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .consent-actions button{flex:1 1 140px;border:1px solid #0362BC;border-radius:10px;background:white;color:#0362bc;padding:12px 14px;min-height:46px;font:inherit;font-weight:600;cursor:pointer}
+  .consent-actions button:hover{background:#e6f2fd}.consent-actions button:disabled{opacity:.6;cursor:wait}.consent-actions button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #0362BC;outline-offset:3px}
+  a{color:#0362bc;text-decoration:underline}.consent-option{padding:16px 0;border-bottom:1px solid #e2e8f0}.consent-toggle{display:flex;gap:14px;align-items:flex-start}.consent-toggle input{margin-top:5px;accent-color:#047beb;width:22px;height:22px;flex-shrink:0}.consent-toggle span span{display:block;margin-top:5px}
+  small{display:block;font-size:13px;overflow-wrap:anywhere}[data-consent-status]:empty{display:none}
+  @media(max-width:480px){.consent-banner{bottom:12px;left:12px;width:calc(100% - 24px);padding:18px}.consent-actions{gap:8px}.consent-actions button{flex-basis:100%}.consent-dialog{padding:20px}}
+</style>

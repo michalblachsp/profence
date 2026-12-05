@@ -1,0 +1,157 @@
+{
+  "metaTitle": "Błędy w protokołach serwisowych – jak ich unikać? | Usterka",
+  "intro": "Ogólny opis naprawy, niejasny status i rozproszone załączniki utrudniają odtworzenie wykonanej pracy. Sprawdź najczęstsze błędy w protokołach serwisowych oraz odpowiedzi na pytania o ich stosowanie i przechowywanie.",
+  "answerTitle": "",
+  "answer": "",
+  "diagramLabel": "",
+  "diagramSteps": [],
+  "insightLabel": "",
+  "insights": [],
+  "sections": [
+    {
+      "id": "bledy",
+      "title": "Cztery błędy, które utrudniają odtworzenie pracy",
+      "blocks": [
+        {
+          "kind": "card",
+          "title": "Ogólny opis „usterka usunięta”",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Nie pozwala ustalić przyczyny problemu ani wykorzystać poprzedniej diagnozy. Zapisz wykonane działania i rezultat testu."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Niejasna identyfikacja urządzenia",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "„Klimatyzator na piętrze” może oznaczać kilka różnych urządzeń. Podaj identyfikator i dokładną lokalizację."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Zamknięta wizyta traktowana jako sprawna maszyna",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Jeśli potrzebna jest część lub kolejny etap prac, opisz to niezależnie od statusu zakończenia wizyty."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Brak potrzebnych zdjęć lub rozproszone pliki",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Fotografie nie są konieczne przy każdej pracy. Gdy pomagają udokumentować stan przed i po, przechowuj je z właściwym zgłoszeniem i protokołem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Pytania o wzór protokołu serwisowego",
+      "blocks": [
+        {
+          "kind": "card",
+          "title": "Czy wzór można edytować w Wordzie?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Tak. Plik DOCX można uzupełnić i dostosować do organizacji. PDF służy do wydruku. Sprawdź zakres formularza przed zastosowaniem do konkretnej usługi."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czy protokół musi mieć podpis klienta?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Sposób potwierdzenia należy ustalić zgodnie z umową i wymaganiami dotyczącymi danej usługi. Wzór zawiera miejsce na odbiór i podpis, jeśli jest wymagany; nie przesądza wymogów konkretnego zlecenia."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czym protokół różni się od zlecenia serwisowego?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Zlecenie określa, co ma zostać wykonane. Protokół dokumentuje rzeczywiście wykonane czynności i ich rezultat. Warto połączyć je numerem sprawy."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czy można użyć wzoru jako protokołu naprawy?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Tak, po dostosowaniu do zakresu naprawy i wymagań zlecenia. Trzeba wskazać problem, diagnozę, czynności oraz wynik. Nie jest to specjalistyczny formularz dla wszystkich rodzajów urządzeń."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czy jeden protokół może obejmować kilka urządzeń?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Jeśli dopuszczają to wymagania usługi i uzgodnienia z klientem, opisz czynności oraz wynik osobno dla każdego urządzenia. Przy złożonych pracach oddzielne dokumenty ułatwiają odtworzenie historii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dokumentacja-w-systemie",
+      "title": "Jak przechowywać protokół po zakończeniu pracy?",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Przy większej liczbie zleceń sam formularz nie wystarcza. Dokument powinien być możliwy do odnalezienia po numerze zgłoszenia i urządzeniu, razem ze zdjęciami oraz informacjami o dalszych działaniach."
+        },
+        {
+          "kind": "link",
+          "text": "Dokumentacja serwisowa: protokoły, zdjęcia i historia napraw",
+          "href": "/blog/dokumentacja-serwisowa"
+        },
+        {
+          "kind": "link",
+          "text": "Zobacz cały proces obsługi zgłoszeń serwisowych",
+          "href": "/blog/zgloszenia-serwisowe-od-zgloszenia-do-zamkniecia"
+        },
+        {
+          "kind": "callout",
+          "title": "Zakres Usterki",
+          "text": "Usterka pozwala powiązać zgłoszenie z elementem infrastruktury, przypisać osobę odpowiedzialną oraz dodawać komentarze, zdjęcia i pliki. Nie oznacza to automatycznego generowania formalnego protokołu. Jeśli potrzebny jest osobny dokument, przygotuj go według wymaganego wzoru i dołącz do zgłoszenia."
+        }
+      ]
+    }
+  ],
+  "midCtaAfter": -1,
+  "midCta": {
+    "title": "Połącz protokół z historią zgłoszenia",
+    "text": "Porozmawiajmy o dokumentacji i obsłudze zgłoszeń w Twojej organizacji.",
+    "label": "Umów demo"
+  },
+  "finalCta": {
+    "title": "Połącz protokół z historią zgłoszenia",
+    "text": "Zobacz, jak połączyć urządzenia, zgłoszenia, zdjęcia i pliki w jednym procesie pracy zespołu.",
+    "label": "Umów demo"
+  },
+  "introBlocks": [
+    {
+      "kind": "link",
+      "text": "Potrzebujesz formularza? Pobierz wzór PDF lub Word i zobacz wypełniony przykład.",
+      "href": "/blog/protokol-serwisowy-wzor"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="48" fill="#F8FAFC"/>
+  <circle cx="126" cy="126" r="92" fill="url(#paint0_radial)" opacity="0.9"/>
+  <circle cx="520" cy="520" r="108" fill="url(#paint1_radial)" opacity="0.8"/>
+  <rect x="188" y="96" width="264" height="448" rx="40" fill="#0F172A"/>
+  <rect x="204" y="118" width="232" height="404" rx="28" fill="url(#paint2_linear)"/>
+  <rect x="274" y="106" width="92" height="8" rx="4" fill="#334155"/>
+  <circle cx="320" cy="493" r="17" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <circle cx="320" cy="493" r="5" fill="#94A3B8"/>
+  <rect x="234" y="162" width="172" height="72" rx="22" fill="#FFFFFF" fill-opacity="0.1" stroke="#C4B5FD" stroke-opacity="0.45"/>
+  <text x="320" y="206" text-anchor="middle" fill="#E2E8F0" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="700">Wallet</text>
+  <path d="M320 244V280" stroke="#A78BFA" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <rect x="252" y="286" width="136" height="84" rx="26" fill="#6D5EFC"/>
+  <rect x="274" y="308" width="92" height="12" rx="6" fill="#EDE9FE"/>
+  <rect x="274" y="332" width="64" height="12" rx="6" fill="#DDD6FE" opacity="0.95"/>
+  <rect x="360" y="318" width="12" height="12" rx="6" fill="#38BDF8"/>
+  <path d="M252 328H196" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M388 328H444" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M320 370V412" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <rect x="122" y="286" width="68" height="68" rx="18" transform="rotate(45 122 286)" fill="#0EA5E9"/>
+  <rect x="454" y="286" width="68" height="68" rx="18" transform="rotate(45 454 286)" fill="#8B5CF6"/>
+  <rect x="286" y="418" width="68" height="68" rx="18" transform="rotate(45 286 418)" fill="#14B8A6"/>
+  <path d="M160 334L172 322L184 334L172 346L160 334Z" fill="#E0F2FE"/>
+  <path d="M492 334L504 322L516 334L504 346L492 334Z" fill="#F3E8FF"/>
+  <path d="M324 466L336 454L348 466L336 478L324 466Z" fill="#CCFBF1"/>
+  <path d="M320 392L214 446" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.9"/>
+  <path d="M320 392L426 446" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.9"/>
+  <path d="M254 328L196 328" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.85"/>
+  <path d="M386 328L444 328" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.85"/>
+  <circle cx="172" cy="334" r="7" fill="#E2E8F0"/>
+  <circle cx="504" cy="334" r="7" fill="#E2E8F0"/>
+  <circle cx="336" cy="466" r="7" fill="#E2E8F0"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(126 126) rotate(90) scale(92)">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 520) rotate(90) scale(108)">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint2_linear" x1="320" y1="118" x2="320" y2="522" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>

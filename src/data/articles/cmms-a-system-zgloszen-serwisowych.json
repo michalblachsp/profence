@@ -1,0 +1,99 @@
+{
+  "metaTitle": "CMMS a system zgłoszeń serwisowych: różnice | Usterka",
+  "intro": "System zgłoszeń koncentruje się na obsłudze konkretnych spraw. CMMS obejmuje szerszy proces utrzymania infrastruktury i urządzeń.",
+  "answerTitle": "",
+  "answer": "",
+  "diagramLabel": "",
+  "diagramSteps": [],
+  "insightLabel": "Jeden proces utrzymania",
+  "insights": [],
+  "sections": [
+    {
+      "id": "przyklad-awarii",
+      "title": "Jedna awaria, dwa zakresy obsługi",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Różnicę najlepiej zobaczyć na przykładzie: w systemie zgłoszeń pracownik informuje, że pompa nie działa. Kierownik przypisuje technika, który wykonuje naprawę i zamyka zadanie."
+        },
+        {
+          "kind": "paragraph",
+          "text": "W CMMS ta sama awaria może być również elementem historii pompy, powiązanej z jej wcześniejszymi naprawami, harmonogramem konserwacji i danymi dotyczącymi eksploatacji."
+        }
+      ]
+    },
+    {
+      "id": "porownanie",
+      "title": "Porównanie systemu zgłoszeń i CMMS",
+      "blocks": [
+        {
+          "kind": "table",
+          "headers": [
+            "Obszar",
+            "System zgłoszeń",
+            "System CMMS"
+          ],
+          "rows": [
+            [
+              "Obsługa awarii",
+              "Przyjęcie i realizacja zgłoszenia",
+              "Obsługa awarii powiązana z utrzymaniem urządzenia"
+            ],
+            [
+              "Przypisanie technika",
+              "Zazwyczaj dostępne",
+              "Zazwyczaj dostępne"
+            ],
+            [
+              "Historia napraw",
+              "Historia zgłoszeń, czasem powiązana z urządzeniem",
+              "Historia utrzymania konkretnego zasobu"
+            ],
+            [
+              "Przeglądy i konserwacje",
+              "Zależnie od systemu",
+              "Jeden z głównych obszarów"
+            ],
+            [
+              "Ewidencja urządzeń",
+              "Podstawowa lub rozbudowana",
+              "Istotny element zarządzania"
+            ],
+            [
+              "Części zamienne",
+              "Nie zawsze dostępne",
+              "Często obsługiwane przez odpowiedni moduł"
+            ],
+            [
+              "Analiza utrzymania ruchu",
+              "Podstawowe zestawienia lub raporty",
+              "Szersze możliwości analizy prac i urządzeń, często z modułem BI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zakres-funkcji",
+      "title": "Liczy się zakres funkcji",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Granica nie zawsze jest wyraźna. System zgłoszeń z ewidencją urządzeń, zadaniami cyklicznymi i historią napraw może już realizować znaczną część podstawowych zadań CMMS. Dlatego nazwa oprogramowania ma mniejsze znaczenie niż funkcje, z których rzeczywiście korzysta zespół."
+        }
+      ]
+    }
+  ],
+  "midCtaAfter": -1,
+  "midCta": {
+    "title": "Połącz zgłoszenia z urządzeniami",
+    "text": "Sprawdź obsługę awarii i planowanych prac w jednym systemie.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "finalCta": {
+    "title": "Zacznij od uporządkowania prac technicznych",
+    "text": "Jeśli awarie obsługujesz w jednym miejscu, przeglądy planujesz w Excelu, a historia urządzeń znajduje się w osobnych dokumentach, warto połączyć te informacje w jeden proces. Sprawdź, jak Usterka pomaga zarządzać zgłoszeniami, urządzeniami i powtarzalnymi zadaniami technicznymi.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "introBlocks": []
+}

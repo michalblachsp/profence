@@ -1,0 +1,1273 @@
+---
+import "../../styles/section-navigation.css";
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/layout/Header.astro";
+import Footer from "../../components/layout/Footer.astro";
+import PricingCalculator from "../../components/sections/PricingCalculator.astro";
+import SubscriptionDetails from "../../components/sections/SubscriptionDetails.astro";
+import { plans, comparison, pricingFaq } from "../../data/pricing";
+---
+
+<Layout
+  title="Cennik abonamentu | usterka.net"
+  description="Poznaj plan FREE i porównaj pakiety START, BUSINESS i PRO. Wybierz plan Usterki dopasowany do potrzeb organizacji lub porozmawiaj o wdrożeniu Enterprise."
+  ogImage="/og/usterka-pricing-v1.jpg"
+  ogImageWidth={1200}
+  ogImageHeight={630}
+  ogImageType="image/jpeg"
+  ogImageAlt="Usterka.net: cennik pakietów FREE, START, BUSINESS i PRO"
+  breadcrumbItems={[
+    { name: "Strona główna", path: "/" },
+    { name: "Abonament", path: "/cennik/abonament" },
+  ]}
+>
+  <Header />
+  <main id="main-content" class="pricing-page">
+    <nav class="pricing-section-nav" aria-label="Sekcje cennika">
+      <span class="pricing-nav-label">Przejdź do sekcji</span>
+      <button class="home-nav-toggle" type="button" aria-expanded="false" aria-controls="pricing-section-links">Sekcje <span aria-hidden="true">☰</span></button>
+      <div id="pricing-section-links">
+        <a href="#trial-title">14 dni bezpłatnie<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#free-title">Plan <strong>FREE</strong><span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#paid-plans-title">Płatne pakiety<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#porownanie">Porównanie pakietów<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#za-kogo-placisz">Za kogo płacisz?<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#kalkulator">Kalkulator kosztów<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#pomoc-w-uruchomieniu">Pomoc i wdrożenie<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#pricing-detail-2">Oznaczenia QR<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#pricing-detail-3">Urządzenia<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#pricing-detail-4">Enterprise<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+        <a href="#pricing-faq-title">Pytania i odpowiedzi<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>
+      </div>
+    </nav>
+    <section class="plans-section trial-intro-section" aria-labelledby="pricing-title">
+      <div class="pricing-container">
+        <header class="pricing-heading">
+          <p class="eyebrow">Cennik</p>
+          <h1 id="pricing-title">
+            Wybierz zakres <span>dla swojego zespołu</span>
+          </h1>
+        </header>
+        <section class="pricing-trial" aria-labelledby="trial-title">
+          <div class="pricing-trial-copy">
+            <p class="eyebrow">14 DNI BEZPŁATNIE · WSZYSTKIE MODUŁY</p>
+            <h2 id="trial-title">Sprawdź pełne możliwości Usterki przez 14 dni</h2>
+            <p>Przetestuj <strong>wszystkie moduły z pakietów START, BUSINESS i PRO</strong> na własnych zgłoszeniach i procesach:</p>
+            <ul class="pricing-trial-modules" role="list">
+              <li><strong>Obsługa usterek i przeglądy</strong></li>
+              <li><strong>Procedury i zgłoszenia QR</strong></li>
+              <li><strong>Raporty i tablice pracy</strong></li>
+              <li><strong>Centrum operacyjne</strong></li>
+            </ul>
+          </div>
+          <div class="pricing-trial-action">
+            <a class="pricing-button button-primary" href="https://app2.usterka.net/register" data-analytics-cta="pricing_intro_trial">Wypróbuj wszystkie moduły przez 14 dni</a>
+            <p class="pricing-trial-reassurance">Bez karty płatniczej.</p>
+            <p class="pricing-trial-note">Usługi wdrożeniowe, szkolenia, dedykowane integracje i konfiguracje wymagające pracy naszego zespołu są wyceniane osobno.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="plans-section plan-selection-section" aria-labelledby="plan-selection-title">
+      <div class="pricing-container">
+        <header class="pricing-plans-transition">
+          <p class="eyebrow">Po 14 dniach</p>
+          <h2 id="plan-selection-title">Wybierz plan po okresie próbnym</h2>
+          <p>Bezpłatny <strong>FREE</strong> z podstawowymi funkcjami lub płatny pakiet <strong>START</strong>, <strong>BUSINESS</strong> albo <strong>PRO</strong>.</p>
+        </header>
+        <article class="free-plan" aria-labelledby="free-title">
+          <div>
+            <p class="eyebrow"><strong>FREE</strong> · 0 zł miesięcznie</p><h2 id="free-title">
+              Zacznij od pierwszych zgłoszeń
+            </h2><p>
+              Dla jednej osoby, która chce uporządkować zgłoszenia i sprawdzić
+              system bez zobowiązań.
+            </p><a
+              class="pricing-button button-primary"
+              href="https://app2.usterka.net/register"
+              data-analytics-cta="pricing_free"
+              >Załóż bezpłatną organizację <span aria-hidden="true">→</span></a
+            >
+          <a class="billing-anchor" href="#za-kogo-placisz"
+            >Za kogo płacisz? <span>Zobacz przykład dla zespołu →</span></a
+          >
+          </div>
+          <div class="free-plan-details">
+            <ul role="list">
+              <li>
+                Jedna organizacja i jedno konto operacyjne administratora do
+                konfiguracji oraz obsługi spraw.
+              </li>
+              <li>
+                <strong>10 nowych zgłoszeń miesięcznie</strong> w całej organizacji.
+              </li>
+              <li>Bezpłatne konta zgłaszających bez limitu.</li>
+              <li>
+                Statusy, priorytety i kategorie; opisy, zdjęcia, komentarze i
+                historia zgłoszeń.
+              </li>
+              <li>Samodzielne uruchomienie.</li>
+            </ul><p class="free-plan-note">
+              Po wykorzystaniu limitu możesz nadal obsługiwać istniejące sprawy
+              i przeglądać historię. Aby tworzyć kolejne zgłoszenia, przejdź na
+              <strong>START</strong> lub poczekaj na następny miesiąc.
+            </p>
+          </div>
+        </article>
+        <header class="paid-plans-heading">
+          <p class="eyebrow">Plany abonamentowe</p>
+          <h2 id="paid-plans-title">Więcej możliwości dla Twojego zespołu</h2>
+          <p>Wybierz <strong>START</strong>, <strong>BUSINESS</strong> lub <strong>PRO</strong>. Płacisz za konta operacyjne.</p>
+        </header>
+        <div class="plans-grid" role="group" aria-labelledby="paid-plans-title">
+          {
+            plans.map((plan, i) => (
+              <article
+                id={`plan-${plan.name.toLowerCase()}`}
+                class:list={[
+                  "plan-card",
+                  { featured: i === 1, premium: i === 2 },
+                ]}
+                aria-labelledby={`title-${plan.name}`}
+              >
+                <div class="plan-ribbon">
+                  {i === 1
+                    ? "Rekomendowany"
+                    : i === 2
+                      ? "Pełna kontrola"
+                      : "Dobry początek"}
+                </div>
+                <div class="plan-top">
+                  <div class="plan-label">
+                    <>
+                      <span class="plan-icon">
+                        <img
+                          src={`/pricing-plans/${plan.icon}`}
+                          alt=""
+                          width="24"
+                          height="24"
+                        />
+                      </span>
+                      <span class="plan-badge">{plan.badge}</span>
+                    </>
+                  </div>
+                  <h2 id={`title-${plan.name}`}>Pakiet <strong>{plan.name}</strong></h2>
+                  <p class="plan-description">{plan.description}</p>
+                  <div class="plan-price">
+                    <>
+                      <strong data-price={plan.price}>{plan.price}</strong>
+                      <span>
+                        zł netto<small>konto operacyjne / miesiąc</small>
+                      </span>
+                    </>
+                  </div>
+                  <p class="annual-total" data-total={plan.price}>
+                    Rozliczane co miesiąc
+                  </p>
+                </div>
+                <div class="plan-body">
+                  <p class="list-heading">
+                    {i === 0 ? plan.featuresHeading : <>Wszystko z pakietu <strong>{plans[i - 1].name}</strong> oraz:</>}
+                  </p>
+                  <ul class="plan-highlights">
+                    {plan.highlights.map((feature) => (
+                      <li>
+                        <img
+                          src="/home-capabilities/check.svg"
+                          width="18"
+                          height="18"
+                          alt=""
+                        />
+                        <span><strong>{feature.name}</strong>{feature.description && <>: {feature.description}</>}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={plan.href}
+                    class:list={[
+                      "pricing-button",
+                      { "button-primary": i === 1 || i === 2 },
+                    ]}
+                    data-cta-label={plan.cta}
+                    data-cta-location={`pricing-${plan.name.toLowerCase()}`}
+                  >
+                    {plan.cta}
+                    <span aria-hidden="true">→</span>
+                  </a>
+                  <a class="compare-link" href="#porownanie">
+                    Porównaj funkcjonalności
+                  </a>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+        <div class="plans-footnote">
+          <span
+            >W płatnych planach nie ma minimalnej liczby kont. Możesz zacząć od
+            jednego.</span
+          >
+          <a data-analytics-cta="pricing_enterprise" href="/kontakt"
+            >Szukasz wdrożenia Enterprise? Porozmawiajmy <span
+              aria-hidden="true">→</span
+            ></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="porownanie"
+      class="comparison-section"
+      aria-labelledby="comparison-title"
+    >
+      <div class="pricing-container">
+        <header class="section-heading">
+          <p class="eyebrow">Porównanie pakietów</p><h2 id="comparison-title">
+            Sprawdź, co zawiera Twój plan
+          </h2><p>
+            Od podstawowej obsługi zgłoszeń po zarządzanie całym procesem
+            technicznym.
+          </p>
+        </header>
+        <p class="table-hint">
+          Na mniejszym ekranie przesuń tabelę w bok, aby porównać wszystkie
+          pakiety.
+        </p>
+        <div
+          class="table-scroll"
+          tabindex="0"
+          role="region"
+          aria-label="Porównanie funkcjonalności pakietów: przewijana tabela"
+        >
+          <table>
+            <caption class="sr-only"
+              >Funkcjonalności i wsparcie w pakietach <strong>START</strong>, <strong>BUSINESS</strong> i <strong>PRO</strong></caption
+            >
+            <colgroup
+              ><col class="feature-column" /><col /><col
+                class="business-column"
+              /><col /></colgroup
+            >
+            <thead
+              ><tr
+                ><th scope="col">Funkcjonalności</th>{
+                  plans.map((plan) => (
+                    <th scope="col">
+                      <>
+                        <span class="table-plan-name">{plan.name}</span>
+                        <span class="table-price">
+                          <strong data-price={plan.price}>{plan.price}</strong>{" "}
+                          zł netto
+                        </span>
+                        <small>konto operacyjne / miesiąc</small>
+                      </>
+                    </th>
+                  ))
+                }</tr
+              ></thead
+            >
+            {
+              comparison.map((group) => (
+                <tbody>
+                  <tr class="group-row">
+                    <th colspan="4" scope="colgroup">
+                      {group.title}
+                    </th>
+                  </tr>
+                  {group.rows.map((row) => (
+                    <tr>
+                      <th scope="row">
+                        {row.name}
+                        {row.description && <small>{row.description}</small>}
+                      </th>
+                      {plans.map((_, i) => (
+                        <td>
+                          {i >= row.from ? (
+                            <img
+                              src="/home-capabilities/check.svg"
+                              alt="W pakiecie"
+                              width="20"
+                              height="20"
+                            />
+                          ) : (
+                            <>
+                              <span aria-hidden="true" class="not-included">
+                                ×
+                              </span>
+                              <span class="sr-only">Nie zawiera</span>
+                            </>
+                          )}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              ))
+            }
+            <tfoot
+              ><tr
+                ><th scope="row">Wybierz swój plan</th>{
+                  plans.map((plan, i) => (
+                    <td>
+                      <a
+                        data-analytics-cta={`pricing_table_${plan.name.toLowerCase()}`}
+                        class:list={[
+                          "pricing-button",
+                          { "button-primary": i === 1 },
+                        ]}
+                        href={plan.href}
+                      >
+                        Wybierz {plan.name}
+                      </a>
+                    </td>
+                  ))
+                }</tr
+              ></tfoot
+            >
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <SubscriptionDetails part="billing" />
+    <PricingCalculator />
+    <SubscriptionDetails />
+
+    <section class="pricing-faq" aria-labelledby="pricing-faq-title">
+      <div class="pricing-container">
+        <header class="section-heading">
+          <p class="eyebrow">Pytania o cennik</p><h2 id="pricing-faq-title">
+            Pytania przed rozpoczęciem
+          </h2>
+        </header>
+        <div class="faq-list">
+          {
+            pricingFaq.map((item) => (
+              <details>
+                <>
+                  <summary>
+                    {item.question}
+                    <span aria-hidden="true">+</span>
+                  </summary>
+                  <p>{item.answer}</p>
+                </>
+              </details>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+    <section
+      class="pricing-final pricing-container"
+      aria-labelledby="pricing-final-title"
+    >
+      <h2 id="pricing-final-title">Zacznij od swojego pierwszego procesu</h2><p>
+        Załóż organizację, dodaj obiekt i przyjmij pierwsze zgłoszenia. Wybierz
+        płatny plan, gdy potrzebujesz większej skali lub dodatkowych możliwości.
+      </p><div>
+        <a
+          href="https://app2.usterka.net/register"
+          class="pricing-button button-primary"
+          data-analytics-cta="pricing_final_trial">Zacznij bezpłatnie</a
+        ><a
+          href="/kontakt"
+          class="pricing-button"
+          data-analytics-cta="pricing_final_contact">Porozmawiaj o wdrożeniu</a
+        >
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+<script>
+  const sectionNav = document.querySelector<HTMLElement>('.pricing-section-nav');
+  const toggle = sectionNav?.querySelector('button');
+  toggle?.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    sectionNav?.classList.toggle('is-open', expanded);
+  });
+  sectionNav?.addEventListener('click', event => {
+    if (event.target instanceof Element && event.target.closest('a')) {
+      sectionNav.classList.remove('is-open');
+      toggle?.setAttribute('aria-expanded', 'false');
+    }
+  });
+  const closeSectionNav = () => {
+    sectionNav?.classList.remove('is-open');
+    toggle?.setAttribute('aria-expanded', 'false');
+  };
+  document.addEventListener('click', event => {
+    if (event.target instanceof Node && !sectionNav?.contains(event.target)) closeSectionNav();
+  });
+  sectionNav?.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      closeSectionNav();
+      toggle?.focus();
+    }
+  });
+  const sectionLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>(".pricing-section-nav > div a"));
+  const sectionTargets = sectionLinks.map((link) => document.getElementById(link.hash.slice(1)));
+  let framePending = false;
+  function updateCurrentSection() {
+    framePending = false;
+    let current = -1;
+    sectionTargets.forEach((target, index) => {
+      if (target && target.getBoundingClientRect().top <= 220) current = index;
+    });
+    sectionLinks.forEach((link, index) => {
+      if (index === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  function queueSectionUpdate() {
+    if (!framePending) {
+      framePending = true;
+      requestAnimationFrame(updateCurrentSection);
+    }
+  }
+  window.addEventListener("scroll", queueSectionUpdate, { passive: true });
+  window.addEventListener("resize", queueSectionUpdate);
+  updateCurrentSection();
+</script>
+<style>
+  .pricing-page strong { font-weight: 700; }
+  .plan-top h2 strong { font-weight: inherit; }
+  .plans-section.trial-intro-section { padding-bottom:24px; }
+  .trial-intro-section .pricing-trial { margin-bottom:0; }
+  .plans-section.plan-selection-section { background:var(--color-bg); padding-top:16px; }
+  .plan-selection-section .pricing-plans-transition { margin-top:0; padding-top:0; border-top:0; }
+
+  .pricing-page .pricing-heading p.pricing-intro { color:var(--color-text-primary); font-size:20px; line-height:1.65; }
+  .pricing-intro strong { color:var(--color-accent-strong); font-weight:700; }
+  .pricing-trial h2, .pricing-plans-transition h2 { font-weight:700; }
+  @media(max-width:600px) { .pricing-page .pricing-heading p.pricing-intro { font-size:18px; } }
+
+  .pricing-plans-transition { margin:64px 0 32px; padding-top:40px; border-top:1px solid var(--color-border); text-align:center; }
+  .pricing-plans-transition h2 { margin:12px 0; color:var(--color-text-primary); font-size:clamp(26px,3vw,36px); line-height:1.2; }
+  .pricing-plans-transition > p:not(.eyebrow) { max-width:650px; margin:0 auto; font-size:17px; line-height:1.6; color:var(--color-text-primary); }
+  @media(max-width:600px) { .pricing-plans-transition { margin-top:40px; padding-top:32px; } }
+
+  .pricing-trial { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:32px; align-items:center; margin-bottom:32px; padding:clamp(24px,4vw,48px); border:1px solid var(--color-border); border-top:4px solid var(--color-accent); border-radius:24px; background:var(--color-bg); }
+  .pricing-trial h2 { margin:16px 0 20px; font-size:clamp(26px,3vw,36px); line-height:1.2; }
+  .pricing-trial-copy > p:not(.eyebrow), .pricing-trial-after p { margin-top:16px; font-size:17px; line-height:1.65; color:var(--color-text-primary); }
+  .pricing-trial-copy strong { font-weight:700; }
+  .pricing-trial-modules { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 24px; margin:24px 0; padding:0; list-style:none; }
+  .pricing-trial-modules li { display:flex; align-items:baseline; gap:10px; color:var(--color-text-primary); font-size:16px; line-height:1.5; }
+  .pricing-trial-modules li::before { content:""; flex:0 0 7px; width:7px; height:7px; border-radius:50%; background:var(--color-accent); }
+  .pricing-trial-after { padding:18px 20px; border-left:3px solid var(--color-accent); background:var(--color-surface-soft); border-radius:0 12px 12px 0; }
+  .pricing-trial-after h3 { margin:0; color:var(--color-text-primary); font-size:18px; font-weight:700; }
+  .pricing-trial-after p { margin:8px 0 0; }
+  @media(max-width:600px) { .pricing-trial-modules { grid-template-columns:1fr; } }
+  .pricing-trial-action { padding:24px; border:1px solid var(--color-brand-2); border-radius:16px; background:var(--color-accent-soft); }
+  .pricing-trial-action .pricing-button { width:100%; white-space:normal; text-align:center; }
+  .pricing-trial-reassurance { margin:16px 0; color:var(--color-accent-dark); font-weight:700; text-align:center; }
+  .pricing-trial-note { margin:0; font-size:14px; line-height:1.6; color:var(--color-text-secondary); }
+  @media(max-width:900px) { .pricing-trial { grid-template-columns:1fr; gap:24px; } }
+
+  .pricing-page :global([id]) { scroll-margin-top: 120px; }
+  .billing-anchor {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: 1px solid var(--color-brand-2);
+    border-radius: 12px;
+    background: white;
+    color: #0362bc;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .free-plan .billing-anchor { display: flex; width: fit-content; margin: 16px 0 0; }
+  .billing-anchor span {
+    font-weight: 500;
+  }
+  .billing-anchor:hover {
+    background: #e6f2fd;
+  }
+
+  .free-plan {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    margin-bottom: 32px;
+    padding: 32px;
+    border: 1px solid var(--color-brand-2);
+    border-top: 4px solid var(--color-accent);
+    border-radius: 24px;
+    background: var(--color-surface-soft);
+  }
+  .free-plan h2,
+  .pricing-final h2 {
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+  }
+  .free-plan p,
+  .free-plan li,
+  .pricing-final p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .free-plan p {
+    margin-block: 16px;
+  }
+  .free-plan ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .free-plan-details li {
+    position: relative;
+    padding-left: 24px;
+    color: var(--color-text-primary);
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  .free-plan-details li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+  .free-plan-details li + li {
+    margin-top: 16px;
+  }
+  .free-plan .free-plan-note {
+    margin: 24px 0 0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .pricing-final {
+    padding-block: 48px 80px;
+    text-align: center;
+  }
+  .pricing-final p {
+    max-width: 740px;
+    margin: 24px auto;
+  }
+  .pricing-final > div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+  @media (max-width: 760px) {
+    .free-plan {
+      grid-template-columns: 1fr;
+      padding: 24px;
+      gap: 20px;
+    }
+  }
+
+  .pricing-page {
+    font-family: "Geist", Arial, Helvetica, sans-serif;
+    color: #334155;
+    background: white;
+  }
+  .pricing-container {
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 32px;
+  }
+  .plans-section {
+    padding: 64px 0 48px;
+    background: var(--color-bg);
+  }
+  .pricing-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 44px;
+  }
+  .pricing-page .eyebrow {
+    margin: 0 0 18px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #047beb;
+  }
+  .pricing-heading h1 {
+    margin: 0;
+    font-size: clamp(36px, 4.3vw, 56px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    color: #334155;
+  }
+  .pricing-heading h1 span {
+    display: block;
+    color: #047beb;
+  }
+  .pricing-heading > p:not(.eyebrow):not(.billing-status) {
+    max-width: 660px;
+    margin: 24px auto 0;
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  .pricing-heading .billing-status {
+    margin: 14px 0 0;
+    min-height: 40px;
+    color: #6b7788;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .paid-plans-heading {
+    margin: 48px 0 28px;
+    max-width: 760px;
+  }
+  .paid-plans-heading h2 {
+    margin: 12px 0;
+    font-size: clamp(26px, 2.5vw, 32px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+  }
+  .paid-plans-heading > p:not(.eyebrow) {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-muted);
+  }
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+  }
+  .plan-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    background: white;
+    box-shadow: 0 12px 30px -20px #19395825;
+    display: flex;
+    flex-direction: column;
+    scroll-margin-top: 100px;
+  }
+  .plan-ribbon {
+    padding: 9px 16px;
+    text-align: center;
+    color: #64748b;
+    background: #f2f6fb;
+    border-bottom: 1px solid #e5edf5;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .featured {
+    border: 2px solid #047beb;
+    box-shadow: 0 18px 42px -18px #047beb55;
+  }
+  .featured .plan-ribbon {
+    background: #047beb;
+    color: white;
+    border-color: #047beb;
+  }
+  .plan-top {
+    padding: 26px 28px 22px;
+    min-height: 312px;
+  }
+  .plan-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .plan-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #f0f5fb;
+  }
+  .plan-icon img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+  .plan-badge {
+    padding: 4px 8px;
+    border-radius: 20px;
+    border: 1px solid #e0e7ef;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+  .plan-top h2 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: #334155;
+  }
+  .pricing-page .plan-description {
+    font-size: var(--text-body);
+    line-height: 1.65;
+    margin: 10px 0 22px;
+    min-height: 65px;
+    color: #64748b;
+  }
+  .plan-price {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .plan-price > strong {
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    font-weight: 800;
+  }
+  .plan-price > span {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  .plan-price small {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .pricing-page .annual-total {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px 0 0;
+    color: #64748b;
+    min-height: 16px;
+  }
+  .featured .plan-top {
+    background: #047beb;
+    color: white;
+  }
+  .featured .plan-top h2,
+  .featured .plan-description,
+  .featured .annual-total,
+  .featured .plan-badge {
+    color: white;
+  }
+  .featured .plan-icon {
+    background: #ffffff26;
+  }
+  .featured .plan-badge {
+    border-color: #ffffff50;
+    background: #ffffff18;
+  }
+  .plan-body {
+    padding: 24px 28px;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    border-top: 1px solid #e6edf5;
+  }
+  .pricing-page .list-heading {
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #64748b;
+    font-weight: 700;
+    margin: 0 0 18px;
+  }
+  .pricing-page .list-heading:has(strong) {
+    font-weight: 400;
+  }
+  .pricing-page .list-heading strong {
+    font-weight: 800;
+  }
+  .plan-highlights {
+    display: grid;
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+  }
+  .plan-highlights li {
+    display: flex;
+    gap: 10px;
+    font-size: var(--text-body);
+    line-height: 1.6;
+    color: #3d4a5c;
+  }
+  .plan-highlights img {
+    flex: none;
+    margin-top: 2px;
+    width: 18px;
+    height: 18px;
+  }
+  .support-details {
+    border-top: 1px solid #e1e9f1;
+    padding-top: 16px;
+    margin-top: auto;
+    margin-bottom: 24px;
+  }
+  .support-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+  }
+  .support-details summary > span,
+  .faq-list summary > span {
+    font-size: 22px;
+    font-weight: 400;
+    transition: transform 0.18s;
+  }
+  details[open] > summary > span {
+    transform: rotate(45deg);
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  .support-details ul {
+    padding-left: 18px;
+    margin: 14px 0 0;
+    font-size: var(--text-body);
+    color: #64748b;
+    line-height: 1.7;
+    list-style: disc;
+  }
+  .support-details li + li {
+    margin-top: 7px;
+  }
+  .plan-body > .pricing-button {
+    margin-top: auto;
+  }
+  .pricing-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 52px;
+    border: 1px solid #cbd9e8;
+    border-radius: 12px;
+    padding: 12px 18px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    background: white;
+    transition:
+      background-color 0.18s,
+      border-color 0.18s;
+  }
+  .pricing-button:hover {
+    border-color: #0362bc;
+    background: #e6f2fd;
+  }
+  .button-primary {
+    background: #0362bc;
+    color: white;
+    border-color: #0362bc;
+    box-shadow: 0 8px 18px -10px #047beb66;
+  }
+  .button-primary:hover {
+    background: #0362bc;
+    color: white;
+    border-color: #0362bc;
+  }
+  .compare-link {
+    align-self: center;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #64748b;
+  }
+  .premium {
+    background: #1e293b;
+    color: white;
+    border-color: #b9954d;
+  }
+  .premium .plan-ribbon {
+    background: #1e242c;
+    color: #c9d4e3;
+    border-color: #353f4a;
+  }
+  .premium .plan-top h2 {
+    color: white;
+  }
+  .premium .plan-description,
+  .premium .annual-total,
+  .premium .list-heading,
+  .premium .plan-highlights li,
+  .premium .support-details summary,
+  .premium .support-details ul,
+  .premium .compare-link {
+    color: #c0cddd;
+  }
+  .premium .list-heading,
+  .premium .plan-highlights strong {
+    color: #fff;
+  }
+  .premium .plan-icon {
+    background: #ffffff0d;
+  }
+  .premium .plan-badge {
+    border-color: #536071;
+    color: #d3deea;
+  }
+  .premium .pricing-button {
+    background: #047beb;
+    border-color: #047beb;
+    color: #fff;
+    box-shadow: 0 6px 20px -8px #047beb99;
+  }
+  .premium .pricing-button:hover {
+    background: #036bd0;
+    border-color: #036bd0;
+    color: #fff;
+  }
+  .premium .pricing-button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+  }
+  .premium .plan-body,
+  .premium .support-details {
+    border-color: #424c59;
+  }
+  .plans-footnote {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 24px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .plans-footnote a {
+    color: #0362bc;
+    font-weight: 600;
+  }
+  .comparison-section {
+    padding: 64px 0 72px;
+  }
+  .section-heading {
+    max-width: 780px;
+    text-align: center;
+    margin: 0 auto 36px;
+  }
+  .section-heading h2 {
+    color: #334155;
+    font-size: clamp(30px, 3.4vw, 42px);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.15;
+  }
+  .section-heading > p:not(.eyebrow) {
+    margin: 20px 0 0;
+    font-size: 16px;
+    color: #64748b;
+    line-height: 1.7;
+  }
+  .table-scroll {
+    position: relative;
+    max-width: 100%;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    overflow: auto;
+  }
+  table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #334155;
+  }
+  .feature-column {
+    width: 40%;
+  }
+  .business-column {
+    background: #f0f7ff;
+  }
+  th,
+  td {
+    border-bottom: 1px solid #e2eaf3;
+    padding: 17px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    vertical-align: middle;
+  }
+  thead th {
+    background: #f8fafc;
+    padding-block: 24px;
+    text-align: center;
+    color: #334155;
+  }
+  thead th:nth-child(3) {
+    background: #e6f2fd;
+  }
+  thead th:first-child {
+    text-align: left;
+    font-size: 16px;
+  }
+  .table-plan-name {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+  }
+  .table-price {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .table-price strong {
+    font-size: 27px;
+    letter-spacing: -0.035em;
+  }
+  thead small {
+    font-size: 14px;
+    font-weight: 400;
+    color: #64748b;
+  }
+  tbody th {
+    text-align: left;
+    font-weight: 600;
+    color: #334155;
+  }
+  tbody th small {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    color: #64748b;
+    margin-top: 3px;
+  }
+  td {
+    text-align: center;
+  }
+  td img {
+    margin-inline: auto;
+    width: 20px;
+    height: 20px;
+  }
+  .not-included {
+    color: #9ba8b8;
+    font-size: 20px;
+  }
+  .group-row th {
+    background: #eaf0f7;
+    color: #334155;
+    padding-block: 13px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.025em;
+  }
+  tfoot th {
+    text-align: left;
+  }
+  tfoot th,
+  tfoot td {
+    border-bottom: 0;
+  }
+  tfoot .pricing-button {
+    width: 100%;
+    font-size: 14px;
+    padding-inline: 8px;
+    min-height: 44px;
+  }
+  .table-hint {
+    display: none;
+  }
+  .extensions {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    background: #e6f2fd;
+  }
+  .extension-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex: none;
+    border-radius: 12px;
+    background: #e6f2fd;
+  }
+  .extension-icon img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+  .extensions h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+  }
+  .extensions p {
+    font-size: var(--text-body);
+    color: #64748b;
+    margin: 6px 0 0;
+    line-height: 1.6;
+  }
+  .extensions a {
+    margin-left: auto;
+    flex: none;
+    font-size: 14px;
+    color: #0362bc;
+    font-weight: 700;
+  }
+  .pricing-faq {
+    padding-block: 72px;
+  }
+  .faq-list {
+    max-width: 850px;
+    margin-inline: auto;
+    display: grid;
+    gap: 12px;
+  }
+  .faq-list details {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px 24px;
+    background: white;
+  }
+  .faq-list summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #334155;
+  }
+  .faq-list p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 16px 0 0;
+  }
+  .pricing-page :is(a, button, summary, .table-scroll):focus-visible {
+    outline: 3px solid #0362bc;
+    outline-offset: 4px;
+  }
+  #porownanie {
+    scroll-margin-top: 80px;
+  }
+  @media (max-width: 1100px) {
+    .plans-grid {
+      gap: 16px;
+    }
+    .plan-top,
+    .plan-body {
+      padding-inline: 22px;
+    }
+    .plan-top {
+      min-height: 338px;
+    }
+    .plan-description {
+      min-height: 86px !important;
+    }
+  }
+  @media (max-width: 900px) {
+    .plans-grid {
+      grid-template-columns: 1fr;
+      max-width: 580px;
+      margin-inline: auto;
+    }
+    .plan-top {
+      min-height: auto;
+    }
+    .pricing-page .plan-description {
+      min-height: 0 !important;
+    }
+    .plan-body {
+      padding: 24px 28px;
+    }
+    .plan-top {
+      padding: 26px 28px;
+    }
+    .plans-footnote {
+      justify-content: center;
+      text-align: center;
+    }
+    .table-hint {
+      display: block;
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+    .extensions {
+      flex-wrap: wrap;
+    }
+    .extensions a {
+      margin-left: 60px;
+    }
+  }
+  @media (max-width: 639px) {
+    .pricing-container {
+      padding-inline: 24px;
+    }
+    .plans-section {
+      padding-top: 48px;
+    }
+    .pricing-heading > p:not(.eyebrow):not(.billing-status) {
+      font-size: 16px;
+    }
+    .plan-top,
+    .plan-body {
+      padding-inline: 24px;
+    }
+    .comparison-section,
+    .pricing-faq {
+      padding-block: 48px;
+    }
+    .extensions {
+      padding: 20px;
+    }
+    .extensions > div {
+      flex: 1;
+      min-width: 160px;
+    }
+    .extensions a {
+      margin-left: 0;
+    }
+    .faq-list details {
+      padding: 18px 20px;
+    }
+    .table-scroll {
+      border-radius: 14px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pricing-button,
+    summary > span {
+      transition: none;
+    }
+  }
+</style>

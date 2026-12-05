@@ -1,0 +1,24 @@
+---
+import { Image } from "astro:assets";
+import type { HTMLAttributes } from "astro/types";
+import type { ImageMetadata } from "astro";
+import line from "../../../public/case-study-maintenance-line-overview.webp";
+import closeup from "../../../public/case-study-maintenance-line-qr-closeup.webp";
+import qr from "../../../public/case-study-maintenance-qr.webp";
+import yard from "../../../public/case-study-dispatch-yard.webp";
+import loadingPhoto from "../../../public/case-study-dispatch-loading.webp";
+import hotels from "../../../public/case-study-hotels-aerial.webp";
+const photos: Record<string, ImageMetadata> = {
+  "/case-study-maintenance-line-overview.webp": line,
+  "/case-study-maintenance-line-qr-closeup.webp": closeup,
+  "/case-study-maintenance-qr.webp": qr,
+  "/case-study-dispatch-yard.webp": yard,
+  "/case-study-hotels-aerial.webp": hotels,
+  "/case-study-dispatch-loading.webp": loadingPhoto,
+};
+interface Props extends HTMLAttributes<"img"> { src: string; alt: string; }
+const { src, alt, width: _width, height: _height, sizes = "(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 85vw, 600px", ...attributes } = Astro.props;
+const photo = photos[src];
+if (!photo) throw new Error(`Missing responsive photo: ${src}`);
+---
+<Image src={photo} alt={alt} width={1200} widths={[480, 768, 1200]} sizes={sizes} format="webp" quality={80} {...attributes} />

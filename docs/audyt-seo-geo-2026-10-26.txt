@@ -1,0 +1,154 @@
+AUDYT SEO / GEO USTERKA.NET — 26.10.2026
+
+Zakres i dowody
+Sprawdzono publiczne HTTP/HTML 17 adresów z rejestru seo-routes, robots.txt,
+sitemap.xml, canonical, robots meta/nagłówki, H1, JSON-LD, lokalne linki i kotwice,
+konfigurację Astro/Firebase oraz raport Search Console na koncie m.blach@sppro.io.
+Raport Google: aktualizacja 23.10; 15 indeksowanych, 28 nieindeksowanych:
+15 noindex, 4 przekierowania, 1 404, 1 duplikat, 7 zeskanowanych bez indeksacji.
+To stan raportu Google, nie wynik bieżącego skanowania.
+
+P0 NAPRAWIONE NA WWW
+Wszystkie 17 publicznych stron miały noindex,nofollow i canonical na
+usterka-lp.web.app. Robots zawierał komentarz staging, mapa była pusta.
+Przyczyna: zwykły build domyślnie tworzy wersję staging; hosting nie sprawdzał
+artefaktu przed publikacją. Nie było to oczekiwanie na aktualizację Search Console.
+Wdrożono build produkcyjny. Kontrola live: 17/17 HTTP 200, index/follow,
+canonical na www.usterka.net, brak nagłówka noindex, mapa zawiera 17 adresów.
+Dodano build:production, verify:production, deploy:production i obowiązkowy
+hosting.predeploy w firebase.json. Kontrola bada pliki dist, nie tylko env.
+Negatywny test: artefakt staging został odrzucony przed publikacją.
+
+P1 ROUTING
+Zgodnie z korektą użytkownika usunięto niepotwierdzone aliasy artykułów:
+automatyczne /post/*, /case-studies/*, angielskie dispatch-route-planner-platform,
+centralizing-maintenance-operations-food-manufacturer i engineering-support.
+Usunięto też tymczasowe adresy nieistniejących stron produktowych system-cmms
+oraz program-dla-zarzadcow-nieruchomosci.
+Stary /post/saas-czy-on-premise-ktora-wersje-systemu-usterka-net-wybrac to
+konkretny 404 z GSC (ostatnie pobranie 24.10). Początkowe przekierowanie do
+cennik/licencja zostało wycofane po uwadze użytkownika o braku odpowiednika.
+Ten adres ma pozostać 404. Nie należy maskować usuniętych treści przekierowaniem
+do niepowiązanych artykułów ani wysyłać ich do indeksacji.
+Zostawiono krótkie aliasy nawigacyjne: /cennik, /logowanie, /funkcjonalnosci,
+/case-studies (obecny w GSC), /contact, /privacy-policy, /cookie-policy.
+Astro czyta przekierowania bezpośrednio z firebase.json; test sprawdza zgodność
+reguł ze stagingiem. Menu, stopka i blog prowadzą bezpośrednio do /wdrozenia.
+
+P1 DOMENA BEZ WWW
+Przed zmianą usterka.net A=198.202.211.1; HTTPS kończyło się błędem TLS.
+www CNAME=usterka-lp.web.app działał. Firebase nie miał przypisanej domeny głównej.
+Dodano usterka.net do usterka-lp jako redirect do www.usterka.net.
+W OVH zmieniono tylko A dla @ na 199.36.158.100 oraz dodano TXT
+hosting-site=usterka-lp, zgodnie z instrukcją Firebase. Stare A miało TTL 3600.
+Serwer autorytatywny dns20.ovh.net potwierdza nowe A i TXT. Rekordy pocztowe,
+app/app2 i DNSSEC pozostawiono bez zmian. Firebase nadal widział stare A podczas
+pierwszej weryfikacji; propagacja/certyfikat i końcowe HTTPS 301 wymagają potwierdzenia.
+
+P1 APLIKACJA APP2
+Duplikat z GSC to https://app2.usterka.net/login, ostatnie pobranie 21.10.
+Aplikacja serwuje wspólny shell HTML, tytuł Maintly, lang=en, bez robots/canonical.
+Przygotowano noindex,nofollow w maintly-web/index.html na branchu
+codex/app-noindex-seo-audit (commit 1ff1562f), wysłanym do origin.
+Meta robots jest przygotowane w repo; na produkcji wdrożono równoważny nagłówek
+X-Robots-Tag bez zmiany plików aplikacji (szczegóły w aktualizacji poniżej).
+Wykluczenie noindex jest tu stanem zamierzonym.
+
+SEO TECHNICZNE — DOBRE ELEMENTY I OGRANICZENIA
+Statyczny HTML dostępny bez JS; 1 H1 i 1 graf JSON-LD na każdej z 17 stron.
+Testy potwierdzają unikalne title/description/canonical, spójne identyfikatory
+Organization/WebSite/SoftwareApplication/WebPage, sitemap i noindex dla 404.
+Nie znaleziono niedziałających lokalnych odnośników ani kotwic w 17 stronach
+podczas kontroli wygenerowanego HTML przed porządkami routingu.
+Prawdziwy nieistniejący adres zwraca HTTP 404, nie stronę główną z kodem 200.
+Zasoby _astro mają cache immutable; grafiki są responsywne WebP/AVIF;
+HTML ma rewalidację. Brak pomiaru Lighthouse/CrUX w tym przebiegu: nie przypisano
+punktacji wydajności ani wartości LCP/INP/CLS bez danych.
+Część ikon i logotypów nie ma atrybutów width/height (często wymiar ustala CSS).
+Należy sprawdzić faktyczny CLS na urządzeniach, szczególnie duży screen we wpisie
+remontowym; sam brak atrybutów nie dowodzi przesunięcia układu.
+
+GEO / TREŚCI — PRIORYTETY DALSZEGO ROZWOJU
+1. Przywrócenie indeksowania jest warunkiem podstawowym również dla AI Overviews.
+2. Rozwinąć rzeczywiste strony produktowe dla intencji CMMS, utrzymanie ruchu,
+   zarządzanie nieruchomościami; nie tworzyć pustych stron z synonimami.
+3. Case studies: publikować tylko potwierdzone liczby, zakres wdrożenia, okres,
+   metodę pomiaru i zgodę na użycie marki klienta. Rozdzielić ilustracje od efektów.
+4. Artykuły: jasna odpowiedź na początku, konkretne kroki/tabele, autor i data
+   rzeczywistej aktualizacji, linki do dokumentacji i źródeł. Nie zmieniać dat
+   automatycznie przy każdym deployu i nie wymyślać referencji.
+5. Cennik: pilnować zgodności widocznych kwot netto, rozliczenia rocznego,
+   limitów FREE i okresu próbnego z produktem; schema nie może obiecywać więcej.
+6. Ujednolicić publiczne dane marki i zweryfikowane profile; nie dodawać fikcyjnych
+   ocen ani aggregateRating w celu uzyskania gwiazdek.
+7. Mierzyć frazy i strony w Search Console oraz realne konwersje GA4 zgodnie ze
+   zgodami. Obecność llms.txt nie gwarantuje cytowania przez modele.
+
+Źródła pierwotne:
+https://developers.google.com/search/docs/appearance/ai-features
+https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+https://developers.google.com/search/docs/crawling-indexing/block-indexing
+Google nie wymaga specjalnego schematu ani pliku AI do AI Overviews/AI Mode.
+Ważne są indeksowalność, treść tekstowa, linkowanie i zgodne dane strukturalne.
+
+Weryfikacja kodu po porządkach: build produkcyjny OK, 46/46 testów OK,
+Astro check i TypeScript: 0 błędów, 0 ostrzeżeń. Ponowne przetworzenie Google
+następuje po recrawlu; nie deklarujemy, że wszystkie strony już są w indeksie.
+
+AKTUALIZACJA WYKONANIA, 26.10.2026 WIECZOREM
+Zakres po decyzji właściciela: wyłącznie sprawy techniczne. Treści wdrożeń,
+artykułów i oferty pozostają bez zmian; nie utworzono stron produktowych.
+Właściciel potwierdził liczby case study producenta spożywczego. Nie dokonano
+niezależnej kontroli źródłowej ani nie dopisano okresów pomiaru.
+
+Produkcja WWW
+Ponownie wdrożono hosting z produkcyjnym buildem i kontrolą predeploy.
+Ostatni odczyt HTTP wszystkich 17 stron: 200, indexable, canonical zgodny
+z adresem https://www.usterka.net. Domyślne SEO i proxy lokalnego API używają
+www.usterka.net. Projekt Firebase pozostaje identyfikatorem infrastruktury.
+Ostatnie zmiany list origin w kodzie Functions nie zostały wdrożone w tym
+przebiegu; API już obsługuje www.usterka.net. Nie zmieniano sekretów runtime.
+
+Aplikacja APP2: WDROŻONE
+Ustalono rzeczywisty projekt: maintly-usterka-prod (nie maintly-prod).
+Sklonowano istniejącą wersję produkcyjną 3d153579ad2e8991 bez zmian plików
+aplikacji i dodano X-Robots-Tag: noindex, nofollow do konfiguracji hostingu.
+Opublikowana wersja: 623e2931777c9211. Nie budowano ani nie wdrażano dev.
+Potwierdzono HTTP 200 z nagłówkiem dla /, /login i /register na app2.usterka.net.
+Ten sam hosting obsługuje app.usterka.net; wykluczenie obejmuje cały host aplikacji.
+Kod utrwalony na branchu maintly-web codex/app-noindex-seo-audit:
+1ff1562f (meta robots) i 8a3aae48 (nagłówek hostingu). Branch wysłany do origin.
+Należy włączyć go do normalnej gałęzi wydawniczej przed kolejnym deployem aplikacji,
+aby następny deploy nie usunął nagłówka. Nie utworzono PR w tym przebiegu.
+
+Search Console
+- Uruchomiono walidację problemu noindex: stan „Weryfikacja rozpoczęto”, 26.10.2026.
+- Przesłano https://www.usterka.net/sitemap.xml: Sukces, odczyt 26.10, 17 stron.
+- Po ponowieniu uruchomiono też walidację duplikatu app2/login: Weryfikacja rozpoczęto, 26.10.2026.
+- 404 starego, niepowiązanego artykułu pozostaje zamierzone.
+- Wynik ponownego indeksowania zależy od kolejnego odczytu Google.
+
+DNS i TLS
+Publiczne resolvery 1.1.1.1 i 8.8.8.8 zwracają 199.36.158.100.
+Firebase API: DOMAIN_ACTIVE, DNS_MATCH, przekierowanie MOVED_PERMANENTLY do
+www.usterka.net. Certyfikat pozostaje CERT_PENDING. HTTPS domeny bez www nadal
+nie przechodzi weryfikacji nazwy certyfikatu. Nie jest to ukończona naprawa HTTPS;
+pozostało wydanie certyfikatu przez hosting i sprawdzenie pełnego łańcucha 301
+z zachowaniem ścieżki oraz query. Nie wyłączano walidacji TLS.
+
+Wydajność: pomiary laboratoryjne Lighthouse
+                    Performance  LCP      CLS  TBT
+Strona główna mobile     94       2,3 s     0    0 ms
+Strona główna desktop   100       0,6 s     0    0 ms
+Cennik mobile           98       1,5 s     0   90 ms
+Cennik desktop         100       0,4 s     0    0 ms
+Wszystkie 4 testy: SEO 100, Best Practices 100, Accessibility 97.
+Pozostają uwagi o kontraście części tekstów; nie zmieniano identyfikacji
+wizualnej ani copy w tym przebiegu.
+Jeden zimny przebieg dla każdego profilu, emulacja mobile/desktop, bez zgody
+na opcjonalną analitykę. To nie pomiary na fizycznym telefonie i nie dane CrUX.
+Search Console Core Web Vitals: za mało danych użytkowników dla obu profili
+(ostatnia aktualizacja raportu 21.10.2026). Nie określono terenowego INP.
+Szczegóły: docs/pomiary-wydajnosci-2026-10-26.json.
+Pełne raporty HTML/JSON i potwierdzenia:
+/Users/michalblach/Downloads/usterka-audyt-2026-10-26/

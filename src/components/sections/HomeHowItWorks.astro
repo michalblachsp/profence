@@ -1,0 +1,78 @@
+---
+const steps = [
+  {
+    icon: "/home-how-it-works/start.svg",
+    iconClass: "h-6 w-6",
+    title: "1. Załóż konto",
+    description: "Utwórz konto firmy online. Rejestracja zajmuje kilka minut i nie wymaga podawania karty płatniczej.",
+  },
+  {
+    icon: "/home-how-it-works/companies.svg",
+    iconClass: "h-6 w-[18px]",
+    title: "2. Dodaj obiekty i lokalizacje",
+    description: "Dodaj miejsca, budynki lub urządzenia, których dotyczą zgłoszenia, przeglądy i prace techniczne.",
+  },
+  {
+    icon: "/home-how-it-works/teams.svg",
+    iconClass: "h-6 w-[30px]",
+    title: "3. Zaproś zespół",
+    description: "Dodaj pracowników i określ, kto będzie przyjmował, realizował i nadzorował zgłoszenia.",
+  },
+  {
+    icon: "/home-how-it-works/issues.svg",
+    iconClass: "h-6 w-6",
+    title: "4. Zacznij obsługiwać zgłoszenia",
+    description: "Przyjmuj zgłoszenia i przypisuj je do odpowiednich osób.",
+  },
+];
+---
+
+<section
+  id="jak-to-dziala"
+  class="bg-white [font-family:'Geist',Arial,_Helvetica,_sans-serif]"
+  aria-labelledby="how-it-works-title"
+>
+  <div class="mx-auto max-w-7xl px-6 py-16 md:px-8 md:py-20">
+    <header class="mx-auto max-w-3xl text-center">
+      <p class="mb-4 text-xs font-extrabold uppercase tracking-[0.2em] text-[#047BEB]">Jak zacząć</p>
+      <h2
+        id="how-it-works-title"
+        class="text-[2.25rem] font-bold leading-[1.1] tracking-[-0.04em] text-[#334155] md:text-[2.6rem]"
+      >
+        Zacznij bez długiego wdrożenia
+      </h2>
+      <p class="mt-5 text-[1.05rem] leading-7 tracking-[-0.02em] text-[#64748B] md:text-xl">
+        Załóż konto, dodaj swoje obiekty i zespół, a następnie zacznij obsługiwać pierwsze zgłoszenia. Bez instalacji i bez karty płatniczej.
+      </p>
+    </header>
+
+    <ol class="mt-10 grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
+      {
+        steps.map((step) => (
+          <li class="flex flex-col items-center text-center">
+            <div class="flex h-16 w-16 items-center justify-center rounded-[16px] bg-[#047BEB] shadow-[0_10px_15px_-3px_rgba(4,123,235,0.28),0_4px_6px_-4px_rgba(4,123,235,0.2)]">
+              <img src={step.icon} alt="" class={step.iconClass} loading="lazy" />
+            </div>
+            <h3 class="mt-6 text-xl font-bold leading-7 tracking-[-0.025em] text-[#334155]">
+              {step.title}
+            </h3>
+            <p class="mt-3 max-w-[17rem] text-base leading-6 tracking-[-0.015em] text-[#64748B]">
+              {step.description}
+            </p>
+          </li>
+        ))
+      }
+    </ol>
+    <div class="mt-9 text-center md:mt-10">
+      <a
+        href="https://app2.usterka.net/register"
+        data-cta-label="Załóż bezpłatne konto"
+        data-cta-location="home-how-to-start"
+        class="inline-flex min-h-14 max-w-full items-center justify-center gap-3 rounded-xl bg-[#0362BC] px-6 py-4 text-base font-bold text-white shadow-[0_8px_20px_-10px_rgba(4,123,235,0.5)] transition-colors hover:bg-[#0362BC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#047BEB]"
+      >
+        Załóż bezpłatne konto <span aria-hidden="true">→</span>
+      </a>
+      <p class="mt-3 text-sm leading-6 text-[#64748B]">14 dni bezpłatnie. Bez karty płatniczej.</p>
+    </div>
+  </div>
+</section>

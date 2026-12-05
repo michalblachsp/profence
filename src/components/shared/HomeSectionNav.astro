@@ -1,0 +1,62 @@
+---
+import '../../styles/section-navigation.css';
+import { HOME_SECTION_LINKS } from '../../lib/analytics-config';
+---
+<nav class="home-section-nav" aria-label="Sekcje strony głównej">
+  <span class="home-nav-label">Przejdź do sekcji</span>
+  <button class="home-nav-toggle" type="button" aria-expanded="false" aria-controls="home-section-links">Sekcje <span aria-hidden="true">☰</span></button>
+  <div id="home-section-links">
+    {HOME_SECTION_LINKS.map(link => <a href={`#${link.target}`} data-home-section={link.id}>{link.label}<span class="section-nav-arrow" aria-hidden="true"><img src="/section-nav-arrow.svg" alt="" /></span></a>)}
+  </div>
+</nav>
+<script>
+  import { trackHomeSectionNavigation } from '../../lib/analytics';
+  const nav = document.querySelector<HTMLElement>('.home-section-nav');
+  const toggle = nav?.querySelector<HTMLButtonElement>('.home-nav-toggle');
+  toggle?.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    nav?.classList.toggle('is-open', expanded);
+  });
+  const closeSectionNav = () => {
+    nav?.classList.remove('is-open');
+    toggle?.setAttribute('aria-expanded', 'false');
+  };
+  document.addEventListener('click', event => {
+    if (event.target instanceof Node && !nav?.contains(event.target)) closeSectionNav();
+  });
+  nav?.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      closeSectionNav();
+      toggle?.focus();
+    }
+  });
+  const links = Array.from(nav?.querySelectorAll<HTMLAnchorElement>('a[data-home-section]') || []);
+  const targets = links.map(link => document.getElementById(link.hash.slice(1)));
+  nav?.addEventListener('click', event => {
+    if (!(event.target instanceof Element)) return;
+    const link = event.target.closest<HTMLAnchorElement>('a[data-home-section]');
+    if (link) {
+      trackHomeSectionNavigation(link.dataset.homeSection || '');
+      nav?.classList.remove('is-open');
+      toggle?.setAttribute('aria-expanded', 'false');
+    }
+  });
+  let pending = false;
+  function update() {
+    pending = false;
+    const headerBottom = document.querySelector('.usterka-header')?.getBoundingClientRect().bottom || 80;
+    const threshold = headerBottom + 32;
+    let current = -1;
+    targets.forEach((target,index) => { if (target && target.getBoundingClientRect().top <= threshold) current = index; });
+    links.forEach((link,index) => {
+      if (index === current) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function schedule() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+  window.addEventListener('scroll', schedule, {passive:true});
+  window.addEventListener('resize', schedule, {passive:true});
+  window.addEventListener('pageshow',schedule);
+  update();
+</script>

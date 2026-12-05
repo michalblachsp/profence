@@ -1,0 +1,339 @@
+---
+const steps = [
+  {
+    title: "NDA First",
+    text: "NDA is handled first as a quick formality to ensure confidentiality from day one.",
+    meta: "Handled within 2 hours",
+    icon: "nda",
+  },
+  {
+    title: "Discovery Call",
+    text: "Then we talk and understand your situation, goals, and technical requirements.",
+    meta: "Call length: 30-45 minutes",
+    icon: "call",
+  },
+  {
+    title: "Technical Assessment",
+    text: "The next day we start with the first technical assessment and solution mapping.",
+    meta: "Starts the next business day",
+    icon: "assessment",
+  },
+  {
+    title: "Start Small",
+    text: "You can begin with a small scope or short engagement to test the partnership.",
+    meta: "Flexible scope",
+    icon: "launch",
+  },
+];
+
+const supportPoints = [
+  {
+    title: "Free initial consultation",
+    body: "Discuss your needs without any upfront cost.",
+  },
+  {
+    title: "Response within 24 hours",
+    body: "Fast communication guaranteed.",
+  },
+];
+---
+
+<section id="getting-started" class="border-t border-b border-slate-200">
+  <div
+    class="relative overflow-hidden bg-[linear-gradient(180deg,#fbfcfe_0%,#f8fafc_100%)]"
+  >
+    <div class="pointer-events-none absolute inset-0 overflow-hidden">
+      <div
+        class="absolute left-[12%] top-14 h-52 w-52 rounded-full bg-[#CDE5FB]/28 blur-3xl"
+      >
+      </div>
+      <div
+        class="absolute right-[10%] bottom-14 h-56 w-56 rounded-full bg-[#e2e8f0]/55 blur-3xl"
+      >
+      </div>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-6 py-24 md:px-8 md:py-28">
+      <div class="mx-auto flex max-w-[56rem] flex-col items-center text-center">
+        <h2
+          class="text-[3rem] font-bold leading-[0.96] tracking-[-0.05em] text-[#191559] md:text-[4rem]"
+        >
+          Getting Started
+        </h2>
+
+        <p
+          class="mt-6 max-w-[48rem] text-[1.18rem] leading-[1.55] text-text-secondary md:text-[1.4rem]"
+        >
+          Getting started is simple. A clear first step, fast alignment, and a
+          straightforward way to begin working together.
+        </p>
+      </div>
+
+      <div class="relative mx-auto mt-16 max-w-[1152px]">
+        <div
+          class="absolute left-0 right-0 top-5 hidden h-[2px] bg-[linear-gradient(90deg,#e7e5ff_0%,#CDE5FB_50%,#e7e5ff_100%)] xl:block"
+        >
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {
+            steps.map((step) => (
+              <article class="group relative rounded-[18px] border border-[#e1defd] bg-white px-5 pb-8 pt-8 shadow-[0_20px_50px_-42px_rgba(64,56,168,0.16)] transition duration-300 ease-out hover:-translate-y-2 hover:border-[#c9c3ff] hover:bg-[linear-gradient(180deg,#ffffff_0%,#faf8ff_100%)] hover:shadow-[0_28px_60px_-34px_rgba(64,56,168,0.24)]">
+                <div class="flex h-16 w-16 items-center justify-center rounded-[16px] bg-[#f7f6ff] text-[#047BEB] transition duration-300 ease-out group-hover:rotate-[-4deg] group-hover:scale-105 group-hover:bg-[#efeefe] group-hover:shadow-[0_16px_30px_-20px_rgba(103,92,246,0.42)]">
+                  {step.icon === "nda" && (
+                    <svg
+                      class="h-7 w-7"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M7 4.5h7l4 4V19a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19V6A1.5 1.5 0 0 1 7.5 4.5Z"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="M14 4.5V9h4"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M9 16.5 11 14.5l1.5 1.5 3-3"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  )}
+                  {step.icon === "call" && (
+                    <svg
+                      class="h-7 w-7"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M8.5 10.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM15.5 20.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Z"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="M3.5 19.5c0-3 2.24-5 5-5 .8 0 1.46.12 2.1.38"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M14 15.5h3M15.5 14v3"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  )}
+                  {step.icon === "assessment" && (
+                    <svg
+                      class="h-7 w-7"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <circle
+                        cx="11"
+                        cy="11"
+                        r="6.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="m16 16 3.5 3.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M11 8v3l2 2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  )}
+                  {step.icon === "launch" && (
+                    <svg
+                      class="h-7 w-7"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M14.5 4.5c2.8.67 4.93 2.8 5.6 5.6l-4.73 4.73a3.2 3.2 0 0 1-2.27.94H9.3l-3.9 3.9-.8-.8 3.1-4.05V11.9a3.2 3.2 0 0 1 .94-2.27L14.5 4.5Z"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linejoin="round"
+                      />
+                      <circle cx="14.9" cy="9.1" r="1" fill="currentColor" />
+                    </svg>
+                  )}
+                </div>
+
+                <h3 class="mt-5 text-[1.45rem] font-bold leading-[1.16] tracking-[-0.03em] text-[#191559] transition duration-300 ease-out group-hover:text-[#120d4a]">
+                  {step.title}
+                </h3>
+
+                <p class="mt-4 text-[1rem] leading-[1.7] text-text-secondary transition duration-300 ease-out group-hover:text-[#334155]">
+                  {step.text}
+                </p>
+
+                <div class="mt-6 inline-flex items-center gap-2 text-[0.88rem] font-semibold text-[#047BEB] transition duration-300 ease-out group-hover:translate-x-1">
+                  <span class="h-2.5 w-2.5 rounded-full bg-[#047BEB] transition duration-300 ease-out group-hover:scale-125" />
+                  {step.meta}
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative left-1/2 h-px w-screen -translate-x-1/2 bg-[#e2e8f0]">
+  </div>
+
+  <div
+    class="relative overflow-hidden bg-[linear-gradient(180deg,#f8fafc_0%,#f1f5f9_100%)]"
+  >
+    <div class="pointer-events-none absolute inset-0 overflow-hidden">
+      <div
+        class="absolute left-[-10rem] bottom-[-6rem] h-72 w-72 rounded-full bg-[#CDE5FB]/26 blur-[42px]"
+      >
+      </div>
+      <div
+        class="absolute right-[-8rem] top-[-3rem] h-72 w-72 rounded-full bg-[#e2e8f0]/72 blur-[42px]"
+      >
+      </div>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-6 py-16 md:px-8 md:py-20">
+      <div
+        class="mx-auto max-w-[1120px] overflow-hidden rounded-[32px] border border-[rgba(139,92,246,0.1)] bg-[rgba(255,255,255,0.95)] p-8 shadow-[0_20px_40px_-15px_rgba(139,92,246,0.1)] backdrop-blur-[5px] md:p-10 lg:p-[4.0625rem]"
+      >
+        <div
+          class="relative flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-20"
+        >
+          <div
+            class="pointer-events-none absolute bottom-[-5rem] left-[-5rem] h-64 w-64 rounded-full bg-[#eff6ff] opacity-70 blur-[32px]"
+          >
+          </div>
+          <div
+            class="pointer-events-none absolute right-[-4rem] top-[-4rem] h-56 w-56 rounded-full bg-[#f1f5f9] opacity-80 blur-[32px]"
+          >
+          </div>
+
+          <div class="relative min-w-0 flex-1 text-left">
+            <span
+              class="inline-flex items-center rounded-full border border-[#ede9fe] bg-[#E6F2FD] px-4 py-2 text-[0.875rem] font-semibold uppercase tracking-[0.025em] text-[#7c3aed]"
+            >
+              Let&apos;s Talk
+            </span>
+
+            <h3
+              class="mt-6 text-[2.6rem] font-bold leading-[0.98] tracking-[-0.05em] text-[#1e1b4b] md:text-[2.85rem] lg:whitespace-nowrap lg:text-[3.25rem]"
+            >
+              Ready to Get Started?
+            </h3>
+
+            <p
+              class="mt-6 max-w-[36rem] text-[1.08rem] leading-[1.65] text-text-secondary md:text-[1.125rem]"
+            >
+              Request a quick audit or start the conversation today. No
+              pressure, just clarity.
+            </p>
+
+            <div class="mt-8 grid max-w-[42rem] gap-4 sm:grid-cols-2">
+              {
+                supportPoints.map((point, index) => (
+                  <div
+                    class:list={[
+                      "rounded-[12px] border border-[#f1f5f9] bg-white p-[17px] shadow-[0_1px_1px_rgba(0,0,0,0.05)] min-h-[126px]",
+                      index === 2 ? "sm:col-span-1" : "",
+                    ]}
+                  >
+                    <div class="flex items-start gap-4">
+                      <div class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#ede9fe] text-[#7c3aed]">
+                        <svg
+                          class="h-4 w-4"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M4 8.25L6.5 10.75L12 5.25"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </div>
+                      <div>
+                        <h4 class="text-[1rem] font-semibold leading-[1.45] text-[#1e1b4b]">
+                          {point.title}
+                        </h4>
+                        <p class="mt-1 text-[0.92rem] leading-[1.55] text-text-muted">
+                          {point.body}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+
+          <div class="relative w-full shrink-0 lg:w-[420px]">
+            <div
+              class="relative overflow-hidden rounded-[16px] border border-[#ede9fe] bg-[#E6F2FD] p-8"
+            >
+              <div
+                class="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.4)_0%,rgba(255,255,255,0)_100%)]"
+              >
+              </div>
+
+              <div class="relative">
+                <h4
+                  class="pb-2 text-center text-[1.4rem] font-bold leading-[1.4] tracking-[-0.03em] text-[#1e1b4b]"
+                >
+                  Choose your preferred way
+                </h4>
+
+                <div class="space-y-4">
+                  <a
+                    href="/kontakt#demo"
+                    data-cta-label="Book a call"
+                    data-cta-location="engineering-getting-started"
+                    class="inline-flex min-h-[60px] w-full items-center justify-center gap-2 rounded-[12px] bg-[linear-gradient(135deg,#7c3aed_0%,#8b5cf6_100%)] px-8 text-[1rem] font-semibold text-white shadow-[0_4px_6px_-1px_rgba(0,0,0,0.1),0_2px_4px_-2px_rgba(0,0,0,0.1)] transition hover:brightness-[1.03]"
+                  >
+                    Book a call
+                  </a>
+
+                  <a
+                    href="/kontakt#contact-form"
+                    data-cta-label="Open contact form"
+                    data-cta-location="engineering-getting-started-form"
+                    class="inline-flex min-h-[60px] w-full items-center justify-center rounded-[12px] border border-[#d8ccff] bg-white px-8 text-[1rem] font-semibold text-[#5b34d6] shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition hover:border-[#c4b5fd] hover:bg-[#faf7ff]"
+                  >
+                    Fill out the contact form
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

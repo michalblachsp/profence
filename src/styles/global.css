@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@import "./profence-fonts.css";
+
+/* =========================
+   BRAND + NEUTRALS — PROFENCE
+   ========================= */
+@theme {
+  --color-navy: #0F2A43;
+  --color-sea: #1F6F8B;
+  --color-aqua: #7CC4C4;
+  --color-walnut: #6B4429;
+  --color-caramel: #B9814E;
+  --color-sand: #EDE4D3;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Manrope", Arial, Helvetica, sans-serif;
+  /* ProFence: 5IO9Nx6mE9Do1xyIROFeSp / 1:9 */
+  --color-brand-0: #FFFFFF;
+  --color-brand-05: #F5F8F8;
+  --color-brand-1: #EDE4D3;
+  --color-brand-15: #B4D7F9;
+  --color-brand-2: #9BCAF7;
+  --color-brand-3: #68B0F3;
+  --color-brand-4: #3695EF;
+  --color-brand-5: #1F6F8B;
+  --color-brand-6: #0F2A43;
+  --color-brand-7: #0F2A43;
+  --color-brand-8: #0F2A43;
+  --color-brand-85: #012547;
+  --color-brand-9: #01192F;
+  --color-brand-95: #000C18;
+  --color-brand-10: #000000;
+
+  /* ========= Backgrounds ========= */
+  --color-bg: #ffffff;
+  --color-surface: #F5F8F8;
+  --color-surface-alt: #EDE4D3;
+  --color-surface-soft: #f8fafc;
+
+  /* ========= Borders ========= */
+  --color-border: #DEE3E5;
+  --color-border-muted: #DEE3E5;
+
+  /* ========= Text ========= */
+  --color-text-primary: #0F2A43;
+  --color-text-secondary: #0F2A43;
+  --color-text-muted: #536777;
+
+  /* ========= Brand Accent ========= */
+  --color-accent: #1F6F8B;
+  --color-accent-hover: #0F2A43;
+  --color-accent-strong: #0F2A43;
+  --color-accent-dark: #0F2A43;
+  --color-accent-soft: #F5F8F8;
+  --color-accent-soft-strong: #EDE4D3;
+
+  /* ========= Success / Positive ========= */
+  --color-success: #16A34A;
+  --color-success-bg: #e8fbf6;
+
+  /* ========= Type Scale ========= */
+  --text-kicker: 0.92rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-display-sm: 2.5rem;
+  --text-display-md: 3rem;
+  --text-display-lg: 4rem;
+}
+
+/* =========================
+   BASE STYLES
+   ========================= */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-text-primary antialiased;
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.65;
+  }
+
+  section[id] {
+    scroll-margin-top: 7rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply tracking-tight text-text-primary;
+  }
+
+  p {
+    @apply leading-relaxed text-text-secondary;
+  }
+
+  a {
+    @apply transition-colors;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-accent) 32%, white);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 18%, white);
+    color: var(--color-text-primary);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @layer base {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .section-kicker {
+    font-size: var(--text-kicker);
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.03;
+    letter-spacing: -0.045em;
+    color: var(--color-text-primary);
+  }
+
+  .page-title {
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 0.96;
+    letter-spacing: -0.05em;
+    color: var(--color-text-primary);
+  }
+
+  .hero-title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    color: var(--color-text-primary);
+  }
+
+  .hero-title::selection {
+    background: rgba(4, 123, 235, 0.14);
+    color: var(--color-text-primary);
+  }
+
+  .card-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+  }
+
+  .subsection-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--color-text-primary);
+  }
+
+  .footer-title {
+    font-size: 1.55rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+  }
+}
+
+@media (min-width: 768px) {
+  @layer components {
+    .section-title {
+      font-size: 3rem;
+    }
+
+    .page-title {
+      font-size: 4rem;
+    }
+
+    .hero-title {
+      font-size: 4rem;
+    }
+  }
+}
+
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/geist-latin-variable.woff2") format("woff2");
+}
+
+/* Shared brand controls: scoped page styles can still choose their layout. */
+:root body :is(main, header, footer) :is(a.button, a.pricing-button, a.contact-button, button.contact-button, a[data-cta-label]) {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  min-height: 48px;
+  border-radius: 12px;
+}
+:root body main :is(.plan-description, .plan-highlights li, .support-details ul, .extensions p) {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+:root body main :is(.annual-total, .plan-price small, .billing-status, .compare-link, .table-hint, .plans-footnote) {
+  font-size: .875rem;
+  line-height: 1.6;
+}
+:root body main :is(.category, .plan-badge, .plan-ribbon, .list-heading) {
+  font-size: .75rem;
+  line-height: 1.5;
+  letter-spacing: .08em;
+}
+
+:root body main :is(.stability-team p, .stability-point dd) {
+  font-size: .875rem;
+  line-height: 1.6;
+  letter-spacing: .04em;
+  text-transform: none;
+}
+:root body main .stability-eyebrow { font-size: .75rem; }
+:root body main :is(.plan-highlights, .support-details ul) { gap: 16px; }

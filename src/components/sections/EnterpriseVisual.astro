@@ -1,0 +1,494 @@
+---
+interface Props {
+  kind: "hero" | "environment" | "access" | "analytics" | "communication";
+}
+const { kind } = Astro.props;
+---
+
+<div class:list={["visual", `visual-${kind}`]}>
+  {
+    kind === "hero" && (
+      <div class="screen">
+        <img
+          class="dashboard"
+          src="/enterprise/enterprise-hero.webp"
+          width="1024"
+          height="1024"
+          alt="Wizualizacja systemu połączonego z chmurą, infrastrukturą lokalną, bazą danych, zabezpieczeniami i integracjami"
+          fetchpriority="high"
+        />
+      </div>
+    )
+  }
+  {
+    kind === "environment" && (
+      <div class="environment-grid">
+        {[
+          { label: "Chmura", icon: "cloud.svg" },
+          { label: "On-premise", icon: "server.svg" },
+          { label: "UAT / PROD", icon: "uat.svg" },
+          { label: "Dane", icon: "data.png" },
+        ].map((item) => (
+          <div>
+            <img
+              src={`/enterprise/${item.icon}`}
+              width="36"
+              height="36"
+              alt=""
+            />
+            <strong>{item.label}</strong>
+          </div>
+        ))}
+      </div>
+    )
+  }
+  {
+    kind === "access" && (
+      <div class="access-window">
+        <>
+          <div class="window-bar">
+            <>
+              <span />
+              <span />
+              <span />
+            </>
+          </div>
+          <div class="identity">
+            <>
+              <img
+                src="/enterprise/microsoft.svg"
+                width="28"
+                height="28"
+                alt=""
+              />
+              <strong>Firmowe logowanie</strong>
+              <span class="status-dot" />
+            </>
+          </div>
+          <div class="identity">
+            <>
+              <img src="/enterprise/roles.svg" width="28" height="28" alt="" />
+              <strong>Role i uprawnienia</strong>
+              <span class="status-dot" />
+            </>
+          </div>
+          <div class="access-center">
+            <>
+              <img src="/enterprise/server.svg" width="36" height="36" alt="" />
+              <strong>Usterka</strong>
+              <p>Dostęp zgodny z rolą użytkownika</p>
+            </>
+          </div>
+        </>
+      </div>
+    )
+  }
+  {
+    kind === "analytics" && (
+      <div
+        class="data-flow"
+        role="img"
+        aria-label="Dane z Usterki łączą się z danymi organizacji i wspierają raportowanie oraz decyzje"
+      >
+        <div class="data-node usterka-node">
+          <div class="data-node-heading">
+            <span class="data-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M7 7.5h10M7 12h10M7 16.5h6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="3.5"
+                  y="3.5"
+                  width="17"
+                  height="17"
+                  rx="4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+            <div>
+              <>
+                <span>Dane operacyjne</span>
+                <strong>Usterka</strong>
+              </>
+            </div>
+          </div>
+          <p>zgłoszenia · prace · infrastruktura · zespoły</p>
+        </div>
+
+        <div class="flow-connector" aria-hidden="true">
+          <span>↓</span>
+        </div>
+
+        <div class="data-node organization-node">
+          <div class="data-node-heading">
+            <span class="data-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <ellipse
+                  cx="12"
+                  cy="6"
+                  rx="7.5"
+                  ry="3"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M4.5 6v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V6M4.5 12v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3v-6"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </span>
+            <div>
+              <>
+                <span>Dane z organizacji</span>
+                <strong>Pozostałe systemy</strong>
+              </>
+            </div>
+          </div>
+          <p>ERP · finanse · magazyn · inne źródła</p>
+        </div>
+
+        <div class="flow-connector" aria-hidden="true">
+          <span>↓</span>
+        </div>
+
+        <div class="data-node decision-node">
+          <div class="data-node-heading">
+            <span class="data-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M5 18V11M12 18V6M19 18V9"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M3.5 20.5h17"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <div>
+              <>
+                <span>Pełniejszy obraz organizacji</span>
+                <strong>Raportowanie i decyzje</strong>
+              </>
+            </div>
+          </div>
+          <p>raporty zarządcze · analityka · dashboardy</p>
+        </div>
+      </div>
+    )
+  }
+  {
+    kind === "communication" && (
+      <div class="message-stack">
+        {[
+          { title: "Własny serwer SMTP", icon: "mail.svg" },
+          { title: "Własny dostawca SMS", icon: "sms.svg" },
+          { title: "Firmowe szablony", icon: "mail.svg" },
+        ].map((item) => (
+          <div>
+            <img
+              src={`/enterprise/${item.icon}`}
+              width="24"
+              height="24"
+              alt=""
+            />
+            <div>
+              <strong>{item.title}</strong>
+              <span class="skeleton" />
+              <span class="skeleton short" />
+            </div>
+          </div>
+        ))}
+      </div>
+    )
+  }
+</div>
+<style>
+  .visual {
+    position: relative;
+    min-width: 0;
+    border-radius: 32px;
+    background: #f3f7fc;
+    border: 1px solid #e1eaf4;
+    padding: 36px;
+  }
+  .visual-hero {
+    padding: 12px;
+    background: white;
+    box-shadow: 0 28px 70px -32px #047beb55;
+    transform: rotate(2deg);
+  }
+  .screen {
+    border-radius: 24px;
+    overflow: hidden;
+  }
+  .dashboard {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .environment-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .environment-grid > div {
+    min-height: 144px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    border: 1px solid #e4ebf3;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 12px 24px -18px #19395850;
+  }
+  .environment-grid strong {
+    font-size: 12px;
+    color: #334155;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .visual img:not(.dashboard):not(figure img) {
+    object-fit: contain;
+    flex: none;
+  }
+  .access-window {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 18px 36px -20px #19395840;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+  }
+  .window-bar {
+    display: flex;
+    gap: 5px;
+    padding: 14px;
+    border-bottom: 1px solid #e4ebf3;
+  }
+  .window-bar span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #cbd9e8;
+  }
+  .identity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid #e4ebf3;
+    font-size: 12px;
+  }
+  .status-dot {
+    margin-left: auto;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #28a879;
+  }
+  .access-center {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+    padding: 36px 20px;
+  }
+  .access-center strong {
+    color: #334155;
+    font-size: 16px;
+  }
+  .access-center p {
+    margin: 0;
+    font-size: 11px;
+    color: #64748B;
+    text-align: center;
+  }
+  .visual-analytics {
+    padding: 30px;
+    background: #eaf3fd;
+  }
+  .data-flow {
+    display: grid;
+    gap: 0;
+  }
+  .data-node {
+    position: relative;
+    padding: 22px 24px;
+    border: 1px solid #d6e3f0;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 16px 34px -28px #19395880;
+  }
+  .data-node-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .data-node-heading > div > span,
+  .data-node-heading strong {
+    display: block;
+  }
+  .data-node-heading > div > span {
+    color: #64748B;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .data-node-heading strong {
+    color: #334155;
+    font-size: 17px;
+    margin-top: 3px;
+  }
+  .data-icon {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    color: #047BEB;
+    background: #E6F2FD;
+    border-radius: 12px;
+  }
+  .data-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+  .data-node > p {
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 16px 0 0;
+  }
+  .flow-connector {
+    position: relative;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .flow-connector::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    width: 2px;
+    background: #a9c9e8;
+  }
+  .flow-connector span {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 26px;
+    height: 26px;
+    align-items: center;
+    justify-content: center;
+    color: #047BEB;
+    background: #eaf3fd;
+    border: 1px solid #a9c9e8;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .decision-node {
+    color: white;
+    background: #047BEB;
+    border-color: #047BEB;
+    box-shadow: 0 18px 34px -22px #047bebaa;
+  }
+  .decision-node .data-icon {
+    color: white;
+    background: #ffffff20;
+  }
+  .decision-node .data-node-heading > div > span,
+  .decision-node .data-node-heading strong,
+  .decision-node > p {
+    color: white;
+  }
+  .decision-node .data-node-heading > div > span {
+    opacity: 0.72;
+  }
+  .decision-node > p {
+    display: inline-block;
+    padding: 7px 10px;
+    background: #ffffff18;
+    border: 1px solid #ffffff28;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .message-stack {
+    padding: 30px 0;
+    display: grid;
+    gap: 20px;
+  }
+  .message-stack > div {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 12px 24px -16px #19395840;
+    transform: rotate(-3deg);
+  }
+  .message-stack > div:nth-child(2) {
+    transform: translateX(8px) rotate(3deg);
+  }
+  .message-stack > div > div {
+    flex: 1;
+  }
+  .message-stack strong {
+    font-size: 12px;
+    color: #334155;
+  }
+  .skeleton {
+    display: block;
+    height: 5px;
+    margin-top: 12px;
+    border-radius: 4px;
+    background: #e8eef5;
+  }
+  .skeleton.short {
+    width: 65%;
+    margin-top: 7px;
+  }
+  @media (max-width: 639px) {
+    .visual {
+      padding: 22px;
+      border-radius: 24px;
+    }
+    .visual-hero {
+      padding: 10px;
+      transform: none;
+    }
+    .environment-grid {
+      gap: 12px;
+    }
+    .environment-grid > div {
+      padding: 16px;
+      min-height: 125px;
+    }
+    .visual-analytics {
+      padding: 18px;
+    }
+    .data-node {
+      padding: 20px;
+    }
+    .message-stack > div {
+      padding: 18px;
+    }
+  }
+</style>

@@ -1,0 +1,23 @@
+---
+import Brand from "../shared/Brand.astro";
+import Icon from "../shared/FigmaIcon.astro";
+import assets from "../../data/profence-assets.json";
+---
+<footer class="pf-footer" data-figma-node="4:604">
+ <div class="pf-wrap footer-grid">
+  <div><Brand dark /><p class="brand-description">ProFence — ogrodzenia kompozytowe WPC, furtki i bramy. Dobierz system do swojego domu, ogrodu lub inwestycji.</p></div>
+  <nav aria-label="Nawigacja w stopce"><h2>Nawigacja</h2><a href="/#modele">Modele ogrodzeń</a><a href="/#bramy">Bramy i furtki</a><a href="/dla-inwestorow">Dla inwestorów</a><a href="/poradnik">Poradnik</a><a href="/kontakt">Kontakt</a></nav>
+  <div><h2>Kontakt</h2><a class="footer-contact" href="tel:+48607268457"><Icon src={assets['604'].imgImg} />+48 607 268 457</a><a class="footer-contact" href="mailto:m.blach@sppro.io"><Icon src={assets['604'].imgImg1} />m.blach@sppro.io</a><p>Michał Błach<br />ProFence</p></div>
+ </div>
+ <div class="footer-bottom"><div class="pf-wrap"><span>© {new Date().getFullYear()} ProFence</span><a href="mailto:m.blach@sppro.io">Zapytaj o warunki sprzedaży</a></div></div>
+</footer>
+<style>
+.pf-footer { background:#0a1f33; color:#ffffffb3; }
+.footer-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:40px; padding-block:56px; }
+.pf-footer h2 { color:white; font-size:14px; line-height:20px; font-weight:700; letter-spacing:0; margin-bottom:16px; }
+.pf-footer p { font-size:14px; line-height:24px; margin-top:20px; }.brand-description { max-width:320px; }
+.pf-footer nav a { display:block; font-size:14px; line-height:20px; margin-bottom:8px; }
+.footer-contact { display:flex; align-items:center; gap:8px; font-size:14px; margin-bottom:12px; }
+.footer-bottom { border-top:1px solid #ffffff1a; padding-block:20px; font-size:12px; line-height:16px; color:#ffffff80; }.footer-bottom>div { display:flex; justify-content:space-between; gap:24px; }
+@media(max-width:700px) { .footer-grid { grid-template-columns:1fr; gap:32px; }.footer-bottom>div { flex-wrap:wrap; } }
+</style>

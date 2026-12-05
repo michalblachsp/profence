@@ -1,0 +1,5 @@
+---
+interface Props { kicker:string; title:string; description?:string; }
+const {kicker,title,description}=Astro.props;
+---
+<div class="section-heading"><p class="eyebrow">{kicker}</p><h2>{title}</h2>{description && <p class="lead">{description}</p>}</div>

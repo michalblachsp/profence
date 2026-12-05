@@ -1,0 +1,37 @@
+---
+interface Props { variant: string; }
+const { variant } = Astro.props;
+const visuals: Record<string, {title:string; caption:string; cards:{label:string; title:string; text:string}[]}> = {
+  protocol: {title:'Co zostaje po wizycie serwisowej?',caption:'Każda część protokołu odpowiada na inne pytanie.',cards:[{label:'Kontekst',title:'Urządzenie + zgłoszenie',text:'Której sprawy dotyczy dokument?'},{label:'Realizacja',title:'Diagnoza + czynności',text:'Co ustalono i co wykonano?'},{label:'Rezultat',title:'Test + dalsze działania',text:'Czy problem został usunięty?'}]},
+  result: {title:'Wizyta zakończona. A naprawa?',caption:'Zapisuj oddzielnie zakończenie pracy i stan urządzenia. Przykładowe sytuacje.',cards:[{label:'Praca zakończona',title:'Urządzenie sprawne',text:'Test potwierdził rezultat. Zapisz wynik i odbiór.'},{label:'Diagnostyka zakończona',title:'Urządzenie wyłączone',text:'Potrzebna część. Wskaż osobę i kolejne działanie.'}]},
+  review: {title:'Przed zamknięciem dokumentu',caption:'Krótka kontrola pomaga przekazać kompletną informację kolejnej osobie.',cards:[{label:'01 · Sprawdź',title:'Identyfikacja',text:'Właściwe zgłoszenie, miejsce i urządzenie.'},{label:'02 · Porównaj',title:'Problem i wynik',text:'Test odnosi się do zgłoszonych objawów.'},{label:'03 · Przekaż',title:'Odbiór i zalecenia',text:'Wiadomo, co pozostało i kto za to odpowiada.'}]},
+  connections: {title:'Dokumenty z kontekstem',caption:'Przykładowe powiązanie informacji, nie podgląd interfejsu aplikacji.',cards:[{label:'Zasób',title:'Wentylator WX-02',text:'Magazyn A · Hala 1'},{label:'Sprawa',title:'ZG/2026/0472',text:'Objaw, diagnoza, czynności i wynik.'},{label:'Dokumentacja',title:'Protokół + zdjęcia',text:'Pliki powiązane z tą samą interwencją.'}]},
+  handoff: {title:'Przekazanie pracy bez zgadywania',caption:'Proponowany podział odpowiedzialności w zespole.',cards:[{label:'Technik',title:'Dokumentuje',text:'Zapisuje czynności, wynik oraz potrzebne załączniki.'},{label:'Koordynator',title:'Weryfikuje',text:'Sprawdza kompletność i przypisuje otwarte działania.'},{label:'Kolejny technik',title:'Korzysta z historii',text:'Poznaje wcześniejsze ustalenia przed interwencją.'}]},
+  timeline: {title:'Historia pomaga rozpocząć kolejną diagnozę',caption:'Scenariusz fikcyjny. Podobny objaw nie przesądza o tej samej przyczynie.',cards:[{label:'Poprzednia interwencja',title:'Hałas osłony',text:'Dokręcenie mocowań, czyszczenie, próba działania.'},{label:'Nowe zgłoszenie',title:'Ponownie głośna praca',text:'Sprawdzenie historii i bieżącego stanu urządzenia.'},{label:'Nowe ustalenia',title:'Aktualna diagnoza',text:'Zapis wyniku oględzin oraz kolejnych czynności.'}]},
+};
+const visual = visuals[variant] ?? visuals.protocol;
+---
+<figure class:list={['service-visual',variant]}>
+  <div class="visual-heading"><span aria-hidden="true">↳</span><strong>{visual.title}</strong></div>
+  <div class="visual-cards">{visual.cards.map(card=><div class="visual-card"><small>{card.label}</small><strong>{card.title}</strong><p>{card.text}</p></div>)}</div>
+  <figcaption>{visual.caption}</figcaption>
+</figure>
+<style>
+.service-visual{margin:12px 0;padding:28px;border:1px solid #c5ddf3;border-radius:20px;background:#f0f7ff;font-family:Geist,Arial,sans-serif;color:#334155;min-width:0}
+.visual-heading{display:flex;align-items:center;gap:12px;margin-bottom:24px;font-size:var(--article-subheading,1.25rem);line-height:1.4}
+.visual-heading>span{display:grid;place-items:center;width:38px;height:38px;flex-shrink:0;border-radius:12px;background:#0362bc;color:white}
+.visual-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.visual-card{padding:20px;border:1px solid #d8e5f1;border-radius:14px;background:white}
+.visual-card small{display:block;margin-bottom:12px;color:#0362bc;font-size:var(--article-meta,.875rem);font-weight:650}
+.visual-card strong{display:block;font-size:var(--article-text,1rem);line-height:1.5}
+.visual-card p{margin:10px 0 0;color:#475569;font-size:var(--article-text,1rem);line-height:1.65}
+figcaption{margin-top:20px;color:#475569;font-size:var(--article-meta,.875rem);line-height:1.6}
+.result .visual-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.result .visual-card:last-child{border-top:4px solid #d99b35}
+.result .visual-card:first-child{border-top:4px solid #0362bc}
+.timeline .visual-card{border-left:4px solid #70b3ed}
+.review .visual-card{background:transparent;border:0;border-top:2px solid #70b3ed;border-radius:0;padding-inline:0}
+.handoff .visual-card:nth-child(2){background:#0362bc;color:white}
+.handoff .visual-card:nth-child(2) :is(small,p){color:#fff}
+@media(max-width:760px){.service-visual{padding:20px}.visual-cards,.result .visual-cards{grid-template-columns:1fr}.visual-card{padding:18px}.visual-heading{align-items:flex-start}}
+</style>

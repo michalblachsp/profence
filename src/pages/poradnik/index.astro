@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Footer from '../../components/layout/Footer.astro';
+import PageHero from '../../components/editorial/PageHero.astro';
+import GuideCTA from '../../components/editorial/GuideCTA.astro';
+import ArticleCard from '../../components/editorial/ArticleCard.astro';
+import Icon from '../../components/shared/FigmaIcon.astro';
+import {articles,featured} from '../../data/guide';
+import '../../styles/editorial.css';
+---
+<Layout title="Poradnik o ogrodzeniach kompozytowych | ProFence" description="Materiał, montaż, kolory i wycena prostym językiem. Sprawdź poradnik ProFence przed wyborem ogrodzenia.">
+<main id="main-content" class="ed-page ed-guide"><PageHero label="Poradnik"><div class="ed-guide-heading"><div><p class="eyebrow">Poradnik</p><h1>Wszystko o<br />ogrodzeniach<br /><em>kompozytowych</em></h1></div><p class="ed-lead">Materiał, montaż, kolory i wycena prostym językiem. Zanim wybierzesz ogrodzenie, sprawdź, co warto wiedzieć.</p></div><div class="ed-filters"><label class="ed-search"><Icon src="/brand/editorial/f5cc4.svg" /><input type="search" id="guide-search" aria-label="Szukaj w poradniku" placeholder="Szukaj w poradniku" /></label><div class="ed-categories" aria-label="Kategorie poradnika">{['Wszystkie','Materiał','Montaż','Kolory i faktury','Wycena'].map((category,i)=><button type="button" data-filter={category} aria-pressed={i===0}>{category}</button>)}</div></div></PageHero>
+<div class="pf-wrap"><a class="ed-featured" href={`/poradnik/${featured.slug}`} data-category={featured.category} data-search={`${featured.title} ${featured.description}`}><img src="/brand/editorial/3d19a.png" alt="Ogrodzenie kompozytowe przy tarasie" fetchpriority="high" /><div><div class="ed-meta"><span class="ed-tag">Materiał</span><span>Polecany · {featured.minutes} min czytania</span></div><h2>{featured.title}</h2><p>{featured.description}</p><span class="ed-read">Czytaj artykuł <Icon src="/brand/editorial/c7f8b.svg" /></span></div></a>
+<section class="ed-list"><div class="ed-list-title"><h2>Najnowsze artykuły</h2><p id="guide-count" aria-live="polite">{articles.length} artykułów</p></div><div class="ed-cards">{articles.map(item=><ArticleCard item={item}/>)}</div><p id="guide-empty" hidden>Nie znaleziono artykułów. Zmień hasło lub wybierz inną kategorię.</p></section><GuideCTA /></div>
+</main><Footer /></Layout>
+<script>
+const search=document.querySelector<HTMLInputElement>('#guide-search')!;const filters=document.querySelectorAll<HTMLButtonElement>('[data-filter]');const cards=document.querySelectorAll<HTMLElement>('[data-search]');let category='Wszystkie';const normalize=(s:string)=>s.toLocaleLowerCase('pl').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
+function filter(){let count=0,total=0;cards.forEach(card=>{const visible=(category==='Wszystkie'||card.dataset.category===category)&&normalize(card.dataset.search||'').includes(normalize(search.value.trim()));card.hidden=!visible;if(visible){total++;if(card.classList.contains('ed-article-card'))count++;}});document.querySelector('#guide-count')!.textContent=`${count} ${count===1?'artykuł':count>=2&&count<=4?'artykuły':'artykułów'}`;(document.querySelector('#guide-empty') as HTMLElement).hidden=total>0;}
+search.addEventListener('input',filter);filters.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.filter!;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));filter();}));
+</script>

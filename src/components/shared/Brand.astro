@@ -1,0 +1,13 @@
+---
+interface Props { dark?: boolean; }
+const { dark = false } = Astro.props;
+---
+<a href="/" class:list={["profence-brand", { "on-dark": dark }]} aria-label="ProFence — strona główna">
+  <img src={dark ? "/brand/landing/ffa9c.svg" : "/brand/landing/16531.svg"} width="36" height="36" alt="" />
+  <span>ProFence</span>
+</a>
+<style>
+.profence-brand { display:inline-flex; align-items:center; gap:8px; color:var(--color-navy); font-family:var(--font-sans); font-size:24px; line-height:32px; font-weight:800; letter-spacing:-.6px; flex-shrink:0; }
+.profence-brand img { display:block; flex-shrink:0; max-width:none; }
+.on-dark { color:white; font-size:24px; line-height:32px; letter-spacing:-.6px; gap:8px; }
+</style>

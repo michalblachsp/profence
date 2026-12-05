@@ -1,0 +1,212 @@
+[
+  {
+    "from": "public/hero-header.svg",
+    "to": "design/archive-assets/hero-header.svg",
+    "bytes": 2255760
+  },
+  {
+    "from": "public/section3-youmight-limitation.svg",
+    "to": "design/archive-assets/section3-youmight-limitation.svg",
+    "bytes": 1272
+  },
+  {
+    "from": "public/home-section3-chaotic-cloud.svg",
+    "to": "design/archive-assets/home-section3-chaotic-cloud.svg",
+    "bytes": 70332
+  },
+  {
+    "from": "public/section3-youmight-header.svg",
+    "to": "design/archive-assets/section3-youmight-header.svg",
+    "bytes": 1180
+  },
+  {
+    "from": "public/section3-youmight-alert.svg",
+    "to": "design/archive-assets/section3-youmight-alert.svg",
+    "bytes": 1009
+  },
+  {
+    "from": "public/home-section3-bridge-lines.svg",
+    "to": "design/archive-assets/home-section3-bridge-lines.svg",
+    "bytes": 1246
+  },
+  {
+    "from": "public/hero-figma-1390-3227.png",
+    "to": "design/archive-assets/hero-figma-1390-3227.png",
+    "bytes": 621572
+  },
+  {
+    "from": "public/logo-light.svg",
+    "to": "design/archive-assets/logo-light.svg",
+    "bytes": 18946
+  },
+  {
+    "from": "public/section3-youmight-caution.svg",
+    "to": "design/archive-assets/section3-youmight-caution.svg",
+    "bytes": 1752
+  },
+  {
+    "from": "public/what-we-do-asset.svg",
+    "to": "design/archive-assets/what-we-do-asset.svg",
+    "bytes": 4214
+  },
+  {
+    "from": "public/section3-youmight-warning.png",
+    "to": "design/archive-assets/section3-youmight-warning.png",
+    "bytes": 953
+  },
+  {
+    "from": "public/domains-integrations/card-cmms.png",
+    "to": "design/archive-assets/domains-integrations/card-cmms.png",
+    "bytes": 1124
+  },
+  {
+    "from": "public/domains-integrations/card-erp.png",
+    "to": "design/archive-assets/domains-integrations/card-erp.png",
+    "bytes": 606
+  },
+  {
+    "from": "public/domains-integrations/card-crm.png",
+    "to": "design/archive-assets/domains-integrations/card-crm.png",
+    "bytes": 1589
+  },
+  {
+    "from": "public/domains-integrations/card-fleet.png",
+    "to": "design/archive-assets/domains-integrations/card-fleet.png",
+    "bytes": 906
+  },
+  {
+    "from": "public/pricing-icons/ownership-key.png",
+    "to": "design/archive-assets/pricing-icons/ownership-key.png",
+    "bytes": 603
+  },
+  {
+    "from": "public/pricing-icons/trap-lock.png",
+    "to": "design/archive-assets/pricing-icons/trap-lock.png",
+    "bytes": 490
+  },
+  {
+    "from": "public/pricing-icons/trap-header.png",
+    "to": "design/archive-assets/pricing-icons/trap-header.png",
+    "bytes": 858
+  },
+  {
+    "from": "public/pricing-icons/modular-key.png",
+    "to": "design/archive-assets/pricing-icons/modular-key.png",
+    "bytes": 707
+  },
+  {
+    "from": "public/pricing-icons/modular-rocket.png",
+    "to": "design/archive-assets/pricing-icons/modular-rocket.png",
+    "bytes": 773
+  },
+  {
+    "from": "public/pricing-icons/trap-briefcase.png",
+    "to": "design/archive-assets/pricing-icons/trap-briefcase.png",
+    "bytes": 751
+  },
+  {
+    "from": "public/pricing-icons/ownership-header.png",
+    "to": "design/archive-assets/pricing-icons/ownership-header.png",
+    "bytes": 369
+  },
+  {
+    "from": "public/pricing-icons/ownership-bank.png",
+    "to": "design/archive-assets/pricing-icons/ownership-bank.png",
+    "bytes": 548
+  },
+  {
+    "from": "public/pricing-icons/trap-cross.png",
+    "to": "design/archive-assets/pricing-icons/trap-cross.png",
+    "bytes": 402
+  },
+  {
+    "from": "public/pricing-icons/modular-support.png",
+    "to": "design/archive-assets/pricing-icons/modular-support.png",
+    "bytes": 1044
+  },
+  {
+    "from": "public/pricing-icons/ownership-check.png",
+    "to": "design/archive-assets/pricing-icons/ownership-check.png",
+    "bytes": 1825
+  },
+  {
+    "from": "public/pricing-icons/modular-users.png",
+    "to": "design/archive-assets/pricing-icons/modular-users.png",
+    "bytes": 1076
+  },
+  {
+    "from": "public/hero/OpenSans-OFL.txt",
+    "to": "design/archive-assets/hero/OpenSans-OFL.txt",
+    "bytes": 4389
+  },
+  {
+    "from": "public/fonts/OpenSans-OFL.txt",
+    "to": "design/archive-assets/fonts/OpenSans-OFL.txt",
+    "bytes": 4389
+  },
+  {
+    "from": "public/fonts/open-sans-latin-variable.woff2",
+    "to": "design/archive-assets/fonts/open-sans-latin-variable.woff2",
+    "bytes": 62784
+  },
+  {
+    "from": "public/starting-point/cmms-3.png",
+    "to": "design/archive-assets/starting-point/cmms-3.png",
+    "bytes": 126985
+  },
+  {
+    "from": "public/starting-point/crm-1.png",
+    "to": "design/archive-assets/starting-point/crm-1.png",
+    "bytes": 379983
+  },
+  {
+    "from": "public/starting-point/cmms-2.png",
+    "to": "design/archive-assets/starting-point/cmms-2.png",
+    "bytes": 164344
+  },
+  {
+    "from": "public/starting-point/crm-3.png",
+    "to": "design/archive-assets/starting-point/crm-3.png",
+    "bytes": 220675
+  },
+  {
+    "from": "public/starting-point/crm-2.png",
+    "to": "design/archive-assets/starting-point/crm-2.png",
+    "bytes": 164069
+  },
+  {
+    "from": "public/starting-point/cmms-1.png",
+    "to": "design/archive-assets/starting-point/cmms-1.png",
+    "bytes": 216819
+  },
+  {
+    "from": "public/starting-point/erp-1.png",
+    "to": "design/archive-assets/starting-point/erp-1.png",
+    "bytes": 172058
+  },
+  {
+    "from": "public/starting-point/wms-3.png",
+    "to": "design/archive-assets/starting-point/wms-3.png",
+    "bytes": 350340
+  },
+  {
+    "from": "public/starting-point/wms-2.png",
+    "to": "design/archive-assets/starting-point/wms-2.png",
+    "bytes": 165155
+  },
+  {
+    "from": "public/starting-point/erp-2.png",
+    "to": "design/archive-assets/starting-point/erp-2.png",
+    "bytes": 220068
+  },
+  {
+    "from": "public/starting-point/wms-1.png",
+    "to": "design/archive-assets/starting-point/wms-1.png",
+    "bytes": 247019
+  },
+  {
+    "from": "public/starting-point/erp-3.png",
+    "to": "design/archive-assets/starting-point/erp-3.png",
+    "bytes": 185106
+  }
+]

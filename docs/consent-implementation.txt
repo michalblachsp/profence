@@ -1,0 +1,117 @@
+Consent implementation — 2026-10-18
+
+Own lightweight consent panel; Cookiebot removed.
+Controller: src/scripts/consent.js, approximately 2.4 KB gzip. No Firebase browser SDK.
+Google Analytics and Clarity load only after an explicit analytics grant confirmed by the backend.
+Pending/failed grants keep analytics disabled. Rejection and withdrawal take effect immediately.
+Withdrawal clears accessible first-party analytics cookies and reloads to unload vendor runtimes.
+Google Ads and Meta remain disabled; no consent collected for future campaigns.
+
+Firestore collection: consentReceipts, project usterka-lp, europe-west1.
+POST /api/consent routes to consentReceipt. Local development proxies to staging.
+Each immutable receipt stores random consent/event IDs, policy version and notice, categories,
+action, origin, server createTime and expiresAt. No form contents or IP stored in the receipt.
+Retries with the same event ID are idempotent. Direct browser database access is denied.
+Choice validity: 180 days. Receipt retention: 400 days plus Firestore TTL deletion delay.
+TTL on consentReceipts.expiresAt confirmed ACTIVE on 2026-10-18.
+These are configured product retention periods, not asserted statutory periods.
+
+Verification:
+- 6 frontend consent tests and 10 backend tests passed.
+- Astro check: zero errors/warnings; production build passed.
+- Direct backend POST returned 201 with server timestamp.
+- Local /api/consent retry returned 200 with the original receipt and timestamp.
+- Deployed staging panel: customize, reject, reopen settings; confirmed saved decision visible.
+- Hosting and consentReceipt function deployed. Firestore rules deployed.
+- Deployment CLI reported successful function deployment but warned about missing artifact cleanup policy.
+
+Remaining organizational review:
+- Confirm privacy contact mailbox owner and request/deletion procedures.
+- Operationalize retention for mail, Calendar, provider logs and CRM separately.
+- Review processor terms, subprocessors, transfers and final notices before production launch.
+- Future advertising requires vendor configuration, updated notice and appropriate renewed consent.
+
+2026-10-20 — asynchronous consent UI (local, deployment pending)
+Accept/reject saves the choice locally and dismisses the panel immediately.
+Firebase receipt synchronization runs in the background, with bounded exponential
+retry and retry on reconnect. Pending acceptance does not enable analytics until
+receipt confirmation. Refusal takes effect immediately. Stale responses cannot
+replace newer choices or close reopened settings. Check/build and 25 frontend
+tests passed, including slow responses, offline retry and conflicting decisions.
+Hosting deployment attempted but Firebase credentials expired; not published yet.
+
+2026-10-20: authentication renewed; hosting-only deployment succeeded on
+usterka-lp.web.app. Published JS bundles verified against local build.
+CRM functions were not deployed.
+
+2026-10-22 — Consent Mode v2, branch codex/consent-mode-v2, NOT DEPLOYED
+
+Diagnosis:
+Production Tag Assistant confirmed analytics_storage default=denied, update=granted
+before GA4 config for an existing accepted session. The reported GA4 0% therefore
+is not proven to be caused by the analytics controller. Historical data, reporting
+latency and other traffic remain unverified. Advertising was hardcoded denied;
+there was no independent advertising measurement choice or receipt field.
+
+Implementation:
+Policy 2026-10-22.1 invalidates older records and requires a fresh decision.
+Independent statistics and adsMeasurement booleans are stored locally, submitted
+to /api/consent, validated and stored in the immutable Firestore receipt. The API
+returns the version, all purposes, receiptId and recordedAt. The browser checks
+all of them before granting; mismatches remain denied and retry in background.
+Personalization and legacy marketing are always false. No Meta/remarketing added.
+
+Basic mode: inline denied defaults precede the bundled controller. No vendor
+script before a confirmed grant. Statistics authorizes GA4/Clarity; adsMeasurement
+authorizes ad_storage/ad_user_data, never ad_personalization. Ads-only can load
+the Google runtime but cannot configure/send GA4 or load Clarity. The existing
+GA4-imported demo conversion consequently requires BOTH purposes for advertising
+measurement. No additional Ads conversion tag or conversion event was introduced.
+
+Refresh/navigation restore only current, unexpired, confirmed records. Expiry,
+visibility/pageshow and storage events re-evaluate consent. Refusal/withdrawal
+apply immediately, clear relevant accessible cookies and unload running libraries
+by reloading; backend failure cannot keep an old grant active. Receipt writes use
+stable event IDs and exponential retry. Newer choices or storage removal win over
+late responses even before delivery of the cross-tab storage event.
+
+Attribution:
+ads_data_redaction=true; url_passthrough=false. analyticsUrl only includes bounded
+click identifiers in Google's page_location after adsMeasurement confirmation.
+No proprietary click-ID storage or outbound app-link decoration was added.
+Linker/accept_incoming require BOTH purposes and allow only usterka.net and
+www.usterka.net. app2.usterka.net remains excluded: maintly-web must independently
+implement denied defaults, verified/expiring consent, withdrawal and conditional
+linker acceptance. Landing cannot grant consent to the application. Actual
+ad-click-to-registration attribution has not been verified.
+
+Verification:
+- Frontend suite: 39/39 (including consent states, migration/expiry, backend failure,
+  retry, race conditions, mismatched receipts, restoration and single script/config).
+- Functions suite: 28/28, including real handler + in-memory document adapter,
+  immutable receipt create/retry/conflict and storage failure.
+- Astro check/typecheck: zero errors/warnings; production build: 19 pages.
+- Chrome local built page with actual receipt handler + in-memory storage:
+  no decision, ads-only, reload, both purposes, withdrawal exercised via UI.
+  Tag Assistant at Config: denied defaults; analytics_storage, ad_storage and
+  ad_user_data granted; ad_personalization denied. Ads-only showed no GA hits.
+  Withdrawal returned to all denied and no Google/Clarity script elements.
+- Production pre-change Tag Assistant: analytics grant works in observed session.
+- Two entries per custom event in Tag Assistant are the existing business dataLayer
+  object and one gtag event command, not two send commands. Transport unchanged.
+- No fake demo_booking_success, no live synthetic click IDs and no Ads/GA settings
+  changed. New Firestore deployment/receipt and real ad attribution NOT verified.
+
+Release checklist (requires approval):
+1. Review and merge the PR; deploy consentReceipt backend and hosting together
+   to Firebase project usterka-lp. New frontend requires the new response contract.
+   Backend first is fail-closed for cached old clients; reload delivers new policy.
+   Do not deploy hosting alone. Old policy is intentionally not auto-upgraded.
+2. Verify an actual new consentReceipts document contains version 2026-10-22.1,
+   selected purposes and immutable server timestamp, and retry returns same receipt.
+3. On www.usterka.net use Tag Assistant to test all four purpose combinations,
+   refresh, navigation and withdrawal; default must precede update and config.
+4. Keep existing demo_booking_success Primary/One import unchanged; no extra Ads
+   tag. Verify an actual authorized demo with both purposes when performing E2E.
+5. Recheck new GA4 consent signals after reporting catches up. Historical warning
+   clearance is not a deployment acceptance criterion. No global granted setting.

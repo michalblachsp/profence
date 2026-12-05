@@ -1,0 +1,1987 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/layout/Header.astro";
+import Footer from "../../components/layout/Footer.astro";
+import Icon from "../../components/shared/EnterpriseIcon.astro";
+import steps from "../../data/enterprise-steps.json";
+const quote = "/kontakt#contact-form";
+const capabilities = [
+  [
+    "288fa.svg",
+    "Mapujemy organizację",
+    "Przygotowanie do wdrożenia",
+    "Ustalamy strukturę obiektów, lokalizacji i urządzeń oraz role użytkowników.",
+  ],
+  [
+    "70fb7.svg",
+    "Integrujemy środowisko",
+    "Połączenie z firmowym IT",
+    "Uzgadniamy instalację, logowanie i wymianę danych z systemami organizacji.",
+  ],
+  [
+    "3668b.svg",
+    "Rozwijamy rozwiązanie",
+    "Zmiany dopasowane do procesów",
+    "Dodajemy potrzebne pola, zmieniamy formularze i sposób obsługi zgłoszeń.",
+  ],
+  [
+    "95a3d.svg",
+    "Utrzymujemy i rozwijamy",
+    "Wsparcie po uruchomieniu",
+    "Naprawy, poprawki, aktualizacje i rozwój realizujemy w uzgodnionym zakresie.",
+  ],
+];
+const benefits = [
+  ["Wiele lokalizacji", "Wspólna struktura obiektów, lokalizacji i urządzeń."],
+  [
+    "Role i odpowiedzialność",
+    "Dostęp do danych i funkcji zgodny z obowiązkami użytkowników.",
+  ],
+  [
+    "Procedury i listy kontrolne",
+    "Instrukcje, wymagane odpowiedzi i zapis wykonanych prac.",
+  ],
+  [
+    "Wspólna historia",
+    "Zgłoszenia, dokumenty i prace powiązane z urządzeniami.",
+  ],
+];
+const insights = [
+  ["2078f.svg", "Zgłoszenia i wykonane prace"],
+  ["9fe03.svg", "Stan i dostępność urządzeń"],
+  ["668b3.svg", "Obciążenie zespołów"],
+  ["5df3d.svg", "Historia infrastruktury"],
+  ["3b176.svg", "Raporty i pulpity nadzorcze"],
+];
+const phases = [
+  {
+    title: "Uzgodnienia i przygotowanie",
+    range: "Etapy 01–03",
+    steps: steps.slice(0, 3),
+  },
+  {
+    title: "Dane i konfiguracja",
+    range: "Etapy 04–06",
+    steps: steps.slice(3, 6),
+  },
+  { title: "Testy i odbiór", range: "Etapy 07–08", steps: steps.slice(6, 8) },
+];
+const scope = [
+  {
+    icon: "c2c52.svg",
+    label: "Integracje",
+    title: "Połączenie z firmowym IT",
+    items: [
+      "Microsoft Entra ID / SSO",
+      "Integracja ERP",
+      "Połączenia przez REST API",
+      "Procesy ETL i wymiana danych",
+      "Power BI",
+      "Integracje dedykowane",
+    ],
+  },
+  {
+    icon: "a6d25.svg",
+    label: "Komunikacja",
+    title: "Wiadomości dopasowane do organizacji",
+    items: [
+      "Powiadomienia e-mail i push",
+      "Własny serwer SMTP",
+      "Zmiana dostawcy bramki SMS",
+      "Dostosowanie szablonów e-mail",
+    ],
+  },
+  {
+    icon: "12993.svg",
+    label: "Wdrożenie i dane",
+    title: "Przygotowanie systemu do pracy",
+    items: [
+      "Konfiguracja struktury i ról",
+      "Import infrastruktury z Excel",
+      "Migracja i porządkowanie danych",
+      "Szkolenie administratorów",
+      "Szkolenie użytkowników",
+      "Przygotowanie oznaczeń QR",
+    ],
+  },
+  {
+    icon: "369d7.svg",
+    label: "Utrzymanie i rozwój",
+    title: "Stała opieka po uruchomieniu",
+    items: [
+      "Standard SLA lub Enterprise SLA",
+      "Miesięczna pula godzin specjalistów",
+      "Uzgodniony czas reakcji",
+      "Naprawy, poprawki i aktualizacje",
+      "Dalszy rozwój Usterki",
+    ],
+  },
+  {
+    icon: "f8f55.svg",
+    label: "Analityka i nadzór",
+    title: "Dane potrzebne do zarządzania",
+    items: [
+      "Raporty i eksport PDF, XLSX, CSV",
+      "Zaawansowane zestawienia",
+      "Centrum operacyjne",
+      "Pulpity nadzorcze",
+      "Połączenie danych z Power BI",
+    ],
+  },
+];
+const preparation = [
+  [
+    "7c688.svg",
+    "Instalacja i infrastruktura",
+    "Z działem IT ustalamy szczegóły instalacji oraz model utrzymania systemu.",
+  ],
+  [
+    "129d4.svg",
+    "Regulamin i prywatność",
+    "Publikujemy regulamin i politykę prywatności po zatwierdzeniu treści przez klienta.",
+  ],
+  [
+    "9f2d3.svg",
+    "Wymagania użytkowników",
+    "Wymagania dotyczące obsługi i dostępności omawiamy przed ustaleniem zakresu wdrożenia.",
+  ],
+  [
+    "c4339.svg",
+    "Uprawnienia i logowanie",
+    "Przygotowujemy konta administratorów, role i zasady rejestracji. Integrację SSO wyceniamy osobno.",
+  ],
+  [
+    "e4bb7.svg",
+    "SLA i utrzymanie",
+    "Umowa określa zakres pomocy, czas reakcji i rozliczenie niewykorzystanych godzin.",
+  ],
+  [
+    "db0b0.svg",
+    "Testy i odbiór",
+    "Użytkownicy sprawdzają uzgodnione funkcje. Weryfikujemy uwagi i potwierdzamy wykonanie zakresu.",
+  ],
+];
+const cases = [
+  {
+    name: "Zamek Topacz",
+    label: "Kompleks hotelowy",
+    icon: "fd27b.svg",
+    image: "topacz.png",
+    title: "Obsługa techniczna kompleksu hotelowego",
+    text: "Obiekty i wyposażenie tworzą czytelną strukturę: od kompleksu, przez budynek, po konkretną lokalizację. Historia prac pozostaje powiązana z infrastrukturą.",
+    tags: ["14 lokalizacji", "217 elementów", "6 165 rekordów archiwum"],
+  },
+  {
+    name: "Port Północny",
+    label: "Infrastruktura portowa",
+    icon: "17327.svg",
+    image: "port.png",
+    title: "Nadzór techniczny infrastruktury portowej",
+    text: "Usterka wspiera obsługę infrastruktury terminalu: placów składowych, pirsu przeładunkowego, urządzeń i taśmociągów.",
+    tags: [
+      "Place składowe",
+      "Pirs przeładunkowy",
+      "Urządzenia przeładunkowe",
+      "Taśmociągi",
+    ],
+  },
+  {
+    name: "SNEBO",
+    label: "Produkcja spożywcza",
+    icon: "46134.svg",
+    image: "/case-study-maintenance-line-qr-closeup.webp",
+    title: "Utrzymanie ruchu w produkcji spożywczej",
+    text: "Zgłoszenia, przeglądy i dokumentacja są powiązane z urządzeniami. Zespół techniczny korzysta z harmonogramów, procedur i historii prac.",
+    tags: [
+      "1 200+ urządzeń",
+      "450+ harmonogramów",
+      "5 000+ prac rocznie",
+      "800+ dokumentów",
+    ],
+  },
+];
+---
+
+<Layout
+  title="Enterprise: wdrożenia dla dużych organizacji | usterka.net"
+  description="Wdrożenie Usterki dopasowane do infrastruktury, procesów i wymagań IT. Konfiguracja, import danych, integracje, szkolenia oraz utrzymanie według uzgodnionego zakresu."
+  breadcrumbItems={[
+    { name: "Strona główna", path: "/" },
+    { name: "Enterprise", path: "/rozwiazania/enterprise" },
+  ]}
+>
+  <Header />
+  <main id="main-content" class="enterprise-page">
+    <section class="hero dark" aria-labelledby="enterprise-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Ścieżka strony">
+          <a href="/">Rozwiązania</a><Icon name="1aa80.svg" /><span
+            >Enterprise</span
+          >
+        </nav>
+        <div class="split hero-grid">
+          <div>
+            <p class="eyebrow badge"><Icon name="e7637.svg" />Enterprise</p>
+            <h1 id="enterprise-title">
+              Rozumiemy wdrożenia <span>Enterprise</span>
+            </h1>
+            <p class="lead">
+              Mamy doświadczenie we wdrożeniach dla dużych organizacji.
+              Dopasowujemy system do ich infrastruktury, procesów i wymagań IT.
+            </p>
+            <div class="actions">
+              <a
+                class="button primary"
+                href={quote}
+                data-analytics-cta="enterprise_hero_quote"
+                >Porozmawiaj o wdrożeniu <Icon name="a78a6.svg" /></a
+              ><a class="button outline" href="#wdrozenia">Zobacz wdrożenia</a>
+            </div>
+            <div class="hero-tags">
+              {
+                [
+                  ["16c1b.svg", "Prywatność i uprawnienia"],
+                  ["fb7da.svg", "Wymagania użytkowników"],
+                  ["eaa9d.svg", "Warunki SLA"],
+                ].map(([icon, text]) => (
+                  <span>
+                    <Icon name={icon} />
+                    {text}
+                  </span>
+                ))
+              }
+            </div>
+          </div>
+          <div
+            class="hero-map"
+            aria-label="Mapa organizacji: integracje, centrala i trzy lokalizacje"
+          >
+            <div class="map-heading">
+              <small>Mapa organizacji</small><small class="status"
+                >Wspólny standard</small
+              >
+            </div>
+            <div class="integration-row">
+              {
+                [
+                  ["d8673.svg", "SSO"],
+                  ["8950b.svg", "ERP"],
+                  ["2b467.svg", "REST API"],
+                  ["a9b7f.svg", "Power BI"],
+                ].map(([icon, text]) => (
+                  <span>
+                    <Icon name={icon} />
+                    {text}
+                  </span>
+                ))
+              }
+            </div>
+            <div class="vertical-line" aria-hidden="true"></div>
+            <div class="central-node">
+              <div class="node-heading">
+                <span class="icon-box"><Icon name="8b718.svg" /></span><div>
+                  <small>Centrala</small><strong
+                    >Spójny obraz organizacji</strong
+                  >
+                </div><Icon name="f7b0b.svg" />
+              </div><div class="node-tags">
+                {
+                  ["Role", "Procedury", "Historia", "Nadzór"].map((t) => (
+                    <span>{t}</span>
+                  ))
+                }
+              </div>
+            </div>
+            <div class="branches-line" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </div>
+            <div class="map-branches">
+              {
+                ["A", "B", "C"].map((letter, i) => (
+                  <div>
+                    <>
+                      <strong>
+                        <Icon name="7d198.svg" />
+                        Lokalizacja {letter}
+                      </strong>
+                      <div class="skeleton">
+                        <>
+                          <i />
+                          <i />
+                        </>
+                      </div>
+                      <small>
+                        {
+                          [
+                            "Zespół lokalny",
+                            "Zespół terenowy",
+                            "Zespół techniczny",
+                          ][i]
+                        }
+                      </small>
+                    </>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="capabilities-title">
+      <header class="split section-head">
+        <div>
+          <p class="eyebrow">Enterprise</p><h2 id="capabilities-title">
+            Wdrożenie Enterprise wymaga czegoś więcej niż dobrego systemu
+          </h2>
+        </div><p>
+          Zapewniamy wsparcie od przygotowania rozwiązania po jego
+          długoterminowe utrzymanie.
+        </p>
+      </header>
+      <div class="capabilities">
+        {
+          capabilities.map(([icon, label, title, text], i) => (
+            <article>
+              <>
+                <div class="flow-icon">
+                  <Icon name={icon} />
+                </div>
+                <div class="capability-body">
+                  <>
+                    <p class="eyebrow">
+                      0{i + 1} · {label}
+                    </p>
+                    <h3>{title}</h3>
+                    <p>{text}</p>
+                  </>
+                </div>
+              </>
+            </article>
+          ))
+        }
+      </div>
+      <div class="summary dark">
+        <span class="icon-box"><Icon name="0f19c.svg" /></span><p>
+          Gotowy produkt i zespół, który przygotuje wdrożenie oraz pomoże w
+          dalszym utrzymaniu.
+        </p>
+      </div>
+    </section>
+    <section class="section soft" aria-labelledby="scale-title">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Wiele lokalizacji i zespołów</p><h2
+            id="scale-title"
+          >
+            Jeden standard pracy w całej organizacji
+          </h2><p class="lead">
+            Porządkujesz pracę wielu obiektów i zespołów. Centrala zyskuje
+            wspólny obraz organizacji, a lokalne zespoły dostęp do swojego
+            zakresu zadań.
+          </p><div class="benefits">
+            {
+              benefits.map(([title, text]) => (
+                <article>
+                  <>
+                    <span class="icon-box">
+                      <Icon name="599cb.svg" />
+                    </span>
+                    <h3>{title}</h3>
+                    <p>{text}</p>
+                  </>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+        <div
+          class="organization-map"
+          aria-label="Centrala i lokalne zespoły połączone wspólnym standardem pracy"
+        >
+          <small>Wspólny standard pracy</small><div
+            class="organization-core dark"
+          >
+            <Icon name="1e4b5.svg" /><strong>Centrala i lokalne zespoły</strong>
+          </div><div class="branches-line" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div><div class="local-nodes">
+            {
+              ["A", "B", "C"].map((l, i) => (
+                <div>
+                  <>
+                    <Icon name={["749cb.svg", "eaa03.svg", "94d60.svg"][i]} />
+                    <strong>Lokalizacja {l}</strong>
+                  </>
+                </div>
+              ))
+            }
+          </div><div class="legend">
+            {
+              [
+                ["7cbb7.svg", "Role"],
+                ["264cb.svg", "Procedury"],
+                ["ca9d9.svg", "Historia"],
+                ["7d171.svg", "Nadzór"],
+              ].map(([icon, text]) => (
+                <span>
+                  <Icon name={icon} />
+                  {text}
+                </span>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap split" aria-labelledby="data-title">
+      <div
+        class="data-map"
+        aria-label="Dane Usterki i innych systemów połączone w raportach"
+      >
+        <div class="data-inputs">
+          <article class="blue">
+            <small>Dane operacyjne</small><h3>Usterka</h3><div class="chips">
+              {
+                ["zgłoszenia", "prace", "infrastruktura", "zespoły"].map(
+                  (t) => <span>{t}</span>,
+                )
+              }
+            </div>
+          </article><article>
+            <small>Dane z organizacji</small><h3>Pozostałe systemy</h3><div
+              class="chips"
+            >
+              {
+                ["ERP", "finanse", "magazyn", "inne źródła"].map((t) => (
+                  <span>{t}</span>
+                ))
+              }
+            </div>
+          </article>
+        </div><div class="data-connector" aria-hidden="true"></div><div
+          class="decision dark"
+        >
+          <div>
+            <small>Pełniejszy obraz organizacji</small><h3>
+              Raportowanie i decyzje
+            </h3>
+          </div><span class="icon-box"><Icon name="133ba.svg" /></span><div
+            class="decision-tags"
+          >
+            {
+              ["raporty zarządcze", "analityka", "pulpity"].map((t) => (
+                <span>{t}</span>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">Dane dla zarządzających</p><h2 id="data-title">
+          Pełniejszy obraz tego, co dzieje się w organizacji
+        </h2><p class="lead">
+          Dane o zgłoszeniach, pracach i infrastrukturze możesz analizować w
+          raportach oraz pulpitach nadzorczych.
+        </p><ul class="insights">
+          {
+            insights.map(([icon, text]) => (
+              <li>
+                <Icon name={icon} />
+                {text}
+              </li>
+            ))
+          }
+        </ul><p class="note">
+          <Icon name="c2186.svg" />Połączenie danych z Power BI lub ERP
+          przygotowujemy i wyceniamy osobno.
+        </p>
+      </div>
+    </section>
+    <section
+      class="section dark implementation"
+      aria-labelledby="implementation-title"
+    >
+      <div class="wrap">
+        <header class="section-head narrow">
+          <p class="eyebrow">Przygotowanie wdrożenia</p><h2
+            id="implementation-title"
+          >
+            Od uzgodnień do uruchomienia i utrzymania
+          </h2><p class="lead">
+            Ustalamy zakres, przygotowujemy dane i konfigurację, a następnie
+            sprawdzamy system z użytkownikami. Wybrane prace prowadzimy
+            równolegle.
+          </p>
+        </header>
+        <div class="phases">
+          {
+            phases.map((phase, i) => (
+              <article class:list={["phase", { highlighted: i === 1 }]}>
+                <>
+                  <header>
+                    <>
+                      <span class="phase-number">{i + 1}</span>
+                      <div>
+                        <>
+                          <small>
+                            Faza {i + 1} · {phase.range}
+                          </small>
+                          <h3>{phase.title}</h3>
+                        </>
+                      </div>
+                    </>
+                  </header>
+                  <ol>
+                    {phase.steps.map(([number, title, text]) => (
+                      <li>
+                        <span>{number}</span>
+                        <div>
+                          <h4>{title}</h4>
+                          <p>{text}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </>
+              </article>
+            ))
+          }
+        </div>
+        <div class="implementation-claim">
+          <Icon name="47f3d.svg" /><p>
+            Wdrożenie kończymy potwierdzeniem uzgodnionego zakresu i
+            przekazaniem systemu do użytkowania.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="mid-cta blue">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Porozmawiajmy o wymaganiach</p><h2>
+            Zaplanujmy zakres Twojego wdrożenia Enterprise
+          </h2><p>
+            Omówimy procesy, środowisko IT, integracje i zasady wsparcia po
+            uruchomieniu.
+          </p>
+        </div><a
+          class="button"
+          href={quote}
+          data-analytics-cta="enterprise_mid_quote"
+          >Porozmawiaj o wdrożeniu <Icon name="ba264.svg" /></a
+        >
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="scope-title">
+      <header class="section-head split">
+        <div>
+          <p class="eyebrow">Dodatkowy zakres projektu</p><h2 id="scope-title">
+            Rozszerzamy wdrożenie tam, gdzie wymaga tego organizacja
+          </h2>
+        </div><p>
+          Licencję, wdrożenie, integracje i utrzymanie wyceniamy oddzielnie.
+          Dostępność modułu w licencji nie oznacza gotowej integracji.
+        </p>
+      </header>
+      <div class="scope-grid">
+        {
+          scope.map((item, i) => (
+            <article class:list={["scope-card", { dark: i === 4 }]}>
+              <>
+                <div class="card-top">
+                  <>
+                    <span class="icon-box">
+                      <Icon name={item.icon} />
+                    </span>
+                    <small>0{i + 1}</small>
+                  </>
+                </div>
+                <p class="eyebrow">{item.label}</p>
+                <h3>{item.title}</h3>
+                <ul>
+                  {item.items.map((t) => (
+                    <li>
+                      <Icon name={i === 4 ? "ba175.svg" : "a3f6e.svg"} />
+                      <span>{t}</span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            </article>
+          ))
+        }<article class="scope-contact soft">
+          <Icon name="35fae.svg" /><p>
+            Dobierzemy zakres do Twojej organizacji: od migracji i integracji po
+            utrzymanie i dalszy rozwój.
+          </p><a
+            class="button primary"
+            href={quote}
+            data-analytics-cta="enterprise_scope_quote"
+            >Porozmawiaj o zakresie <Icon name="a78a6.svg" /></a
+          >
+        </article>
+      </div>
+    </section>
+    <section class="section compliance" aria-labelledby="preparation-title">
+      <div class="wrap compliance-layout">
+        <header>
+          <p class="eyebrow">IT i warunki wdrożenia</p><h2
+            id="preparation-title"
+          >
+            Przygotowanie do wewnętrznej weryfikacji
+          </h2><p class="lead">
+            Z Twoim zespołem ustalamy wymagania techniczne, dokumenty i warunki
+            odbioru.
+          </p><div class="reviewers">
+            {
+              [
+                ["b6dd9.svg", "IT"],
+                ["5d156.svg", "Bezpieczeństwo"],
+                ["7cbb7.svg", "IOD"],
+                ["c0f2a.svg", "Zakupy"],
+              ].map(([icon, text]) => (
+                <span>
+                  <Icon name={icon} />
+                  {text}
+                </span>
+              ))
+            }
+          </div><p class="note">
+            <Icon name="c2186.svg" />Zakres dokumentów i prac ustalamy dla
+            konkretnego wdrożenia.
+          </p>
+        </header><div class="preparation-grid">
+          {
+            preparation.map(([icon, title, text], i) => (
+              <article>
+                <>
+                  <div class="card-top">
+                    <>
+                      <span class="icon-box dark">
+                        <Icon name={icon} />
+                      </span>
+                      <small>0{i + 1}</small>
+                    </>
+                  </div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="wdrozenia" aria-labelledby="cases-title">
+      <header class="section-head split">
+        <div>
+          <p class="eyebrow">System w praktyce</p><h2 id="cases-title">
+            Wybrane wdrożenia Usterki
+          </h2>
+        </div><p>
+          Od kompleksu hotelowego przez terminal portowy po zakład produkcyjny.
+          Różne środowiska, wspólna obsługa infrastruktury i prac technicznych.
+        </p>
+      </header><div class="cases">
+        {
+          cases.map((item, i) => (
+            <article>
+              <>
+                <div class="case-photo">
+                  <>
+                    <img
+                      src={
+                        item.image.startsWith("/")
+                          ? item.image
+                          : `/enterprise-design/${item.image}`
+                      }
+                      alt={`${item.name}: ${item.label}`}
+                      loading="lazy"
+                    />
+                    <span>
+                      <Icon name={item.icon} />
+                      {item.label}
+                    </span>
+                  </>
+                </div>
+                <div class="case-copy">
+                  <>
+                    <p class="eyebrow">
+                      0{i + 1} · {item.name}
+                    </p>
+                    <h3>{item.title}</h3>
+                    <p>{item.text}</p>
+                    <small>Zakres wdrożenia</small>
+                    <ul>
+                      {item.tags.map((t) => (
+                        <li>{t}</li>
+                      ))}
+                    </ul>
+                  </>
+                </div>
+              </>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+    <section class="wrap final-outer">
+      <div class="final dark">
+        <div>
+          <p class="eyebrow">Enterprise</p><h2>
+            Porozmawiajmy o Twoim wdrożeniu
+          </h2><p class="lead">
+            Opowiedz nam o swojej organizacji, procesach i wymaganiach.
+            Sprawdzimy, jak Usterka może zostać wdrożona w Twoim środowisku.
+          </p>
+        </div><div class="final-actions">
+          <a
+            class="primary"
+            href="/kontakt#demo"
+            data-analytics-cta="enterprise_final_demo"
+            ><span class="icon-box"><Icon name="37842.svg" /></span><span
+              ><strong>Umów rozmowę</strong><small
+                >Omówimy procesy i środowisko IT</small
+              ></span
+            ><Icon name="e32f3.svg" /></a
+          ><a href={quote} data-analytics-cta="enterprise_final_requirements"
+            ><span class="icon-box"><Icon name="d3e16.svg" /></span><span
+              ><strong>Wyślij wymagania</strong><small
+                >Specyfikacja lub opis potrzeb</small
+              ></span
+            ><Icon name="e32f3.svg" /></a
+          >
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .enterprise-page {
+    --ink: var(--color-text-primary);
+    --body: var(--color-text-secondary);
+    --blue: var(--color-accent-hover);
+    --dark: var(--color-brand-9);
+    --soft: var(--color-accent-soft);
+    --border: var(--color-border);
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background: white;
+  }
+  .wrap {
+    max-width: 1280px;
+    width: 100%;
+    padding-inline: 32px;
+    margin-inline: auto;
+  }
+  .section {
+    padding-block: 96px;
+  }
+  .split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .section-head {
+    margin-bottom: 48px;
+    align-items: end;
+  }
+  .narrow {
+    max-width: 800px;
+  }
+  .enterprise-page :is(h1, h2, h3, h4, p) {
+    margin: 0;
+    color: inherit;
+  }
+  .enterprise-page h1 {
+    font-size: clamp(44px, 4.6vw, 64px);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+    font-weight: 700;
+    max-width: 540px;
+  }
+  .enterprise-page h2 {
+    font-size: clamp(34px, 3.5vw, 48px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+  }
+  .enterprise-page h3 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+  }
+  .enterprise-page h4 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .enterprise-page p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .enterprise-page .eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+  .lead {
+    margin-top: 20px !important;
+  }
+  .enterprise-page small {
+    font-size: 11px;
+    line-height: 1.5;
+    display: block;
+  }
+  .enterprise-page a {
+    text-decoration: none;
+  }
+  .enterprise-page :is(a, button):focus-visible {
+    outline: 3px solid var(--color-brand-2);
+    outline-offset: 5px;
+  }
+  .dark {
+    background: var(--dark);
+    color: white;
+  }
+  .blue {
+    background: var(--blue);
+    color: white;
+  }
+  .soft {
+    background: var(--soft);
+  }
+  .enterprise-page :is(.dark, .blue) :is(h1, h2, h3, h4, p) {
+    color: inherit;
+  }
+  .enterprise-page :is(.dark, .blue) .eyebrow {
+    color: var(--color-brand-1);
+  }
+  .dark .lead {
+    color: var(--color-brand-1) !important;
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 14px 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: white;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    transition: background 0.15s;
+  }
+  .primary {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+  }
+  .primary:hover {
+    background: var(--color-accent-strong);
+  }
+  .outline {
+    background: transparent;
+    border-color: #ffffff40;
+    color: white;
+  }
+  .outline:hover {
+    background: #ffffff15;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .icon-box {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    flex: none;
+    background: var(--soft);
+  }
+  .dark .icon-box,
+  .blue .icon-box {
+    background: #ffffff15;
+  }
+  .hero {
+    position: relative;
+    padding-block: 64px 88px;
+    background:
+      radial-gradient(
+        ellipse at 65% 20%,
+        var(--color-brand-8),
+        transparent 68%
+      ),
+      var(--dark);
+  }
+  .crumbs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--color-brand-1);
+    margin-bottom: 40px;
+  }
+  .hero h1 span {
+    color: var(--color-brand-2);
+    display: block;
+  }
+  .hero .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    background: #ffffff08;
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+  }
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin-top: 28px;
+    color: var(--color-brand-1);
+    font-size: 12px;
+  }
+  .hero-tags span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-map {
+    padding: 28px;
+    border: 1px solid #ffffff20;
+    border-radius: 28px;
+    background: #ffffff05;
+  }
+  .map-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--color-brand-1);
+  }
+  .map-heading small {
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+  }
+  .status {
+    color: #6ee7b7;
+  }
+  .status:before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    border-radius: 100%;
+    background: currentColor;
+  }
+  .integration-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .integration-row span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 5px;
+    font-size: 11px;
+    border: 1px solid #ffffff20;
+    border-radius: 8px;
+    background: #ffffff05;
+  }
+  .vertical-line {
+    height: 28px;
+    width: 1px;
+    background: var(--color-brand-4);
+    margin: auto;
+  }
+  .central-node {
+    border-radius: 16px;
+    padding: 20px;
+    background: var(--blue);
+  }
+  .node-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .node-heading > div {
+    flex: 1;
+  }
+  .node-heading strong {
+    display: block;
+    font-size: 16px;
+  }
+  .node-heading small {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-brand-1);
+  }
+  .node-tags {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .node-tags span {
+    padding: 6px 2px;
+    text-align: center;
+    background: #ffffff15;
+    border-radius: 6px;
+    font-size: 11px;
+  }
+  .branches-line {
+    position: relative;
+    height: 36px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    --line: var(--color-brand-2);
+  }
+  .branches-line:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    height: 17px;
+    width: 1px;
+    background: var(--line);
+    left: 50%;
+  }
+  .branches-line:after {
+    content: "";
+    position: absolute;
+    top: 16px;
+    height: 1px;
+    left: 16.666%;
+    right: 16.666%;
+    background: var(--line);
+  }
+  .branches-line i {
+    height: 20px;
+    width: 1px;
+    background: var(--line);
+    justify-self: center;
+    align-self: end;
+  }
+  .map-branches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .map-branches > div {
+    border: 1px solid #ffffff15;
+    border-radius: 12px;
+    padding: 14px;
+    background: #ffffff04;
+  }
+  .map-branches strong {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+  }
+  .map-branches small {
+    font-size: 10px;
+    color: var(--color-brand-1);
+  }
+  .skeleton {
+    display: grid;
+    gap: 6px;
+    margin: 14px 0;
+  }
+  .skeleton i {
+    height: 5px;
+    width: 80%;
+    background: #ffffff15;
+    border-radius: 6px;
+  }
+  .skeleton i:last-child {
+    width: 60%;
+  }
+  .capabilities {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .capabilities article {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .flow-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--color-brand-2);
+    border-radius: 14px;
+    background: white;
+    position: relative;
+    margin-bottom: 28px;
+  }
+  .capabilities article:not(:last-child):before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: 48px;
+    width: calc(100% - 28px);
+    height: 1px;
+    background: var(--color-brand-2);
+  }
+  .capabilities article:last-child .flow-icon {
+    background: var(--blue);
+  }
+  .capability-body {
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+    flex: 1;
+  }
+  .capability-body h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+  .capability-body .eyebrow {
+    font-size: 10px;
+  }
+  .capability-body > p:last-child {
+    font-size: 14px;
+  }
+  .summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 18px;
+    margin-top: 28px;
+  }
+  .summary .icon-box {
+    background: var(--blue);
+  }
+  .benefits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .benefits article {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+  }
+  .benefits .icon-box {
+    float: left;
+    margin: 0 10px 8px 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--blue);
+  }
+  .benefits h3 {
+    font-size: 15px;
+    margin: 5px 0 12px;
+  }
+  .benefits p {
+    font-size: 13px;
+    clear: both;
+  }
+  .organization-map {
+    padding: 36px;
+    border-radius: 28px;
+    background: white;
+    box-shadow: 0 20px 40px -25px #02315e40;
+  }
+  .organization-map > small {
+    text-align: center;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 20px;
+  }
+  .organization-core {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 22px;
+    border-radius: 14px;
+  }
+  .organization-core strong {
+    font-size: 16px;
+  }
+  .local-nodes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .local-nodes > div {
+    background: var(--color-surface-soft);
+    padding: 20px 8px;
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .local-nodes strong {
+    font-size: 11px;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+  .legend span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 9px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .data-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .data-inputs article {
+    padding: 24px;
+    border-radius: 24px;
+    background: var(--color-surface-soft);
+  }
+  .data-inputs article.blue {
+    background: var(--blue);
+  }
+  .data-inputs small,
+  .decision small {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .chips span {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: white;
+  }
+  .blue .chips span {
+    background: #ffffff15;
+  }
+  .data-connector {
+    height: 48px;
+    margin-inline: 25%;
+    border: 1px solid var(--color-brand-2);
+    border-top: 0;
+    border-radius: 0 0 15px 15px;
+    position: relative;
+    margin-bottom: 24px;
+  }
+  .data-connector:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    height: 24px;
+    width: 1px;
+    background: var(--color-brand-2);
+  }
+  .decision {
+    padding: 28px;
+    border-radius: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+  .decision > div:first-child {
+    flex: 1;
+  }
+  .decision small {
+    color: var(--color-brand-1);
+  }
+  .decision-tags {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+  }
+  .decision-tags span {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    padding: 10px 4px;
+    border: 1px solid #ffffff20;
+    border-radius: 8px;
+  }
+  .insights {
+    list-style: none;
+    margin: 28px 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+  }
+  .insights li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+  }
+  .note {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    margin-top: 24px !important;
+  }
+  .note :global(img) {
+    margin-top: 4px;
+  }
+  .phases {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .phase {
+    background: #ffffff05;
+    border: 1px solid #ffffff15;
+    border-radius: 24px;
+    padding: 26px;
+  }
+  .phase.highlighted {
+    background: var(--color-brand-85);
+    border-color: var(--color-brand-7);
+  }
+  .phase > header {
+    display: flex;
+    gap: 12px;
+    align-items: start;
+    margin-bottom: 24px;
+  }
+  .phase-number {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: var(--blue);
+    font-weight: 700;
+  }
+  .phase:last-child .phase-number {
+    background: white;
+    color: var(--dark);
+  }
+  .phase small {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-brand-1);
+    margin-bottom: 6px;
+  }
+  .phase h3 {
+    font-size: 18px;
+  }
+  .phase ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .phase li {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #ffffff05;
+  }
+  .phase li > span {
+    font-size: 11px;
+    color: var(--color-brand-1);
+    padding-top: 2px;
+  }
+  .phase li p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 8px;
+    color: var(--color-brand-1);
+  }
+  .implementation-claim {
+    max-width: 760px;
+    margin: 48px auto 0;
+    text-align: center;
+    display: grid;
+    justify-items: center;
+    gap: 20px;
+  }
+  .implementation-claim p {
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .mid-cta {
+    padding-block: 48px;
+  }
+  .mid-cta h2 {
+    font-size: 34px;
+  }
+  .mid-cta p:last-child {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+  .mid-cta .button {
+    justify-self: end;
+  }
+  .scope-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .scope-card,
+  .scope-contact {
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 28px;
+  }
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .card-top small {
+    color: var(--color-text-muted);
+  }
+  .scope-card.dark .card-top small {
+    color: var(--color-brand-1);
+  }
+  .scope-card .eyebrow {
+    font-size: 10px;
+    margin-bottom: 8px;
+  }
+  .scope-card h3 {
+    font-size: 21px;
+  }
+  .scope-card ul {
+    list-style: none;
+    margin: 24px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .scope-card li {
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .scope-card li :global(img) {
+    margin-top: 5px;
+  }
+  .scope-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .scope-contact p {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .scope-contact .button {
+    margin-top: auto;
+  }
+  .compliance {
+    background: var(--color-surface-soft);
+    border-block: 1px solid var(--border);
+  }
+  .compliance-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 64px;
+  }
+  .reviewers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .reviewers span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .preparation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .preparation-grid article {
+    padding: 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+  }
+  .preparation-grid .card-top {
+    margin-bottom: 16px;
+  }
+  .preparation-grid .icon-box.dark {
+    background: var(--dark);
+  }
+  .preparation-grid h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+  .preparation-grid p {
+    font-size: 13px;
+  }
+  .cases {
+    display: grid;
+    gap: 24px;
+  }
+  .cases article {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    overflow: hidden;
+  }
+  .case-photo {
+    position: relative;
+    background: var(--soft);
+    min-height: 300px;
+  }
+  .case-photo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+  .case-photo > span {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    right: 20px;
+    width: fit-content;
+    max-width: calc(100% - 40px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .case-copy {
+    padding: 36px;
+  }
+  .case-copy h3 {
+    font-size: 28px;
+  }
+  .case-copy > p:not(.eyebrow) {
+    font-size: 15px;
+    margin-top: 16px;
+  }
+  .case-copy > small {
+    margin-top: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .case-copy ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 12px 0 0;
+    list-style: none;
+  }
+  .case-copy li {
+    padding: 6px 10px;
+    border-radius: 7px;
+    background: var(--soft);
+    color: var(--color-accent-strong);
+    font-size: 12px;
+  }
+  .final-outer {
+    padding-bottom: 96px;
+  }
+  .final {
+    padding: 64px;
+    border-radius: 32px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 48px;
+    align-items: center;
+    background:
+      radial-gradient(
+        ellipse at 100% 100%,
+        var(--color-brand-8),
+        transparent 75%
+      ),
+      var(--dark);
+  }
+  .final-actions {
+    display: grid;
+    gap: 12px;
+  }
+  .final-actions > a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid #ffffff20;
+    border-radius: 16px;
+    color: white;
+  }
+  .final-actions > a > span:nth-child(2) {
+    flex: 1;
+  }
+  .final-actions strong {
+    display: block;
+    font-size: 19px;
+  }
+  .final-actions small {
+    font-size: 12px;
+    color: var(--color-brand-1);
+    margin-top: 4px;
+  }
+  .final-actions > a:not(.primary):hover {
+    background: #ffffff10;
+  }
+  @media (max-width: 1100px) {
+    .split {
+      gap: 36px;
+    }
+    .hero-grid {
+      grid-template-columns: 1fr;
+    }
+    .hero h1 {
+      max-width: 700px;
+    }
+    .hero-map {
+      max-width: 700px;
+      width: 100%;
+    }
+    .capabilities {
+      grid-template-columns: 1fr 1fr;
+      row-gap: 28px;
+    }
+    .capabilities article:nth-child(2):before {
+      display: none;
+    }
+    .scope-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .phases {
+      gap: 16px;
+    }
+    .phase {
+      padding: 18px;
+    }
+    .phase li {
+      padding: 12px;
+    }
+    .compliance-layout {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .compliance-layout > header {
+      max-width: 680px;
+    }
+    .final {
+      padding: 40px;
+      gap: 32px;
+      grid-template-columns: 1fr 1fr;
+    }
+    .final-actions > a {
+      padding: 16px;
+      gap: 10px;
+    }
+    .case-copy {
+      padding: 28px;
+    }
+    .case-copy h3 {
+      font-size: 25px;
+    }
+    .benefits article {
+      padding: 16px;
+    }
+    .organization-map {
+      padding: 24px;
+    }
+  }
+  @media (max-width: 760px) {
+    .wrap {
+      padding-inline: 24px;
+    }
+    .section {
+      padding-block: 64px;
+    }
+    .split,
+    .phases,
+    .final {
+      grid-template-columns: 1fr;
+    }
+    .section-head {
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .hero {
+      padding-block: 36px 56px;
+    }
+    .hero-map {
+      padding: 20px;
+    }
+    .map-heading {
+      flex-wrap: wrap;
+    }
+    .hero-tags {
+      gap: 12px;
+    }
+    .hero-grid {
+      gap: 36px;
+    }
+    .enterprise-page h1 {
+      font-size: 46px;
+    }
+    .enterprise-page h2 {
+      font-size: 36px;
+    }
+    .data-map {
+      order: 2;
+    }
+    .phases {
+      gap: 20px;
+    }
+    .phase {
+      padding: 24px;
+    }
+    .phase li {
+      padding: 18px;
+    }
+    .mid-cta .button {
+      justify-self: start;
+    }
+    .scope-card,
+    .scope-contact {
+      padding: 24px;
+    }
+    .cases article {
+      grid-template-columns: 1fr;
+    }
+    .case-photo {
+      min-height: 0;
+      aspect-ratio: 3/2;
+    }
+    .case-photo > img {
+      position: static;
+      aspect-ratio: 3/2;
+      height: auto;
+    }
+    .case-copy {
+      padding: 28px;
+    }
+    .final {
+      padding: 36px 28px;
+    }
+    .final-outer {
+      padding-bottom: 64px;
+    }
+    .final-actions {
+      max-width: 100%;
+    }
+    .preparation-grid {
+      gap: 16px;
+    }
+    .implementation-claim p {
+      font-size: 21px;
+    }
+    .hero h1 span {
+      display: inline;
+    }
+    .hero-map .node-heading strong {
+      font-size: 14px;
+    }
+  }
+  @media (max-width: 480px) {
+    .wrap {
+      padding-inline: 20px;
+    }
+    .enterprise-page h1 {
+      font-size: 40px;
+    }
+    .enterprise-page h2 {
+      font-size: 32px;
+    }
+    .capabilities,
+    .scope-grid,
+    .preparation-grid {
+      grid-template-columns: 1fr;
+    }
+    .capabilities article:before {
+      display: none;
+    }
+    .flow-icon {
+      margin-bottom: 16px;
+    }
+    .hero-map {
+      padding: 16px;
+    }
+    .integration-row {
+      grid-template-columns: 1fr 1fr;
+    }
+    .map-branches {
+      gap: 6px;
+    }
+    .map-branches > div {
+      padding: 10px 6px;
+    }
+    .map-branches strong {
+      font-size: 10px;
+      flex-wrap: wrap;
+    }
+    .node-heading > .icon-box {
+      width: 32px;
+      height: 32px;
+    }
+    .node-heading {
+      gap: 8px;
+    }
+    .node-tags {
+      gap: 5px;
+    }
+    .node-tags span {
+      font-size: 10px;
+    }
+    .map-branches small {
+      font-size: 9px;
+    }
+    .organization-map {
+      padding: 24px 16px;
+    }
+    .local-nodes {
+      gap: 6px;
+    }
+    .local-nodes > div {
+      padding: 16px 4px;
+    }
+    .local-nodes strong {
+      font-size: 10px;
+    }
+    .legend {
+      gap: 8px;
+    }
+    .data-inputs {
+      gap: 10px;
+    }
+    .data-inputs article {
+      padding: 18px 14px;
+    }
+    .data-inputs h3 {
+      font-size: 19px;
+    }
+    .data-inputs small {
+      font-size: 9px;
+    }
+    .chips {
+      gap: 5px;
+    }
+    .chips span {
+      font-size: 10px;
+      padding: 4px 6px;
+    }
+    .decision {
+      padding: 20px;
+      gap: 12px;
+    }
+    .decision h3 {
+      font-size: 20px;
+    }
+    .decision small {
+      font-size: 9px;
+    }
+    .decision-tags span {
+      font-size: 10px;
+    }
+    .benefits {
+      gap: 10px;
+    }
+    .benefits h3 {
+      font-size: 14px;
+      clear: both;
+    }
+    .benefits p {
+      font-size: 12px;
+    }
+    .case-copy {
+      padding: 24px;
+    }
+    .case-copy h3 {
+      font-size: 24px;
+    }
+    .final-actions > a {
+      padding: 16px 12px;
+    }
+    .final-actions .icon-box {
+      width: 34px;
+      height: 34px;
+    }
+    .final-actions strong {
+      font-size: 17px;
+    }
+    .final-actions small {
+      font-size: 11px;
+    }
+    .final {
+      padding: 32px 22px;
+    }
+    .hero .actions .button {
+      width: 100%;
+    }
+  }
+</style>

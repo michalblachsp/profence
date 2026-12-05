@@ -1,0 +1,36 @@
+---
+interface Props { variant: string; }
+const { variant } = Astro.props;
+const calendar = variant === 'calendar';
+---
+<figure class:list={['maintenance-visual', { calendar }]}>
+  <div class="visual-heading"><span>{calendar ? 'Prace zaplanowane' : 'Kontekst urządzenia'}</span><h3>{calendar ? 'Utrzymanie zaczyna się przed awarią' : 'Jeden zasób. Komplet informacji.'}</h3></div>
+  {calendar ? <div class="calendar-layout">
+    <div class="calendar-sheet" aria-label="Schemat tygodnia z zaplanowanymi pracami">
+      <div class="sheet-heading"><span>Plan tygodnia</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 2v5m10-5v5M3 10h18M3 5h18v16H3z"/></svg></div>
+      <div class="days">{['Pon','Wt','Śr','Czw','Pt'].map(day=><span>{day}</span>)}</div>
+      <div class="calendar-grid" aria-hidden="true">{Array.from({length:15},(_,i)=><span class:list={{scheduled:[1,8,12].includes(i)}}>{[1,8,12].includes(i) && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg>}</span>)}</div>
+      <div class="schedule-bars"><span>Kontrola filtrów</span><span>Konserwacja</span><span>Przegląd</span></div>
+    </div>
+    <div class="calendar-explanation"><div class="orbit" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><path d="M50 19a22 22 0 1 0 4 24M50 8v14H36M32 17v16l10 6"/></svg></div><strong>Termin → zadanie → zapis wykonania</strong><p>Harmonogram łączy planowaną pracę z jej realizacją i historią urządzenia.</p><small>Schemat poglądowy, nie harmonogram konkretnego klienta.</small></div>
+  </div> : <div class="asset-layout">
+    <div class="asset-drawing"><svg viewBox="0 0 280 220" role="img" aria-label="Ilustracja urządzenia wentylacyjnego"><rect x="24" y="32" width="232" height="140" rx="14" fill="#fff" stroke="#047beb" stroke-width="3"/><path d="M45 172v18m190-18v18M155 55h75m-75 16h75m-75 16h75m-75 16h75m-75 16h75m-75 16h75" stroke="#93c5f5" stroke-width="5" stroke-linecap="round"/><circle cx="89" cy="100" r="43" fill="#e6f2fd" stroke="#047beb" stroke-width="3"/><path d="M89 100c-35-35 25-52 0 0m0 0c48-14 32 46 0 0m0 0c-14 48-57 5 0 0" fill="#047beb"/><circle cx="89" cy="100" r="7" fill="#fff"/><rect x="168" y="150" width="55" height="11" rx="4" fill="#0362bc"/></svg><strong>Centrala wentylacyjna</strong><span>Przykładowy element infrastruktury</span></div>
+    <ul class="asset-records">
+      <li><span class="record-icon" aria-hidden="true">01</span><div><strong>Identyfikacja</strong><p>Oznaczenie i lokalizacja urządzenia</p></div></li>
+      <li><span class="record-icon" aria-hidden="true">02</span><div><strong>Dokumentacja</strong><p>Zdjęcia, opisy i wykonane czynności</p></div></li>
+      <li><span class="record-icon" aria-hidden="true">03</span><div><strong>Historia pracy</strong><p>Poprzednie zgłoszenia i naprawy</p></div></li>
+    </ul>
+  </div>}
+  <figcaption>{calendar ? 'Planowane prace i awarie mogą trafić do tego samego procesu obsługi.' : 'Zgłoszenie przypisane do urządzenia zachowuje kontekst również przy kolejnej interwencji.'}</figcaption>
+</figure>
+<style>
+.maintenance-visual{margin:8px 0;overflow:hidden;border:1px solid #c5ddf3;border-radius:22px;background:#f2f8fe;color:#334155;font-family:inherit}
+.visual-heading{padding:26px 28px 0}.visual-heading>span{font-size:var(--article-meta,.875rem);font-weight:750;color:#0362bc}.visual-heading h3{margin:8px 0 0;font-size:var(--article-subheading,1.25rem);font-weight:750;line-height:1.4}
+.calendar-layout,.asset-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;padding:28px;align-items:center}
+.calendar-sheet{padding:20px;border:1px solid #d8e5f1;border-radius:16px;background:#fff;box-shadow:0 12px 30px #0362bc0a}
+.sheet-heading{display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:750}.sheet-heading svg{width:24px;height:24px;color:#0362bc}.days,.calendar-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.days{margin:20px 0 10px;color:#475569;font-size:13px;text-align:center}.calendar-grid>span{aspect-ratio:1.35;background:#f1f5f9;border-radius:6px;display:grid;place-items:center}.calendar-grid .scheduled{background:#047beb;color:#fff}.calendar-grid svg{width:23px;height:23px}.schedule-bars{display:grid;gap:7px;margin-top:16px}.schedule-bars span{padding:7px 10px;border-left:3px solid #047beb;background:#e6f2fd;font-size:14px;color:#334155}.schedule-bars span:nth-child(2){margin-left:20px}.schedule-bars span:nth-child(3){margin-left:40px}
+.orbit{width:74px;height:74px;color:#047beb;margin-bottom:16px}.orbit svg{width:100%;height:100%}.calendar-explanation>strong{font-size:var(--article-subheading,1.25rem);line-height:1.4;display:block}.calendar-explanation p{margin:14px 0;color:#475569;font-size:16px;line-height:1.7}.calendar-explanation small{display:block;color:#64748b;font-size:14px;line-height:1.5}
+.asset-drawing{text-align:center}.asset-drawing svg{display:block;width:100%;max-width:280px;margin:auto}.asset-drawing strong{display:block;font-size:16px}.asset-drawing>span{display:block;margin-top:8px;font-size:14px;color:#475569;line-height:1.5}.asset-records{display:grid;gap:14px;list-style:none;margin:0;padding:0}.asset-records li{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border:1px solid #d8e5f1;border-radius:12px}.record-icon{display:grid;place-items:center;width:36px;height:36px;flex:none;background:#e6f2fd;border-radius:10px;color:#0362bc;font-size:14px;font-weight:750}.asset-records strong{font-size:16px}.asset-records p{margin:6px 0 0;font-size:14px;line-height:1.6;color:#475569}
+figcaption{padding:18px 28px;border-top:1px solid #c5ddf3;background:#e6f2fd;font-size:16px;line-height:1.65}
+@media(max-width:760px){.calendar-layout,.asset-layout{grid-template-columns:1fr;padding:22px;gap:22px}.visual-heading{padding:22px 22px 0}.calendar-explanation{border-top:1px solid #c5ddf3;padding-top:20px}.orbit{float:left;width:50px;height:50px;margin:0 14px 8px 0}.calendar-explanation>strong{font-size:18px}figcaption{padding:18px 22px}}
+</style>

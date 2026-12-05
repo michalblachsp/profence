@@ -1,0 +1,23 @@
+---
+import "../styles/global.css";
+import ProFenceAnalytics from "../components/analytics/ProFenceAnalytics.astro";
+import "../styles/profence.css";
+import type { SeoMetadata } from "../lib/seo-config";
+interface Props extends SeoMetadata { structuredData?: unknown[]; breadcrumbItems?: unknown[]; preloadImage?: string | {href:string;srcset?:string;sizes?:string;type?:string}; }
+const { lang="pl", title="Ogrodzenia kompozytowe WPC – systemy modułowe | ProFence", description="Ogrodzenia kompozytowe WPC: pełne, z prześwitami i mieszane. Dobierz furtkę oraz bramę. Zapytaj o wycenę.", noindex=false } = Astro.props;
+const origin=import.meta.env.SEO_SITE_URL;
+const indexable=import.meta.env.SEO_ENV === "production" && import.meta.env.SEO_DOMAIN_CONFIRMED === "true" && !!origin && !noindex;
+---
+<!doctype html>
+<html lang={lang}>
+ <head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title><meta name="description" content={description} />
+  <meta name="robots" content={indexable ? "index, follow" : "noindex, nofollow"} />
+  <meta name="theme-color" content="#0F2A43" /><meta name="application-name" content="ProFence" />
+  <link rel="icon" type="image/svg+xml" href="/brand/profence/favicon.svg" />
+  {origin && <link rel="canonical" href={new URL(Astro.url.pathname,origin).href} />}
+  <meta property="og:site_name" content="ProFence" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:locale" content="pl_PL" />
+ </head>
+ <body><a class="pf-skip" href="#main-content">Przejdź do treści</a><slot /><ProFenceAnalytics /></body>
+</html>

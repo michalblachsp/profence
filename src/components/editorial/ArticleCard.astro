@@ -1,0 +1,7 @@
+---
+import Icon from '../shared/FigmaIcon.astro';
+interface Props { item:{slug:string;category:string;title:string;description:string;image:string;minutes:number}; compact?:boolean; }
+const {item,compact=false}=Astro.props;
+---
+<article class:list={['ed-article-card',{'ed-compact':compact}]} data-category={item.category} data-search={`${item.title} ${item.description}`}>
+<a href={`/poradnik/${item.slug}`}><img class="ed-card-photo" src={'/brand/editorial/'+item.image} alt={item.title} loading="lazy" /><div class="ed-card-body"><div class="ed-meta"><span class="ed-tag">{item.category}</span>{!compact&&<span>{item.minutes} min</span>}</div><h3>{item.title}</h3>{!compact&&<><p>{item.description}</p><span class="ed-read">Czytaj dalej <Icon src="/brand/editorial/4c4e1.svg" /></span></>}</div></a></article>

@@ -1,0 +1,47 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/layout/Header.astro";
+import Footer from "../components/layout/Footer.astro";
+---
+
+<Layout title="Nie znaleziono strony | ProFence" description="Ta strona nie istnieje. Wróć na stronę główną ProFence lub skontaktuj się z nami." noindex>
+  <Header />
+  <main id="main-content" class="not-found">
+    <section class="not-found-content" aria-labelledby="not-found-title">
+      <p class="error-code" aria-label="Błąd 404">404</p>
+      <p class="error-eyebrow">Nie znaleziono strony</p>
+      <h1 id="not-found-title">Wygląda na to, że ten adres prowadzi donikąd.</h1>
+      <p class="error-description">Strona mogła zostać przeniesiona lub usunięta. Sprawdź adres albo wróć na stronę główną. Pomożemy Ci znaleźć to, czego szukasz.</p>
+      <div class="error-actions">
+        <a href="/" class="error-button error-primary">Wróć na stronę główną</a>
+        <a data-analytics-cta="not_found_contact" href="/kontakt" class="error-button error-secondary">Skontaktuj się z nami</a>
+      </div>
+      <nav class="error-links" aria-label="Przydatne strony">
+        <a href="/kalkulator">Kalkulator</a>
+        <a href="/dla-inwestorow">Dla inwestorów</a>
+        <a href="/poradnik">Poradnik</a>
+      </nav>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .not-found { background: #f6f9f9; font-family: inherit; }
+  .not-found-content { max-width: 820px; margin: 0 auto; padding: 64px 24px 80px; text-align: center; }
+  .not-found .error-code { margin: 0; color: #1f6f8b; font-size: clamp(100px, 16vw, 168px); font-weight: 800; line-height: 1; letter-spacing: -.06em; }
+  .not-found .error-eyebrow { margin: 24px 0 16px; color: #1f6f8b; font-size: 14px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+  .not-found h1 { color: #0f2a43; font-size: clamp(30px, 4vw, 44px); font-weight: 700; line-height: 1.15; letter-spacing: -.04em; }
+  .not-found .error-description { max-width: 600px; margin: 24px auto 0; color: #0f2a43; font-size: 17px; line-height: 1.7; }
+  .error-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+  .error-button { display: inline-flex; align-items: center; justify-content: center; width: 260px; min-height: 56px; padding: 14px 20px; border: 1px solid transparent; border-radius: 12px; font-size: 16px; font-weight: 600; line-height: 24px; transition: background-color 160ms, border-color 160ms; }
+  .error-primary { background: #1f6f8b; color: white; box-shadow: 0 10px 15px -3px #1f6f8b3d; }
+  .error-primary:hover { background: #0f2a43; }
+  .error-secondary { background: white; color: #0f2a43; border-color: #d7dfe8; }
+  .error-secondary:hover { background: #f6f9f9; border-color: #a8b8ca; }
+  .error-links { display: flex; justify-content: center; gap: 24px; margin-top: 28px; }
+  .error-links a { color: #536477; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+  .error-links a:hover { color: #0f2a43; }
+  .not-found a:focus-visible { outline: 3px solid #0f2a43; outline-offset: 4px; }
+  @media (max-width: 639px) { .not-found-content { padding-top: 48px; padding-bottom: 56px; } .error-button { width: 100%; } }
+</style>

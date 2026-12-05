@@ -1,0 +1,83 @@
+---
+const capabilities = [
+  { label: "Delivery Support", className: "bg-[#eef2ff] text-[#4f46e5]" },
+  { label: "Senior engineers", className: "bg-[#E6F2FD] text-[#7c3aed]" },
+  { label: "AI-Powered Features", className: "bg-[#ecfeff] text-[#0f766e]" },
+];
+---
+
+<section class="bg-gradient-to-b from-[#f8fafc] via-[#fbfdff] to-white">
+  <div class="mx-auto max-w-7xl px-6 pb-16 pt-10 md:px-8 md:pb-28 md:pt-28">
+    <div class="max-w-[1080px] text-center md:text-left">
+      <div class="hidden flex-wrap gap-2 md:flex">
+        {
+          capabilities.map((item) => (
+            <span
+              class:list={[
+                "rounded-full px-3 py-1 text-xs font-medium",
+                item.className,
+              ]}
+            >
+              {item.label}
+            </span>
+          ))
+        }
+      </div>
+
+      <h1
+        class="hero-title mx-auto mt-4 max-w-[11ch] text-[2.7rem] leading-[0.98] sm:mt-6 sm:max-w-[14ch] sm:text-[3.35rem] sm:leading-[1.03] md:mx-0 md:mt-8 md:max-w-[16ch] md:text-[4rem]"
+      >
+        Senior engineers for complex products and critical delivery
+      </h1>
+
+      <p
+        class="mx-auto mt-4 max-w-[46rem] text-[1rem] font-medium leading-[1.7] text-slate-900 md:mx-0 md:text-[1.42rem] md:leading-[2.15rem]"
+      >
+        No ramp-up, no babysitting. We join your team and take ownership of
+        delivery using AI-assisted workflows.
+      </p>
+
+      <div class="mx-auto mt-8 h-14 w-full max-w-[18rem] rounded-[28px] bg-[radial-gradient(circle_at_center,rgba(103,92,246,0.18)_0%,rgba(103,92,246,0.08)_42%,rgba(103,92,246,0)_78%)] md:mx-0 md:mt-6 md:h-1 md:max-w-[7rem] md:rounded-full md:bg-[linear-gradient(90deg,#047BEB_0%,#8B82FF_100%)]" aria-hidden="true"></div>
+
+      <div class="mt-8 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center sm:justify-center sm:gap-4 md:justify-start">
+        <a
+          href="/kontakt#demo"
+          data-cta-label="Talk about your project"
+          data-cta-location="engineering-hero-primary"
+          class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#100C46] px-6 py-4 text-base font-semibold text-white shadow-[0_18px_44px_-24px_rgba(16,12,70,0.45)] transition duration-200 hover:bg-[#191559] sm:w-auto sm:px-8"
+        >
+          <span>Talk about your project</span>
+          <svg
+            class="h-[14px] w-[13px]"
+            viewBox="0 0 13 14"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M1.25 7H11.75"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"></path>
+            <path
+              d="M6.5 1.75L11.75 7L6.5 12.25"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"></path>
+          </svg>
+        </a>
+
+        <a
+          href="/wdrozenia"
+          data-cta-label="See case studies"
+          data-cta-location="engineering-hero-secondary"
+          class="inline-flex w-full items-center justify-center rounded-xl border border-[#E1DEFD] bg-white px-6 py-4 text-base font-semibold text-[#100C46] shadow-[0_2px_10px_rgba(15,23,42,0.04)] transition duration-200 hover:border-[#C2BEFB] hover:bg-[#FAFAFF] sm:w-auto sm:px-8"
+        >
+          See case studies
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>

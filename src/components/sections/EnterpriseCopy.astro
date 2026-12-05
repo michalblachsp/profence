@@ -1,0 +1,16 @@
+---
+import type { EnterpriseBlock } from "../../data/enterprise";
+interface Props { blocks: EnterpriseBlock[]; }
+const { blocks } = Astro.props;
+---
+<div class="enterprise-copy">
+  {blocks.map(block => block.type === "paragraph" ? <p>{block.text}</p> : <ul>{block.items.map(item => <li><img src="/home-capabilities/check.svg" alt="" width="18" height="18" /><span>{item}</span></li>)}</ul>)}
+</div>
+<style>
+  .enterprise-copy { color: var(--enterprise-body, #64748B); font-size: 15px; line-height: 1.8; }
+  .enterprise-copy p { color: inherit; margin: 0; }
+  .enterprise-copy p + p, .enterprise-copy ul + p { margin-top: 16px; }
+  .enterprise-copy ul { list-style: none; display: grid; gap: 12px; margin: 20px 0; padding: 0; }
+  .enterprise-copy li { display: flex; align-items: flex-start; gap: 10px; }
+  .enterprise-copy img { flex: none; width: 18px; height: 18px; margin-top: 5px; }
+</style>

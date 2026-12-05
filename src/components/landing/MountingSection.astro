@@ -1,0 +1,67 @@
+---
+import Icon from '../shared/FigmaIcon.astro';
+// Original Figma SVG layers, positioned on the 538 × 312 diagram canvas.
+const concrete = [
+ ['c4ddc',269,16.8],['2f47c',16.8,228],['28357',50.4,239.1],
+ ['bc9e8',218.4,9.6],['8a605',178.2,211.2],['27adb',186.6,205.2],
+ ['d1265',80.7,57.6],['85ae2',121.1,71.1],['9852e',63.9,139.2],
+ ['7d4b4',104.3,152.7],['d5f9d',383.3,237.6],['c6b49',299.3,251.1],['a8a3d',47.1,264],
+];
+const soil = [
+ ['e4756',269,16.8],['0b056',16.8,180],['c106b',16.8,180],['d1596',45.4,212.4],
+ ['0d193',168.1,228],['fb6bb',185,245.1],['ffbba',218.4,9.6],['52a73',0,183.9],
+ ['d1265',80.7,57.6],['85ae2',121.1,71.1],['8e54b',47.1,139.2],
+ ['57cb4',80.7,240],['2cc66',121.1,253.5],['5b03b',400.2,249.6],
+];
+const variants = [
+ {title:'Montaż na betonie',kicker:'Gdy masz już przygotowane podłoże',description:'Słupek mocujemy na stopie montażowej przytwierdzonej kotwami do odpowiedniego betonu. To rozwiązanie do montażu na istniejącym fundamencie, płycie lub murku — po sprawdzeniu, czy nadaje się do zamocowania ogrodzenia.',labels:['słupek','stopa montażowa','kotwy','beton'],layers:concrete,numbers:[[80.7,57.6],[63.9,139.2],[383.3,237.6],[47.1,264]]},
+ {title:'Montaż w gruncie',kicker:'Gdy ogrodzenie powstaje od podstaw',description:'Dłuższy słupek sięga poniżej poziomu terenu i jest osadzany w betonowym fundamencie. Jego długość oraz fundament dobieramy do gruntu, wysokości i obciążeń ogrodzenia.',labels:['słupek','poziom terenu','fundament','grunt'],layers:soil,numbers:[[80.7,57.6],[47.1,139.2],[80.7,240],[400.2,249.6]]},
+];
+---
+<section id="montaz" class="mounting-section section-pad" data-figma-node="15:2035"><div class="pf-wrap">
+ <div class="mounting-heading"><div><p class="eyebrow">Dwa sposoby montażu</p><h2>Na betonie <em>lub w gruncie</em></h2></div><p>Masz już fundament lub murek? A może budujesz ogrodzenie od podstaw? Dobierz sposób montażu do podłoża na swojej posesji.</p></div>
+ <div class="mounting-grid">{variants.map(variant=><article class="mounting-card"><div class="mounting-diagram" role="img" aria-label={`${variant.title}. ${variant.labels.map((label,i)=>`${i+1}: ${label}`).join(', ')}.`}><div class="mounting-stage" aria-hidden="true">{variant.layers.map(([asset,x,y])=><div class="mounting-layer" style={{left:`${x}px`,top:`${y}px`}}><Icon src={`/brand/mounting/${asset}.svg`} /></div>)}{variant.numbers.map(([x,y],i)=><span class="mounting-number" style={{left:`${x}px`,top:`${y}px`}}>{i+1}</span>)}</div></div><div class="mounting-body"><p class="mounting-kicker">{variant.kicker}</p><h3>{variant.title}</h3><p class="mounting-description">{variant.description}</p><ol class="mounting-labels">{variant.labels.map((label,i)=><li><span>{i+1}</span> {label}</li>)}</ol></div></article>)}</div>
+ <p class="mounting-note"><Icon src="/brand/mounting/9ce64.svg" />Typ kotew, głębokość osadzenia i wymiary fundamentu ustalamy indywidualnie dla konkretnej inwestycji.</p>
+ <div class="mounting-cta dark"><div class="mounting-wave" aria-hidden="true"><Icon src="/brand/mounting/5a633.svg" /></div><p>Prześlij zdjęcie miejsca montażu i przybliżone wymiary ogrodzenia. Pomożemy dobrać odpowiedni wariant.</p><a class="pf-button caramel" href="/kalkulator?ground=Nie%20znam%20szczeg%C3%B3%C5%82%C3%B3w">Pomóż mi dobrać sposób montażu</a></div>
+</div></section>
+<script>
+const diagrams = document.querySelectorAll<HTMLElement>('.mounting-diagram');
+const resize = new ResizeObserver(entries => {
+ for (const entry of entries) {
+  const scale = Math.min(1, Math.max(.1, (entry.contentRect.width - 48) / 538));
+  const holder = entry.target as HTMLElement;
+  holder.style.height = `${312 * scale + 48}px`;
+  holder.style.setProperty('--diagram-scale', String(scale));
+ }
+});
+diagrams.forEach(diagram=>resize.observe(diagram));
+</script>
+<style>
+.mounting-section{background:var(--pf-paper);}
+.mounting-heading{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;}
+.mounting-heading h2{font-size:48px;line-height:1;letter-spacing:-1.2px;font-weight:800;}
+.mounting-heading em{font-family:'Source Serif 4',serif;color:var(--color-walnut);font-weight:500;}
+.mounting-heading>p{font-size:18px;line-height:29.25px;color:#0f2a43b3;}
+.mounting-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px;align-items:stretch;}
+.mounting-card{background:white;border:1px solid var(--pf-border);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;min-width:0;}
+.mounting-diagram{position:relative;height:360px;overflow:hidden;background:#ede4d399;flex-shrink:0;}
+.mounting-stage{position:absolute;left:50%;top:24px;width:538px;height:312px;transform:translateX(-50%) scale(var(--diagram-scale,1));transform-origin:top center;}
+.mounting-layer{position:absolute;}
+.mounting-number{position:absolute;width:28.8px;height:28.8px;display:grid;place-items:center;font-size:15.6px;font-weight:800;line-height:1;color:white;}
+.mounting-body{padding:40px;display:flex;flex-direction:column;flex:1;}
+.mounting-kicker{font-size:12px;line-height:16px;letter-spacing:1.2px;text-transform:uppercase;color:var(--color-sea);font-weight:700;}
+.mounting-body h3{margin-top:8px;font-size:24px;line-height:32px;font-weight:800;}
+.mounting-description{font-size:16px;line-height:26px;color:#0f2a43b3;margin:16px 0 24px;}
+.mounting-labels{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:auto 0 0;}
+.mounting-labels li{background:var(--pf-paper);padding:6px 12px;border-radius:999px;font-size:12px;line-height:16px;font-weight:700;}
+.mounting-labels span{color:var(--color-walnut);}
+.mounting-note{display:flex;gap:12px;margin:24px 0 40px;color:#0f2a43a6;font-size:14px;line-height:20px;}
+.mounting-note :global(img){margin-top:3px;align-self:flex-start;}
+.mounting-cta{position:relative;overflow:hidden;display:grid;grid-template-columns:3fr 2fr;gap:24px;padding:40px;border-radius:24px;align-items:center;}
+.mounting-cta>p{position:relative;font-size:18px;line-height:29.25px;color:#ffffffcc;}
+.mounting-cta>a{position:relative;justify-self:end;}
+.mounting-wave{position:absolute;bottom:0;left:50%;transform:translateX(-50%);opacity:.25;}
+@media(max-width:1100px){.mounting-heading h2{font-size:40px;}.mounting-body{padding:28px;}.mounting-cta{grid-template-columns:1fr auto;}.mounting-cta>a{max-width:320px;}}
+@media(max-width:900px){.mounting-heading{grid-template-columns:1fr;gap:24px;}.mounting-grid{grid-template-columns:1fr;}.mounting-cta{grid-template-columns:1fr;padding:28px;}.mounting-cta>a{justify-self:start;max-width:none;}}
+@media(max-width:480px){.mounting-heading h2{font-size:34px;}.mounting-heading>p,.mounting-cta>p{font-size:16px;line-height:26px;}.mounting-body{padding:24px;}.mounting-cta>a{width:100%;}}
+</style>

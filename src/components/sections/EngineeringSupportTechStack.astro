@@ -1,0 +1,552 @@
+---
+import { Image } from "astro:assets";
+import awsLogo from "../../assets/technology/A.svg";
+import nextLogo from "../../assets/technology/N.svg";
+import androidLogo from "../../assets/technology/logos/android.svg";
+import appleLogo from "../../assets/technology/logos/apple.svg";
+import astroLogo from "../../assets/technology/logos/astro.svg";
+import expoLogo from "../../assets/technology/logos/expo.svg";
+import googleCloudLogo from "../../assets/technology/logos/google-cloud.svg";
+import javaLogo from "../../assets/technology/logos/java.svg";
+import nodeLogo from "../../assets/technology/logos/nodejs.svg";
+import reactLogo from "../../assets/technology/logos/react.svg";
+import springLogo from "../../assets/technology/logos/spring.svg";
+import typeScriptLogo from "../../assets/technology/logos/typescript.svg";
+
+type Accent = "purple" | "blue" | "indigo";
+
+interface Technology {
+  src: ImageMetadata;
+  alt: string;
+}
+
+interface TechnologyGroup {
+  label: string;
+  items: string[];
+}
+
+interface StackSection {
+  title: string;
+  accent: Accent;
+  icon: "backend" | "web" | "mobile";
+  coreTechnologies: Technology[];
+  groups: TechnologyGroup[];
+}
+
+const sections: StackSection[] = [
+  {
+    title: "Backend & APIs",
+    accent: "purple",
+    icon: "backend",
+    coreTechnologies: [
+      { src: nodeLogo, alt: "Node.js" },
+      { src: typeScriptLogo, alt: "TypeScript" },
+      { src: javaLogo, alt: "Java" },
+      { src: springLogo, alt: "Spring" },
+      { src: awsLogo, alt: "AWS" },
+      { src: googleCloudLogo, alt: "GCP" },
+    ],
+    groups: [
+      {
+        label: "Architecture & Delivery",
+        items: [
+          "API-First Architecture",
+          "Serverless Computing",
+          "High-Availability Systems",
+          "Enterprise Application Architecture",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Web Applications",
+    accent: "blue",
+    icon: "web",
+    coreTechnologies: [
+      { src: reactLogo, alt: "React" },
+      { src: nextLogo, alt: "Next.js" },
+      { src: astroLogo, alt: "Astro" },
+      { src: typeScriptLogo, alt: "TypeScript" },
+    ],
+    groups: [
+      {
+        label: "Interface",
+        items: ["Interactive Dashboards", "Admin Panels"],
+      },
+      {
+        label: "Advanced Systems",
+        items: ["Microfrontends", "Real-time Data"],
+      },
+    ],
+  },
+  {
+    title: "Mobile & Platforms",
+    accent: "indigo",
+    icon: "mobile",
+    coreTechnologies: [
+      { src: reactLogo, alt: "React Native" },
+      { src: expoLogo, alt: "Expo" },
+      { src: appleLogo, alt: "iOS" },
+      { src: androidLogo, alt: "Android" },
+    ],
+    groups: [
+      {
+        label: "App Distribution",
+        items: ["App Store Publishing", "Play Store Publishing"],
+      },
+      {
+        label: "Integrations",
+        items: ["Payment Systems", "External APIs"],
+      },
+    ],
+  },
+];
+
+const accentClasses: Record<
+  Accent,
+  { iconWrap: string; line: string; itemCard: string; itemIcon: string }
+> = {
+  purple: {
+    iconWrap:
+      "bg-[linear-gradient(135deg,#f3e8ff_0%,#faf5ff_100%)] text-[#8b5cf6]",
+    line: "bg-[#8b5cf6]",
+    itemCard: "border-[#f3e8ff] bg-[#faf5ff] text-[#334155]",
+    itemIcon: "text-[#8b5cf6]",
+  },
+  blue: {
+    iconWrap:
+      "bg-[linear-gradient(135deg,#CDE5FB_0%,#eff6ff_100%)] text-[#3b82f6]",
+    line: "bg-[#3b82f6]",
+    itemCard: "border-[#CDE5FB] bg-[#eff6ff] text-[#334155]",
+    itemIcon: "text-[#3b82f6]",
+  },
+  indigo: {
+    iconWrap:
+      "bg-[linear-gradient(135deg,#e0e7ff_0%,#eef2ff_100%)] text-[#6366f1]",
+    line: "bg-[#6366f1]",
+    itemCard: "border-[#e0e7ff] bg-[#eef2ff] text-[#334155]",
+    itemIcon: "text-[#6366f1]",
+  },
+};
+
+function getCapabilityIcon(item: string) {
+  if (item.includes("API-First")) return "api";
+  if (item.includes("Serverless")) return "cloud";
+  if (item.includes("Interactive")) return "chart";
+  if (item.includes("Admin")) return "spark";
+  if (item.includes("Microfrontends")) return "blocks";
+  if (item.includes("Real-time")) return "signal";
+  if (item.includes("App Store")) return "store";
+  if (item.includes("Play Store")) return "play";
+  if (item.includes("Payment")) return "card";
+  return "plug";
+}
+---
+
+<section
+  id="tech-stack"
+  class="relative overflow-hidden border-b border-[#E2E8F0] bg-[linear-gradient(180deg,#F8FAFC_0%,#ffffff_100%)]"
+>
+  <div class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div
+      class="absolute left-[8%] top-0 h-56 w-56 rounded-full bg-[#047BEB]/6 blur-3xl"
+    >
+    </div>
+    <div
+      class="absolute right-[6%] bottom-0 h-64 w-64 rounded-full bg-[#38bdf8]/6 blur-3xl"
+    >
+    </div>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-6 py-24 md:px-8 md:py-28">
+    <div class="mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
+      <h2
+        class="text-[2.8rem] font-bold leading-[1] tracking-[-0.05em] text-[#111827] md:text-[3rem]"
+      >
+        Our Technology Stack
+      </h2>
+
+      <p
+        class="max-w-[705px] text-[1.12rem] leading-[1.625] text-[#334155] md:text-[1.25rem]"
+      >
+        Building scalable, modern applications with cutting-edge technologies
+        and proven architectures
+      </p>
+
+      <div class="pt-2">
+        <div
+          class="h-1 w-24 rounded-full bg-[linear-gradient(90deg,#8b5cf6_0%,#3b82f6_100%)]"
+        >
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-16 grid gap-8 xl:grid-cols-3 xl:gap-12">
+      {
+        sections.map((section) => (
+          <article class="flex min-h-[698px] flex-col rounded-[16px] border border-[#F1F5F9] bg-white px-[28px] pb-[28px] pt-[28px] shadow-[0_10px_15px_-3px_rgba(0,0,0,0.1),0_4px_6px_-4px_rgba(0,0,0,0.1)]">
+            <div class="flex flex-col items-center gap-2 text-center">
+              <div
+                class:list={[
+                  "flex h-16 w-16 items-center justify-center rounded-[16px]",
+                  accentClasses[section.accent].iconWrap,
+                ]}
+              >
+                {section.icon === "backend" && (
+                  <svg
+                    class="h-6 w-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <rect
+                      x="4"
+                      y="5"
+                      width="16"
+                      height="5"
+                      rx="2"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <rect
+                      x="4"
+                      y="14"
+                      width="16"
+                      height="5"
+                      rx="2"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M8 8H8.01"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M8 17H8.01"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                )}
+
+                {section.icon === "web" && (
+                  <svg
+                    class="h-6 w-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <rect
+                      x="4"
+                      y="5"
+                      width="16"
+                      height="14"
+                      rx="3"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M4 10H20"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M8 8H8.01"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M11 8H11.01"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                )}
+
+                {section.icon === "mobile" && (
+                  <svg
+                    class="h-6 w-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <rect
+                      x="7"
+                      y="3.5"
+                      width="10"
+                      height="17"
+                      rx="2.5"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    />
+                    <path
+                      d="M10 6.5H14"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M12 17.5H12.01"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                )}
+              </div>
+
+              <h3 class="pt-2 text-[1.5rem] font-bold leading-[1.333] tracking-[-0.03em] text-[#111827]">
+                {section.title}
+              </h3>
+
+              <div
+                class:list={[
+                  "mt-1 h-1 w-9 rounded-full",
+                  accentClasses[section.accent].line,
+                ]}
+              />
+            </div>
+
+            <div class="mt-8">
+              <p class="text-[0.875rem] font-semibold uppercase tracking-[0.025em] text-[#64748B]">
+                Core Technologies
+              </p>
+
+              <div class="mt-4 grid grid-cols-2 gap-3">
+                {section.coreTechnologies.map((technology) => (
+                  <div class="flex min-h-[44px] items-center rounded-lg bg-[#F8FAFC] px-3 py-2.5">
+                    <div class="flex h-[18px] w-[18px] shrink-0 items-center justify-center">
+                      <Image
+                        src={technology.src}
+                        alt={technology.alt}
+                        class="max-h-[18px] w-auto object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                    <span class="pl-3 text-[0.875rem] font-medium leading-[1.429] text-[#334155]">
+                      {technology.alt}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div class="mt-8 flex flex-1 flex-col gap-6">
+              {section.groups.map((group) => (
+                <div>
+                  <p class="text-[0.875rem] font-semibold uppercase tracking-[0.025em] text-[#64748B]">
+                    {group.label}
+                  </p>
+
+                  <div class="mt-4 space-y-3">
+                    {group.items.map((item) => {
+                      const capabilityIcon = getCapabilityIcon(item);
+                      return (
+                        <div
+                          class:list={[
+                            "flex min-h-[46px] items-center gap-3 rounded-lg border px-[13px] py-[13px]",
+                            accentClasses[section.accent].itemCard,
+                          ]}
+                        >
+                          <span
+                            class:list={[
+                              "flex h-4 w-4 shrink-0 items-center justify-center",
+                              accentClasses[section.accent].itemIcon,
+                            ]}
+                          >
+                            {capabilityIcon === "api" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M5 3v4M11 9v4M8 6h3M5 7h6M8 9h3"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                  stroke-linecap="round"
+                                />
+                                <circle
+                                  cx="5"
+                                  cy="2.5"
+                                  r="1.5"
+                                  fill="currentColor"
+                                />
+                                <circle
+                                  cx="11"
+                                  cy="13.5"
+                                  r="1.5"
+                                  fill="currentColor"
+                                />
+                              </svg>
+                            )}
+                            {capabilityIcon === "cloud" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                                aria-hidden="true"
+                              >
+                                <path d="M5.8 13.5a3.3 3.3 0 1 1 .58-6.55A4.1 4.1 0 0 1 14 8.8a2.7 2.7 0 0 1-1.95 4.7H5.8Z" />
+                              </svg>
+                            )}
+                            {capabilityIcon === "chart" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M2.5 12.5h11"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                  stroke-linecap="round"
+                                />
+                                <path
+                                  d="M4 10V7.5M8 10V4.5M12 10V6"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"
+                                  stroke-linecap="round"
+                                />
+                              </svg>
+                            )}
+                            {capabilityIcon === "spark" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                                aria-hidden="true"
+                              >
+                                <path d="m8 1 1.2 3.3L12.5 5.5l-3.3 1.2L8 10 6.8 6.7 3.5 5.5l3.3-1.2L8 1ZM12.5 9l.7 1.8L15 11.5l-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" />
+                              </svg>
+                            )}
+                            {capabilityIcon === "blocks" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                                aria-hidden="true"
+                              >
+                                <path d="M2 2h5v5H2V2Zm7 0h5v5H9V2ZM2 9h5v5H2V9Zm7 2h5v3H9v-3Z" />
+                              </svg>
+                            )}
+                            {capabilityIcon === "signal" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M2 8.5h2l1-3 2 6 1.5-4 1 2H14"
+                                  stroke="currentColor"
+                                  stroke-width="1.5"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            )}
+                            {capabilityIcon === "store" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M3 5.5h10v7H3v-7ZM5.5 5.5V4a2.5 2.5 0 0 1 5 0v1.5"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                  stroke-linecap="round"
+                                />
+                                <path
+                                  d="M8 8.2v1.6"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                  stroke-linecap="round"
+                                />
+                              </svg>
+                            )}
+                            {capabilityIcon === "play" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="currentColor"
+                                aria-hidden="true"
+                              >
+                                <path d="M3 2.5v11l9-5.5-9-5.5Z" />
+                              </svg>
+                            )}
+                            {capabilityIcon === "card" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <rect
+                                  x="2"
+                                  y="3.5"
+                                  width="12"
+                                  height="9"
+                                  rx="1.8"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                />
+                                <path
+                                  d="M2 6.5h12"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                />
+                              </svg>
+                            )}
+                            {capabilityIcon === "plug" && (
+                              <svg
+                                class="h-4 w-4"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M6 2.5v3M10 2.5v3M5 7h6v1.5A3.5 3.5 0 0 1 7.5 12H7v1.5"
+                                  stroke="currentColor"
+                                  stroke-width="1.4"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                />
+                              </svg>
+                            )}
+                          </span>
+                          <span class="text-[0.875rem] font-medium leading-[1.429] text-[#334155]">
+                            {item}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <div class="mt-14 flex flex-col items-center gap-4 text-center">
+      <div
+        class="h-1 w-32 rounded-full bg-[linear-gradient(90deg,#8b5cf6_0%,#3b82f6_50%,#6366f1_100%)]"
+      >
+      </div>
+      <p class="text-[0.875rem] font-medium text-[#64748B]">
+        Integrated. Scalable. Future-ready.
+      </p>
+    </div>
+  </div>
+</section>

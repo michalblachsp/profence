@@ -1,0 +1,655 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Header from "../../components/layout/Header.astro";
+import Footer from "../../components/layout/Footer.astro";
+import QrWalkthrough from "../../components/blog/QrWalkthrough.astro";
+import ArticleInsightRail from "../../components/blog/ArticleInsightRail.astro";
+import { blogPosts } from "../../data/blogPosts";
+import { absoluteUrl } from "../../lib/seo";
+
+import ArticleText from "../../components/blog/ArticleText.astro";
+import ArticleBlocks, { type ArticleBlock } from "../../components/blog/ArticleBlocks.astro";
+import cmmsNeeds from "../../data/articles/jak-sprawdzic-czy-firma-potrzebuje-cmms.json";
+import cmmsMistakes from "../../data/articles/najczestsze-bledy-przy-wdrazaniu-cmms.json";
+import cmmsComparison from "../../data/articles/cmms-a-system-zgloszen-serwisowych.json";
+import cmmsArticle from "../../data/articles/cmms-co-to-jest.json";
+
+import protocolMistakes from "../../data/articles/najczestsze-bledy-w-protokolach-serwisowych.json";
+import protocolArticle from "../../data/articles/protokol-serwisowy-wzor.json";
+import repairHistoryArticle from "../../data/articles/historia-napraw-urzadzenia.json";
+import documentationArticle from "../../data/articles/dokumentacja-serwisowa.json";
+
+type TableData = {
+  headers: string[];
+  rows: string[][];
+};
+
+type SectionData = {
+  id: string;
+  title: string;
+  blocks?: ArticleBlock[];
+  paragraphs?: string[];
+  bullets?: string[];
+  numbered?: string[];
+  table?: TableData;
+  question?: { title: string; answer: string };
+  callout?: { label: string; text: string };
+};
+
+type ArticleContent = {
+  metaTitle: string;
+  intro: string;
+  introBlocks?: ArticleBlock[];
+  answerTitle: string;
+  answer: string;
+  diagramLabel: string;
+  diagramSteps: string[];
+  insightLabel: string;
+  insights: { label: string; value: string }[];
+  sections: SectionData[];
+  midCtaAfter: number;
+  midCta: { title: string; text: string; label: string };
+  finalCta: { title: string; text: string; label: string };
+};
+
+const contentBySlug: Record<string, ArticleContent> = {
+  "historia-napraw-urzadzenia": repairHistoryArticle,
+  "najczestsze-bledy-w-protokolach-serwisowych": protocolMistakes,
+  "protokol-serwisowy-wzor": protocolArticle,
+  "dokumentacja-serwisowa": documentationArticle,
+  "cmms-co-to-jest": cmmsArticle,
+  "cmms-a-system-zgloszen-serwisowych": cmmsComparison,
+  "jak-sprawdzic-czy-firma-potrzebuje-cmms": cmmsNeeds,
+  "najczestsze-bledy-przy-wdrazaniu-cmms": cmmsMistakes,
+  "excel-email-czy-program-serwisowy": {
+    metaTitle: "Excel czy program serwisowy? Kiedy zmienić narzędzie | Usterka",
+    intro:
+      "Excel i e-mail dobrze sprawdzają się na początku. Problem pojawia się wtedy, gdy liczba zgłoszeń rośnie, kilka osób pracuje na tych samych danych, a aktualny status trzeba ustalać przez telefon. W takim momencie organizacja nie potrzebuje kolejnego arkusza, lecz jednego procesu obsługi serwisu.",
+    answerTitle: "Kiedy warto przejść z Excela na program serwisowy?",
+    answer:
+      "Program do obsługi serwisu zaczyna mieć sens, gdy zgłoszenia trafiają wieloma kanałami, trudno ustalić ich aktualny status i odpowiedzialność, a przygotowanie raportów wymaga ręcznego łączenia danych. Najważniejszym sygnałem nie jest sama liczba zgłoszeń, ale utrata kontroli nad wspólnym procesem.",
+    diagramLabel: "Ewolucja organizacji pracy",
+    diagramSteps: ["Excel", "Excel + e-mail", "Program serwisowy"],
+    insightLabel: "Co porządkuje system",
+    insights: [
+      { label: "Kanały", value: "jedno miejsce zgłoszeń" },
+      { label: "Odpowiedzialność", value: "właściciel każdej sprawy" },
+      { label: "Dane", value: "historia i raporty" },
+    ],
+    sections: [
+      {
+        id: "kiedy-narzedzia-przestaja-wystarczac",
+        title: "Kiedy Excel i e-mail przestają wystarczać?",
+        paragraphs: [
+          "Arkusz daje dużą swobodę, a poczta jest dostępna dla wszystkich. Oba narzędzia działają jednak przede wszystkim jako miejsca zapisu informacji. Nie pilnują odpowiedzialności, kolejności działań ani kompletności historii.",
+          "Wraz ze wzrostem liczby zgłoszeń powstają kolejne wersje plików, prywatne notatki i osobne wątki wiadomości. Zespół traci czas na ustalanie, która informacja jest aktualna, zamiast realizować pracę.",
+        ],
+      },
+      {
+        id: "sygnaly",
+        title: "10 sygnałów, że obecny sposób pracy przestaje działać",
+        numbered: [
+          "Zgłoszenia trafiają równolegle przez telefon, e-mail i komunikatory.",
+          "Nie da się szybko ustalić aktualnego statusu sprawy.",
+          "Kilka osób prowadzi własne wersje tego samego arkusza.",
+          "Nie wiadomo, kto odpowiada za kolejne działanie.",
+          "Priorytet zależy od tego, kto najgłośniej przypomina o problemie.",
+          "Zdjęcia, komentarze i dokumenty są rozproszone w różnych miejscach.",
+          "Przekazanie zadania innej osobie wymaga dodatkowych wyjaśnień.",
+          "Historia urządzenia lub lokalizacji jest niepełna.",
+          "Raporty powstają przez ręczne łączenie danych.",
+          "Kierownik dowiaduje się o opóźnieniach dopiero po eskalacji.",
+        ],
+      },
+      {
+        id: "porownanie",
+        title: "Excel, e-mail czy program serwisowy – co sprawdzi się najlepiej?",
+        table: {
+          headers: ["Obszar", "Excel", "E-mail", "Program serwisowy"],
+          rows: [
+            ["Rejestracja", "Ręczny wpis", "Wiadomość", "Jeden formularz"],
+            ["Odpowiedzialność", "Dodatkowa kolumna", "Adresat wiadomości", "Właściciel i zespół"],
+            ["Status", "Ręczna aktualizacja", "Ustalany w wątku", "Aktualny i widoczny"],
+            ["Historia", "Wersje pliku", "Rozproszone wiadomości", "Pełna oś zmian"],
+            ["Raportowanie", "Ręczne zestawienia", "Brak wspólnych danych", "Dane z procesu"],
+          ],
+        },
+        callout: {
+          label: "Z praktyki wdrożeniowej",
+          text: "Największym problemem zwykle nie jest brak kolejnej funkcji, ale brak jednego miejsca, w którym zespół widzi aktualny status, odpowiedzialność i historię pracy. Dlatego przed wyborem systemu warto najpierw uporządkować sposób obsługi zgłoszenia.",
+        },
+      },
+      {
+        id: "co-zmienia-program",
+        title: "Co zmienia program do obsługi serwisu?",
+        paragraphs: [
+          "Dedykowany system nie powinien jedynie zastąpić tabeli formularzem. Jego wartość polega na połączeniu zgłoszenia, odpowiedzialności, realizacji i historii w jeden przepływ.",
+        ],
+        bullets: [
+          "każde zgłoszenie ma właściciela, status i priorytet,",
+          "zespół pracuje na jednej aktualnej wersji informacji,",
+          "komentarze, zdjęcia i wykonane czynności pozostają przy sprawie,",
+          "kierownik widzi obciążenie, opóźnienia i powtarzające się problemy,",
+          "dane można analizować bez ręcznego składania raportów.",
+        ],
+      },
+      {
+        id: "jak-wybrac",
+        title: "Jak wybrać program serwisowy dla swojej organizacji?",
+        paragraphs: [
+          "Przed porównywaniem funkcji warto opisać własny proces i odpowiedzieć na kilka praktycznych pytań.",
+        ],
+        numbered: [
+          "Skąd trafiają zgłoszenia?",
+          "Kto ustala priorytet?",
+          "Kto może przypisywać odpowiedzialność?",
+          "Jakie statusy są naprawdę potrzebne?",
+          "Jak wygląda przekazanie pracy między zespołami?",
+          "Jakie dane trzeba zachować przy urządzeniu lub lokalizacji?",
+          "Kto powinien widzieć koszty i raporty?",
+          "Czy potrzebne są kody QR, aplikacja mobilna lub SSO?",
+          "Z jakimi systemami rozwiązanie ma się integrować?",
+          "Jak będzie wyglądał start i migracja danych?",
+        ],
+      },
+    ],
+    midCtaAfter: 1,
+    midCta: {
+      title: "Rozpoznajesz kilka z tych problemów w swojej organizacji?",
+      text: "Zobacz, jak Usterka porządkuje zgłoszenia, odpowiedzialność i historię prac.",
+      label: "Zobacz, jak działa Usterka",
+    },
+    finalCta: {
+      title: "Twój proces wyrósł już z Excela i poczty?",
+      text: "Pokażemy Ci, jak przenieść istniejący sposób pracy do jednego procesu bez przebudowywania wszystkiego od początku.",
+      label: "Umów demo",
+    },
+  },
+  "zgloszenia-serwisowe-od-zgloszenia-do-zamkniecia": {
+    metaTitle: "Obsługa zgłoszeń serwisowych krok po kroku | Usterka",
+    intro:
+      "Dobre zgłoszenie to dopiero początek. Sprawna obsługa wymaga jasnego priorytetu, właściciela, statusu i zasad zamknięcia. Bez nich nawet kompletny formularz nie zapobiega opóźnieniom i nieporozumieniom.",
+    answerTitle: "Jak powinna wyglądać obsługa zgłoszeń serwisowych?",
+    answer:
+      "Dobrze zorganizowana obsługa zgłoszeń serwisowych obejmuje sześć etapów: rejestrację, ocenę i priorytetyzację, przypisanie odpowiedzialności, realizację, udokumentowanie wykonanej pracy oraz weryfikację i zamknięcie. Każde aktywne zgłoszenie powinno mieć aktualny status, właściciela i pełną historię zmian.",
+    diagramLabel: "Proces obsługi zgłoszenia",
+    diagramSteps: ["Rejestracja", "Priorytet", "Przypisanie", "Realizacja", "Dokumentacja", "Zamknięcie"],
+    insightLabel: "Fundament sprawnego procesu",
+    insights: [
+      { label: "Priorytet", value: "kolejność realizacji" },
+      { label: "Właściciel", value: "jasna odpowiedzialność" },
+      { label: "Historia", value: "pełny zapis pracy" },
+    ],
+    sections: [
+      {
+        id: "formularz",
+        title: "Co powinien zawierać formularz zgłoszenia serwisowego?",
+        paragraphs: [
+          "Formularz powinien zbierać informacje potrzebne do rozpoczęcia pracy, ale nie może zniechęcać użytkownika długością. Zakres pól warto dopasować do rodzaju zgłoszenia i roli osoby zgłaszającej.",
+        ],
+        bullets: [
+          "lokalizacja lub urządzenie, którego dotyczy problem,",
+          "krótki, jednoznaczny opis,",
+          "kategoria i oczekiwany poziom pilności,",
+          "zdjęcia lub załączniki,",
+          "dane kontaktowe zgłaszającego, jeśli są potrzebne,",
+          "informacja o wpływie problemu na pracę organizacji.",
+        ],
+      },
+      {
+        id: "proces",
+        title: "Proces zgłoszenia serwisowego krok po kroku",
+        numbered: [
+          "Rejestracja – zgłoszenie trafia do jednego wspólnego rejestru.",
+          "Ocena – zespół weryfikuje kompletność i ustala priorytet.",
+          "Przypisanie – sprawa otrzymuje właściciela lub odpowiedzialny zespół.",
+          "Realizacja – wykonawca zapisuje czynności, czas i wykorzystane zasoby.",
+          "Dokumentacja – zdjęcia, komentarze i wynik pracy pozostają przy zgłoszeniu.",
+          "Weryfikacja i zamknięcie – organizacja potwierdza rezultat i zamyka sprawę.",
+        ],
+        callout: {
+          label: "Z praktyki wdrożeniowej",
+          text: "Najwięcej niejasności pojawia się zwykle nie przy samym przyjęciu zgłoszenia, lecz przy zmianie priorytetu, przekazywaniu odpowiedzialności oraz zamykaniu pracy bez wystarczającej dokumentacji. Właśnie te momenty warto jednoznacznie opisać w procesie.",
+        },
+      },
+      {
+        id: "statusy",
+        title: "Status, priorytet i odpowiedzialność",
+        paragraphs: [
+          "Status odpowiada na pytanie, co dzieje się ze sprawą. Priorytet określa kolejność obsługi, a właściciel wskazuje osobę odpowiedzialną za następny krok. Te trzy informacje powinny być widoczne bez otwierania wielu wiadomości i notatek.",
+          "Warto ograniczyć liczbę statusów do tych, które rzeczywiście zmieniają sposób pracy. Zbyt rozbudowany workflow szybko staje się trudny do utrzymania.",
+        ],
+      },
+      {
+        id: "kiedy-system",
+        title: "Kiedy warto wdrożyć system zgłoszeń serwisowych?",
+        paragraphs: [
+          "System zgłoszeń serwisowych staje się szczególnie przydatny, gdy sprawy trafiają przez telefon, e-mail i komunikatory, zgłoszenia zmieniają właścicieli, a kierownik nie ma jednego aktualnego obrazu sytuacji. System powinien centralizować rejestrację, priorytety, przypisania, komunikację i historię prac, a nie tylko zastępować jeden formularz drugim.",
+        ],
+      },
+      {
+        id: "wdrozenie",
+        title: "Praktyczny sposób wdrożenia procesu",
+        numbered: [
+          "Zmapuj obecny obieg zgłoszenia i miejsca, w których ginie informacja.",
+          "Ustal minimalny formularz, role, priorytety i statusy.",
+          "Przetestuj proces na jednym zespole lub typie spraw.",
+          "Zbierz uwagi użytkowników i popraw workflow.",
+          "Dopiero potem rozszerz rozwiązanie na kolejne obszary.",
+        ],
+      },
+    ],
+    midCtaAfter: 1,
+    midCta: {
+      title: "Chcesz zobaczyć taki proces na działającym systemie?",
+      text: "Zobacz, jak Usterka prowadzi zgłoszenie od rejestracji przez przypisanie i realizację aż do udokumentowanego zamknięcia.",
+      label: "Zobacz system zgłoszeń",
+    },
+    finalCta: {
+      title: "Chcesz uporządkować obsługę zgłoszeń w swojej organizacji?",
+      text: "Pokaż nam obecny proces. Na demo możemy odwzorować przykładowy obieg zgłoszenia, role i sposób pracy zespołu.",
+      label: "Umów demo",
+    },
+  },
+  "zglaszanie-usterek-kodem-qr": {
+    metaTitle: "Zgłaszanie usterek kodem QR – jak to działa? | Usterka",
+    intro:
+      "Kod QR może skrócić drogę od zauważenia problemu do utworzenia kompletnego zgłoszenia. Największą wartość daje jednak nie sam kod, lecz jego połączenie z lokalizacją, urządzeniem i uporządkowanym procesem realizacji.",
+    answerTitle: "Jak działa zgłaszanie usterek kodem QR?",
+    answer:
+      "Kod QR umieszczony przy lokalizacji lub urządzeniu prowadzi użytkownika do krótkiego formularza zgłoszenia. System może automatycznie rozpoznać miejsce lub element infrastruktury, a po wysłaniu utworzyć zgłoszenie z priorytetem, statusem, osobą odpowiedzialną i historią realizacji.",
+    diagramLabel: "Droga zgłoszenia QR",
+    diagramSteps: ["Skan", "Formularz", "Zgłoszenie", "Przypisanie", "Realizacja", "Historia"],
+    insightLabel: "Co daje kod QR",
+    insights: [
+      { label: "Kontekst", value: "lokalizacja lub urządzenie" },
+      { label: "Szybkość", value: "krótki formularz" },
+      { label: "Przepływ", value: "zgłoszenie trafia do zespołu" },
+    ],
+    sections: [
+      {
+        id: "gdzie-stosowac",
+        title: "Gdzie warto stosować kody QR do zgłaszania usterek?",
+        paragraphs: [
+          "Kody QR sprawdzają się tam, gdzie użytkownik może jednoznacznie wskazać miejsce lub element infrastruktury. Mogą działać na maszynach, liniach produkcyjnych, drzwiach, windach, pomieszczeniach, pojazdach lub wyposażeniu.",
+        ],
+        bullets: [
+          "zakłady produkcyjne i magazyny,",
+          "biurowce, uczelnie i obiekty publiczne,",
+          "hotele, galerie handlowe i nieruchomości,",
+          "floty, warsztaty i infrastruktura terenowa,",
+          "miejsca dostępne dla klientów, pracowników lub podwykonawców.",
+        ],
+      },
+      {
+        id: "jak-dziala",
+        title: "Od skanowania do realizacji zgłoszenia",
+        paragraphs: [
+          "Po zeskanowaniu kodu użytkownik otwiera formularz powiązany z konkretnym obiektem. Nie musi przepisywać numeru urządzenia ani dokładnie opisywać lokalizacji. Po wysłaniu zgłoszenie trafia do właściwego zespołu, otrzymuje status i pozostaje w historii danego elementu.",
+        ],
+        question: {
+          title: "Czy do zgłoszenia usterki kodem QR potrzebna jest aplikacja?",
+          answer: "Nie. Formularz może otworzyć się bezpośrednio po zeskanowaniu kodu aparatem telefonu i działać jako publiczna strona bez logowania. Dzięki temu zgłoszenia mogą przesyłać również osoby, które nie korzystają na co dzień z systemu serwisowego.",
+        },
+      },
+      {
+        id: "formularz",
+        title: "Co powinien zawierać formularz zgłoszenia usterki?",
+        bullets: [
+          "automatycznie rozpoznaną lokalizację lub urządzenie,",
+          "kategorię problemu,",
+          "krótki opis i możliwość dodania zdjęcia,",
+          "informację o wpływie usterki na pracę,",
+          "dane kontaktowe tylko wtedy, gdy są potrzebne,",
+          "czytelne potwierdzenie przyjęcia zgłoszenia.",
+        ],
+        callout: {
+          label: "Najważniejsza zasada",
+          text: "Kod QR nie powinien być tylko skrótem do adresu e-mail. Największą wartość daje wtedy, gdy identyfikuje konkretną lokalizację lub element i od razu tworzy zgłoszenie w uporządkowanym procesie serwisowym.",
+        },
+      },
+      {
+        id: "bledy",
+        title: "Najczęstsze błędy przy wdrażaniu zgłoszeń QR",
+        bullets: [
+          "jeden wspólny kod dla całego obiektu, który nie identyfikuje miejsca,",
+          "zbyt długi formularz wymagający informacji niedostępnych użytkownikowi,",
+          "brak potwierdzenia, że zgłoszenie zostało przyjęte,",
+          "kody umieszczone w miejscach trudno dostępnych lub narażonych na zniszczenie,",
+          "brak powiązania zgłoszenia z odpowiedzialnym zespołem i historią prac.",
+        ],
+      },
+      {
+        id: "wdrozenie",
+        title: "Jak zacząć wdrożenie kodów QR?",
+        numbered: [
+          "Wybierz jedną lokalizację lub grupę urządzeń.",
+          "Określ minimalny formularz oraz zespół odbierający zgłoszenia.",
+          "Wydrukuj trwałe oznaczenia i sprawdź ich czytelność w miejscu użycia.",
+          "Przetestuj cały przebieg od skanu do zamknięcia sprawy.",
+          "Na podstawie danych i uwag użytkowników rozszerz rozwiązanie.",
+        ],
+      },
+    ],
+    midCtaAfter: 2,
+    midCta: {
+      title: "Zacznij od jednego urządzenia",
+      text: "Załóż bezpłatne konto i wypróbuj zgłoszenia QR przez 14 dni. Przygotuj pierwszy kod i sprawdź proces ze swoim zespołem.",
+      label: "Uruchom zgłoszenia QR. Wypróbuj 14 dni",
+    },
+    finalCta: {
+      title: "Chcesz uruchomić zgłaszanie usterek QR w swojej organizacji?",
+      text: "Załóż bezpłatne konto i testuj zgłoszenia QR przez 14 dni. Zacznij samodzielnie od jednej lokalizacji lub grupy urządzeń.",
+      label: "Uruchom zgłoszenia QR. Wypróbuj 14 dni",
+    },
+  },
+};
+
+export function getStaticPaths() {
+  return blogPosts.map((post) => ({ params: { slug: post.slug } }));
+}
+
+const { slug } = Astro.params;
+const isQrArticle = slug === "zglaszanie-usterek-kodem-qr";
+const cmmsSlugs = ["cmms-a-system-zgloszen-serwisowych", "cmms-co-to-jest", "jak-sprawdzic-czy-firma-potrzebuje-cmms", "najczestsze-bledy-przy-wdrazaniu-cmms"];
+const isCmmsArticle = cmmsSlugs.includes(slug ?? "");
+const isTrialArticle = isQrArticle || isCmmsArticle;
+const meta = blogPosts.find((post) => post.slug === slug);
+const content = slug ? contentBySlug[slug] : undefined;
+
+if (!meta || !content) {
+  throw new Error(`Brak artykułu dla slugu: ${slug}`);
+}
+
+const formatDate = (date: string) =>
+  new Date(date).toLocaleDateString("pl-PL", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+
+const toc = [
+  ...(content.answerTitle ? [{ label: content.answerTitle, href: "#odpowiedz" }] : []),
+  ...content.sections.map((section) => ({
+    label: section.title,
+    href: `#${section.id}`,
+  })),
+];
+
+const relatedPosts = blogPosts.filter((post) => post.slug !== meta.slug).sort((a, b) => Number(isCmmsArticle && cmmsSlugs.includes(b.slug)) - Number(isCmmsArticle && cmmsSlugs.includes(a.slug))).slice(0, 3);
+const articleUrl = `/blog/${meta.slug}`;
+const authorUrl = meta.author.profilePath ?? "/blog";
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: meta.title,
+  description: meta.description,
+  image: absoluteUrl(meta.image),
+  datePublished: meta.date,
+  dateModified: meta.dateModified,
+  inLanguage: "pl-PL",
+  mainEntityOfPage: absoluteUrl(articleUrl),
+  author: {
+    "@type": meta.author.schemaType ?? "Person",
+    name: meta.author.name,
+    honorificPrefix: meta.author.academicTitle,
+    url: absoluteUrl(authorUrl),
+    image: absoluteUrl(meta.author.avatarSrc),
+    sameAs: meta.author.linkedinUrl ? [meta.author.linkedinUrl] : undefined,
+    jobTitle: meta.author.schemaType === "Organization" ? undefined : meta.author.role,
+    worksFor: meta.author.schemaType === "Organization" ? undefined : {
+      "@type": "Organization",
+      name: meta.author.company,
+    },
+    affiliation: meta.author.education?.map((item) => ({
+      "@type": "EducationalOrganization",
+      name: item.institution,
+    })),
+    knowsAbout: meta.author.expertise,
+    description: meta.author.academicStatus,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Usterka.net",
+    url: absoluteUrl("/"),
+    logo: {
+      "@type": "ImageObject",
+      url: absoluteUrl("/brand/usterka-net.svg"),
+    },
+  },
+};
+---
+
+<Layout
+  lang="pl"
+  title={content.metaTitle}
+  description={meta.description}
+  ogImage={meta.image}
+  ogType="article"
+  structuredData={[articleSchema]}
+  breadcrumbItems={[
+    { name: "Strona główna", path: "/" },
+    { name: "Blog", path: "/blog" },
+    { name: meta.listingTitle ?? meta.title, path: articleUrl },
+  ]}
+>
+  <Header />
+  <main id="main-content" class="article-page">
+    <div class="article-container article-layout">
+      <aside class="article-toc">
+        <p>W tym artykule</p>
+        <nav>
+          {toc.map((item) => <a href={item.href}>{item.label}</a>)}
+        </nav>
+      </aside>
+
+      <article>
+        <a class="back-link" href="/blog">← Wróć do bloga</a>
+        <header class="article-header">
+          <span class="category">{meta.category}</span>
+          <h1>{meta.title}</h1>
+          <p class="article-lead"><ArticleText text={content.intro} /></p>
+          <div class="article-meta">
+            <a href={authorUrl}>
+              <img src={meta.author.avatarSrc} alt="" width="44" height="44" />
+              <span><strong>{meta.author.academicTitle && `${meta.author.academicTitle} `}{meta.author.name}</strong><small>{meta.author.role}{meta.author.academicStatus && ` · ${meta.author.academicStatus}`}</small></span>
+            </a>
+            <span>{meta.readTime} czytania</span>
+            <time datetime={meta.date}>{formatDate(meta.date)}</time>
+          </div>
+        </header>
+
+        {content.introBlocks && <div class="intro-details"><ArticleBlocks blocks={content.introBlocks} /></div>}
+
+        {content.answerTitle && <section id="odpowiedz" class="answer-block">
+          <p>Krótka odpowiedź</p>
+          <h2>{content.answerTitle}</h2>
+          <div><ArticleText text={content.answer} /></div>
+        </section>}
+
+        {content.diagramSteps.length > 0 && <figure class="process-diagram" aria-labelledby="diagram-caption">
+          <figcaption id="diagram-caption">{content.diagramLabel}</figcaption>
+          <div>
+            {content.diagramSteps.map((step, index) => (
+              <>
+                <span><small>0{index + 1}</small><strong>{step}</strong></span>
+                {index < content.diagramSteps.length - 1 && <i aria-hidden="true">→</i>}
+              </>
+            ))}
+          </div>
+        </figure>}
+
+        {isQrArticle && <QrWalkthrough />}
+        {content.insights.length > 0 && <ArticleInsightRail label={content.insightLabel} items={content.insights} />}
+
+        <div class="article-body">
+          {content.sections.map((section, index) => (
+            <>
+              <section id={section.id}>
+                <h2>{section.title}</h2>
+                {section.blocks && <ArticleBlocks blocks={section.blocks} />}
+                {section.paragraphs?.map((paragraph) => <p><ArticleText text={paragraph} /></p>)}
+                {section.bullets && (
+                  <ul>{section.bullets.map((item) => <li><ArticleText text={item} /></li>)}</ul>
+                )}
+                {section.numbered && (
+                  <ol>{section.numbered.map((item) => <li><ArticleText text={item} /></li>)}</ol>
+                )}
+                {section.table && (
+                  <div class="table-wrap">
+                    <table>
+                      <thead><tr>{section.table.headers.map((header) => <th>{header}</th>)}</tr></thead>
+                      <tbody>{section.table.rows.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody>
+                    </table>
+                  </div>
+                )}
+                {section.question && (
+                  <div class="question-block">
+                    <h3>{section.question.title}</h3>
+                    <p>{section.question.answer}</p>
+                  </div>
+                )}
+                {section.callout && (
+                  <aside class="expert-callout">
+                    <strong>{section.callout.label}</strong>
+                    <p>{section.callout.text}</p>
+                  </aside>
+                )}
+              </section>
+              {index === content.midCtaAfter && (
+                <aside class="inline-cta">
+                  <div><strong>{content.midCta.title}</strong><p>{content.midCta.text}</p></div>
+                  <a data-analytics-cta={isCmmsArticle ? "cmms_article_mid_trial" : isQrArticle ? "qr_article_mid_trial" : "article_mid_contact"} data-analytics-label={content.midCta.label} href={isTrialArticle ? "https://app2.usterka.net/register" : "/kontakt#contact-form"}>{content.midCta.label} <span aria-hidden="true">→</span></a>
+                </aside>
+              )}
+            </>
+          ))}
+        </div>
+
+        {['excel-email-czy-program-serwisowy', 'zgloszenia-serwisowe-od-zgloszenia-do-zamkniecia'].includes(meta.slug) && <div class="intro-details"><ArticleBlocks blocks={[
+          { kind: 'link', text: 'Pobierz wzór protokołu serwisowego PDF i Word', href: '/blog/protokol-serwisowy-wzor' },
+          { kind: 'link', text: 'Uporządkuj dokumentację serwisową i historię napraw', href: '/blog/dokumentacja-serwisowa' },
+        ]} /></div>}
+        <section class="author-box" aria-labelledby="author-title">
+          <img src={meta.author.avatarSrc} alt={meta.author.name} width="88" height="88" />
+          <div>
+            <p>Autor</p>
+            <h2 id="author-title"><a href={authorUrl}>{meta.author.academicTitle && `${meta.author.academicTitle} `}{meta.author.name}</a></h2>
+            <span>{[meta.author.role, meta.author.academicStatus, meta.author.company].filter(Boolean).join(" · ")}</span>
+            <p>{meta.author.bio[0]}</p>
+          </div>
+        </section>
+
+        <section class="related" aria-labelledby="related-title">
+          <p class="section-label">Czytaj dalej</p>
+          <h2 id="related-title">Powiązane artykuły</h2>
+          <div>
+            {relatedPosts.map((post) => (
+              <a href={`/blog/${post.slug}`}>
+                <span>{post.category}</span>
+                <strong>{post.listingTitle ?? post.title}</strong>
+                <i aria-hidden="true">→</i>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section class="final-cta">
+          <div><h2>{content.finalCta.title}</h2><p>{content.finalCta.text}</p></div>
+          <a data-analytics-cta={isCmmsArticle ? "cmms_article_final_trial" : isQrArticle ? "qr_article_final_trial" : "article_final_contact"} data-analytics-label={content.finalCta.label} href={isTrialArticle ? "https://app2.usterka.net/register" : "/kontakt#contact-form"}>{content.finalCta.label} <span aria-hidden="true">→</span></a>
+        </section>
+      </article>
+    </div>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .article-page {
+    --article-text: 1rem;
+    --article-meta: .875rem;
+    --article-subheading: 1.25rem;
+    --article-heading: clamp(1.5rem, 1.25rem + 1vw, 1.875rem);
+    --article-title: clamp(2rem, 1.5rem + 2vw, 2.75rem); color:#334155; background:#fff; font-family:"Geist",Arial,Helvetica,sans-serif; }
+  .article-container { width:min(100%,1280px); margin-inline:auto; padding-inline:32px; }
+  .article-layout { display:grid; grid-template-columns:250px minmax(0,1fr); gap:64px; padding-block:64px 96px; }
+  .article-layout > article { min-width:0; overflow-wrap:anywhere; }
+  .article-toc { position:sticky; top:108px; align-self:start; max-height:calc(100vh - 140px); overflow:auto; }
+  .article-toc > p { margin:0 0 16px; color:#334155; font-size:var(--article-meta); font-weight:800; text-transform:uppercase; letter-spacing:.1em; }
+  .article-toc nav { display:grid; gap:3px; padding-left:16px; border-left:1px solid #d8e5f1; }
+  .article-toc a { padding:7px 10px; border-radius:8px; color:#65758a; font-size:var(--article-meta); line-height:1.45; text-decoration:none; }
+  .article-toc a:hover { color:#0362BC; background:#E6F2FD; }
+  .back-link { color:#65758a; font-size:var(--article-meta); text-decoration:none; }
+  .article-header { padding-top:26px; }
+  .category { display:inline-block; padding:6px 11px; border-radius:999px; color:#047BEB; background:#e8f3fe; font-size:var(--article-meta); font-weight:800; }
+  .article-header h1 { max-width:950px; margin:22px 0 0; color:#334155; font-size:var(--article-title); font-weight:800; line-height:1.16; letter-spacing:-.035em; }
+  .article-lead { max-width:860px; margin:28px 0 0; color:#5f6f83; font-size:var(--article-text); line-height:1.75; }
+  .article-meta { display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-top:28px; color:#64748B; font-size:var(--article-meta); }
+  .article-meta > a { display:flex; align-items:center; gap:11px; color:inherit; text-decoration:none; }
+  .article-meta img { width:44px; height:44px; border-radius:50%; object-fit:cover; }
+  .article-meta strong,.article-meta small { display:block; }
+  .article-meta strong { color:#3e4c60; font-size:var(--article-meta); }
+  .article-meta small { margin-top:2px; font-size:var(--article-meta); }
+  .answer-block { margin-top:48px; padding:30px 34px; border-left:4px solid #047BEB; border-radius:0 20px 20px 0; background:#E6F2FD; scroll-margin-top:110px; }
+  .answer-block > p,.section-label { margin:0 0 9px; color:#047BEB; font-size:var(--article-meta); font-weight:800; letter-spacing:.15em; text-transform:uppercase; }
+  .answer-block h2 { margin:0; color:#334155; font-size:var(--article-heading); line-height:1.3; }
+  .answer-block div { margin-top:14px; color:#334155; font-size:var(--article-text); line-height:1.75; }
+  .process-diagram { margin:34px 0 0; padding:30px; border:1px solid #d1e2f1; border-radius:24px; background:#f8fbfe; }
+  .process-diagram figcaption { margin-bottom:22px; color:#334155; font-size:var(--article-meta); font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+  .process-diagram > div { display:flex; align-items:center; gap:10px; }
+  .process-diagram span { display:grid; flex:1; gap:7px; min-width:0; padding:16px; border-radius:14px; background:#fff; box-shadow:0 8px 22px #1939580a; }
+  .process-diagram small { color:#047BEB; font-size:var(--article-meta); font-weight:800; }
+  .process-diagram strong { color:#334155; font-size:var(--article-meta); line-height:1.4; }
+  .process-diagram i { color:#047BEB; font-style:normal; }
+  .intro-details { margin-top:28px; }
+  .article-body { max-width:880px; }
+  .article-body > section { padding-top:72px; scroll-margin-top:100px; }
+  .article-body h2 { margin:0 0 24px; color:#334155; font-size:var(--article-heading); font-weight:800; line-height:1.3; letter-spacing:-.025em; }
+  .article-body h3 { margin:32px 0 16px; color:#334155; font-size:var(--article-subheading); font-weight:750; line-height:1.4; }
+  .article-body .table-wrap + p, .article-body ul + p { margin-top:24px; }
+  .article-body p { margin:0 0 18px; color:#56667a; font-size:var(--article-text); line-height:1.75; }
+  .article-body ul,.article-body ol { display:grid; gap:12px; margin:24px 0 0; padding:0; list-style:none; counter-reset:item; }
+  .article-body li { position:relative; padding-left:42px; color:#334155; font-size:var(--article-text); line-height:1.7; }
+  .article-body ul li::before { position:absolute; top:.7em; left:8px; width:8px; height:8px; border-radius:50%; background:#047BEB; content:""; }
+  .article-body ol li { counter-increment:item; }
+  .article-body ol li::before { position:absolute; top:0; left:0; color:#047BEB; font-size:var(--article-meta); font-weight:800; content:counter(item,decimal-leading-zero); }
+  .table-wrap { margin-top:28px; overflow-x:auto; border:1px solid #d8e5f1; border-radius:18px; }
+  table { width:100%; min-width:680px; border-collapse:collapse; }
+  th,td { padding:16px 18px; border-bottom:1px solid #e3ebf3; text-align:left; font-size:var(--article-meta); line-height:1.55; }
+  th { color:#334155; background:#E6F2FD; font-weight:800; }
+  td { color:#59697d; }
+  tbody tr:last-child td { border-bottom:0; }
+  .expert-callout,.question-block { margin-top:30px; padding:26px 28px; border-radius:18px; }
+  .expert-callout { color:#fff; background:#1E293B; }
+  .expert-callout strong { color:#68B0F3; font-size:var(--article-meta); letter-spacing:.12em; text-transform:uppercase; }
+  .expert-callout p { margin:12px 0 0; color:#d1dbe5; font-size:var(--article-text); }
+  .question-block { border:1px solid #cde1f2; background:#f2f8fd; }
+  .question-block h3 { margin:0; color:#334155; font-size:var(--article-subheading); line-height:1.35; }
+  .question-block p { margin:12px 0 0; }
+  .inline-cta { display:flex; align-items:center; justify-content:space-between; gap:28px; max-width:880px; margin-top:56px; padding:28px 30px; border:1px solid #b9d8f3; border-radius:20px; background:#E6F2FD; }
+  .inline-cta strong { color:#334155; font-size:var(--article-subheading); line-height:1.4; }
+  .inline-cta p { margin:8px 0 0; color:#5a6a7e; font-size:var(--article-meta); line-height:1.65; }
+  .inline-cta a,.final-cta > a { display:inline-flex; flex:none; align-items:center; gap:14px; min-height:50px; padding:13px 19px; border-radius:11px; color:#fff; background:#0362BC; font-size:var(--article-meta); font-weight:750; text-decoration:none; }
+  .author-box { display:grid; grid-template-columns:auto 1fr; gap:24px; margin-top:72px; padding:30px; border:1px solid #dbe6f0; border-radius:24px; background:#fff; }
+  .author-box img { width:88px; height:88px; border-radius:18px; object-fit:cover; }
+  .author-box > div > p:first-child { margin:0; color:#047BEB; font-size:var(--article-meta); font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+  .author-box h2 { margin:6px 0 0; font-size:var(--article-subheading); }
+  .author-box h2 a { color:#334155; text-decoration:none; }
+  .author-box span { display:block; margin-top:5px; color:#64748B; font-size:var(--article-meta); }
+  .author-box > div > p:last-child { margin:14px 0 0; color:#56667a; font-size:var(--article-meta); line-height:1.7; }
+  .related { margin-top:64px; }
+  .related h2 { margin:0; font-size:var(--article-heading); }
+  .related > div { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:22px; }
+  .related a { position:relative; display:grid; gap:10px; padding:24px; border:1px solid #d8e5f1; border-radius:18px; color:#334155; text-decoration:none; }
+  .related a > span { color:#0362BC; font-size:var(--article-meta); font-weight:800; text-transform:uppercase; letter-spacing:.1em; }
+  .related a strong { padding-right:30px; font-size:var(--article-text); line-height:1.45; }
+  .related a i { position:absolute; right:22px; bottom:22px; color:#0362BC; font-style:normal; }
+  .final-cta { display:flex; align-items:center; justify-content:space-between; gap:40px; margin-top:64px; padding:40px; border-radius:26px; color:#fff; background:#1E293B; }
+  .final-cta h2 { max-width:620px; margin:0; color:#fff; font-size:var(--article-heading); line-height:1.2; }
+  .final-cta p { max-width:650px; margin:14px 0 0; color:#c9d4de; font-size:var(--article-text); line-height:1.7; }
+  .article-page :is(.answer-block, .article-body, .related, .final-cta) h2 { font-weight:750; line-height:1.3; }
+  .article-page :is(.article-body, .author-box) :is(h3, h2) { font-weight:750; }
+  .article-page :is(a):focus-visible { outline:3px solid #0362BC; outline-offset:4px; }
+  @media(max-width:1000px){ .article-layout{grid-template-columns:minmax(0,1fr)}.process-diagram>div{flex-wrap:wrap}.process-diagram span{flex-basis:120px}.article-toc{display:none}.article-body{max-width:none} }
+  @media(max-width:760px){ .article-container{padding-inline:22px}.article-layout{padding-block:44px 64px}.article-lead{font-size:var(--article-text)}.answer-block{padding:24px}.process-diagram{padding:22px}.process-diagram>div{align-items:stretch;flex-direction:column}.process-diagram i{align-self:center;transform:rotate(90deg)}.process-diagram span{width:100%}.article-body>section{padding-top:56px}.inline-cta,.final-cta{align-items:flex-start;flex-direction:column}.inline-cta a,.final-cta>a{width:100%;justify-content:center}.author-box{grid-template-columns:1fr}.related>div{grid-template-columns:1fr}.final-cta{padding:30px 24px} }
+</style>

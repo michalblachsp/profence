@@ -1,0 +1,260 @@
+{
+  "metaTitle": "CMMS: co to jest i kiedy warto go wdrożyć? | Usterka",
+  "intro": "Zwykły system zgłoszeń może spełniać swoją funkcję, jeśli najważniejsze jest przyjęcie problemu, przypisanie technika i zamknięcie sprawy.",
+  "answerTitle": "Co to jest CMMS?",
+  "answer": "CMMS (Computerized Maintenance Management System) to system komputerowego zarządzania utrzymaniem ruchu i pracami technicznymi. Pomaga nie tylko obsługiwać awarie, ale również planować konserwacje, prowadzić historię urządzeń i organizować zadania zespołu technicznego.",
+  "diagramLabel": "Od obsługi awarii do utrzymania technicznego",
+  "diagramSteps": [
+    "Zgłoszenia",
+    "Urządzenia i historia",
+    "Planowane prace"
+  ],
+  "insightLabel": "Jeden proces utrzymania",
+  "insights": [],
+  "sections": [
+    {
+      "id": "czym-jest-system-cmms-i-do-czego-sluzy",
+      "title": "Czym jest system CMMS i do czego służy?",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Wyobraźmy sobie firmę, która odpowiada za utrzymanie techniczne kilku budynków. Każdego dnia pojawiają się zgłoszenia: uszkodzone drzwi, niedziałająca klimatyzacja, awaria pompy czy problem z instalacją elektryczną. Technicy otrzymują zadania, usuwają usterki i zamykają zgłoszenia. Taki model jest przede wszystkim reaktywny - praca rozpoczyna się wtedy, gdy ktoś zauważy problem."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tymczasem utrzymanie techniczne obejmuje również działania, które można zaplanować wcześniej. Centrale wentylacyjne wymagają konserwacji. Urządzenia muszą przechodzić okresowe kontrole. Elementy instalacji mogą wymagać cyklicznej wymiany. CMMS pomaga zarządzać zarówno awariami, jak i planowanymi pracami utrzymaniowymi."
+        },
+        {
+          "kind": "maintenance-calendar"
+        },
+        {
+          "kind": "paragraph",
+          "text": "W zależności od rozwiązania może obejmować:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "zarządzanie zleceniami i zgłoszeniami,",
+            "ewidencję urządzeń i infrastruktury,",
+            "planowanie przeglądów oraz konserwacji,",
+            "historię napraw poszczególnych urządzeń,",
+            "zarządzanie częściami zamiennymi,",
+            "analizę kosztów i wskaźników utrzymania ruchu."
+          ]
+        },
+        {
+          "kind": "callout",
+          "title": "Ważne",
+          "text": "Zakres funkcji różni się pomiędzy systemami. Nie każdy program CMMS posiada wszystkie te możliwości."
+        }
+      ]
+    },
+    {
+      "id": "cmms-a-system-zgloszen-serwisowych-jaka-jest-roznica",
+      "title": "CMMS a system zgłoszeń serwisowych - jaka jest różnica?",
+      "blocks": [
+        {
+          "kind": "link",
+          "text": "Zobacz porównanie systemu zgłoszeń i CMMS w osobnym artykule.",
+          "href": "/blog/cmms-a-system-zgloszen-serwisowych"
+        }
+      ]
+    },
+    {
+      "id": "kiedy-sam-system-zgloszen-przestaje-wystarczac",
+      "title": "Kiedy sam system zgłoszeń przestaje wystarczać?",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nie ma jednej liczby urządzeń ani zgłoszeń, po której firma automatycznie potrzebuje CMMS. Są jednak sytuacje, które pokazują, że organizacja zaczyna potrzebować czegoś więcej niż obsługi awarii."
+        },
+        {
+          "kind": "card",
+          "title": "01. Przeglądy nadal znajdują się w osobnym Excelu",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Zgłoszenia awarii są obsługiwane w systemie. Ale terminy konserwacji znajdują się w Excelu, a przypomnienia w kalendarzu kierownika. W rezultacie organizacja prowadzi dwa niezależne procesy. Jeden służy do reagowania na problemy, drugi do planowania prac."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Problem pojawia się wtedy, gdy zaplanowany termin trzeba połączyć z wykonaniem zadania, przypisanym technikiem i dokumentacją. Jeśli prace cykliczne są ważną częścią działalności, warto wprowadzić je do tego samego środowiska, w którym zespół obsługuje bieżące zgłoszenia."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "02. Nie wiadomo, ile razy naprawiano to samo urządzenie",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Technik otrzymuje zgłoszenie dotyczące centrali wentylacyjnej. Naprawia problem i zamyka zadanie jednak miesiąc później pojawia się kolejna awaria. Sytuacja rodzi następujące pytania: Czy to ten sam problem? Czy wymieniano już dany element? Kto wykonywał poprzednią naprawę?"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Jeśli odpowiedzi wymagają przeszukiwania starych wiadomości, brakuje uporządkowanej historii urządzenia. System powinien umożliwiać powiązanie prac z konkretnym zasobem. Dzięki temu przy kolejnej awarii technik otrzymuje nie tylko informację o bieżącym problemie, ale również kontekst wcześniejszych działań."
+            },
+            {
+              "kind": "device-history"
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "03. Brakuje informacji potrzebnych do planowania napraw",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Zgłoszenie jest poprawnie opisane. Technik zna miejsce awarii i wie, co powinien zrobić. Na miejscu okazuje się jednak, że potrzebna część nie jest dostępna. Naprawa zostaje odłożona na bliżej nieokreślny termin. W takiej sytuacji problem wykracza poza samo zarządzanie zgłoszeniami."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Firma może potrzebować dodatkowo ewidencji części, informacji o dostępności materiałów lub powiązania zużycia części z wykonanymi pracami. To przykład obszaru, w którym bardziej rozbudowane rozwiązania CMMS mogą być przydatne."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "04. Kierownik wie, co naprawiono, ale nie wie, co się powtarza",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Lista zamkniętych zgłoszeń pokazuje wykonane zadania. Nie zawsze odpowiada jednak na pytania dotyczące stanu infrastruktury. Które urządzenia najczęściej ulegają awarii? Czy określony element wymaga częstych interwencji? Które prace można zaplanować wcześniej? Aby na nie odpowiedzieć, potrzebne są uporządkowane dane o urządzeniach i ich historii."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Bardziej zaawansowane systemy CMMS mogą dodatkowo oferować raportowanie i analizę wskaźników utrzymania ruchu. Warto jednak sprawdzić konkretny zakres raportów przed wyborem narzędzia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "przyklad-od-pojedynczej-awarii-do-zarzadzania-utrzymaniem",
+      "title": "Przykład: od pojedynczej awarii do zarządzania utrzymaniem",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Załóżmy, że firma odpowiada za utrzymanie techniczne dwóch budynków magazynowych i znajdujących się w nich urządzeń."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Na początku koordynator korzysta z prostego systemu zgłoszeniowego. Pracownicy zgłaszają awarie, a technicy usuwają problemy. Z czasem firma chce również uporządkować konserwacje i historię pracy urządzeń. Przykładowy plan wygląda następująco:"
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Urządzenie",
+            "Zadanie",
+            "Częstotliwość / termin",
+            "Odpowiedzialny"
+          ],
+          "rows": [
+            [
+              "Centrala CW04, Magazyn A",
+              "Kontrola filtrów i stanu urządzenia",
+              "Co miesiąc",
+              "Technik HVAC"
+            ],
+            [
+              "Pompa P02, Magazyn B",
+              "Diagnoza nieszczelności",
+              "Po zgłoszeniu awarii",
+              "Serwisant instalacji"
+            ],
+            [
+              "Agregat AG01, Magazyn A",
+              "Kontrola eksploatacyjna",
+              "Co kwartał",
+              "Technik utrzymania"
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "W samym systemie zgłoszeń koordynator może obsługiwać te zadania jako oddzielne sprawy. Jeżeli system obsługuje zadania cykliczne i powiązanie z urządzeniami, można pójść dalej. Zgłoszenie dotyczące centrali CW04 zostaje powiązane z konkretnym urządzeniem."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zadanie kontroli jest tworzone zgodnie z harmonogramem. Technik wykonuje czynności i zapisuje rezultat. Kiedy po kilku miesiącach pojawia się problem z centralą, dostępna jest historia wcześniejszych prac. Różnica polega na przejściu od zarządzania pojedynczym zadaniem do zarządzania utrzymaniem konkretnego urządzenia."
+        }
+      ]
+    },
+    {
+      "id": "faq-najczestsze-pytania-o-cmms",
+      "title": "FAQ - najczęstsze pytania o CMMS",
+      "blocks": [
+        {
+          "kind": "card",
+          "title": "Czy CMMS jest przeznaczony tylko dla zakładów produkcyjnych?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Nie. CMMS może wspierać również zarządców nieruchomości, firmy serwisowe, hotele, magazyny i organizacje odpowiedzialne za utrzymanie infrastruktury technicznej."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czy CMMS wymaga czujników IoT?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Nie. Podstawowy system CMMS może działać na danych wprowadzanych przez pracowników i harmonogramach opartych na czasie. Integracje z czujnikami są dodatkową możliwością wybranych rozwiązań."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Czy CMMS zastępuje system ERP?",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Zazwyczaj nie. CMMS koncentruje się na utrzymaniu technicznym i urządzeniach, podczas gdy ERP obejmuje szersze procesy biznesowe, takie jak finanse, zakupy czy gospodarka zasobami. W bardziej rozbudowanych organizacjach oba systemy mogą współpracować."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "podsumowanie",
+      "title": "Podsumowanie",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "CMMS nie jest po prostu bardziej rozbudowaną listą zgłoszeń. To sposób zarządzania pracami technicznymi, w którym awarie, urządzenia, planowane konserwacje i historia działań tworzą jeden proces."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sam system zgłoszeń może być wystarczający, dopóki organizacja koncentruje się przede wszystkim na przyjmowaniu i realizowaniu pojedynczych zadań. Kiedy pojawia się potrzeba planowania prac, analizowania historii urządzeń i ograniczania liczby nieplanowanych interwencji, warto rozszerzyć ten proces o funkcje charakterystyczne dla CMMS."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nie zawsze oznacza to zmianę systemu. Czasem wystarczy lepiej wykorzystać obecne narzędzie i połączyć zgłoszenia z infrastrukturą oraz zadaniami cyklicznymi."
+        }
+      ]
+    }
+  ],
+  "midCtaAfter": 2,
+  "midCta": {
+    "title": "Połącz zgłoszenia z urządzeniami",
+    "text": "Sprawdź obsługę awarii i planowanych prac w jednym systemie.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "finalCta": {
+    "title": "Zacznij od uporządkowania prac technicznych",
+    "text": "Jeśli awarie obsługujesz w jednym miejscu, przeglądy planujesz w Excelu, a historia urządzeń znajduje się w osobnych dokumentach, warto połączyć te informacje w jeden proces. Sprawdź, jak Usterka pomaga zarządzać zgłoszeniami, urządzeniami i powtarzalnymi zadaniami technicznymi.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "introBlocks": [
+    {
+      "kind": "paragraph",
+      "text": "Ale co, jeśli trzeba również pilnować terminów przeglądów, planować prace zapobiegawcze i analizować powtarzające się awarie? Wtedy samo reagowanie na zgłoszenia może okazać się niewystarczające. Nie oznacza to jednak, że trzeba natychmiast wymieniać używane oprogramowanie. Wiele systemów zgłoszeniowych oferuje również funkcje charakterystyczne dla CMMS."
+    },
+    {
+      "kind": "callout",
+      "title": "Najpierw proces, potem narzędzie",
+      "text": "Najważniejsze jest zrozumienie, jakiego procesu potrzebuje organizacja i czy obecne narzędzie potrafi go obsłużyć."
+    }
+  ]
+}

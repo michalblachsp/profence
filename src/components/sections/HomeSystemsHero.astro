@@ -1,0 +1,69 @@
+---
+import HomeHeroDevices from "./HomeHeroDevices.astro";
+
+---
+
+<section data-analytics-section="hero" class="relative overflow-hidden border-b border-[#E2E8F0] bg-[linear-gradient(180deg,#F1F5F9_0%,#FFFFFF_72%)] [font-family:'Geist',Arial,_Helvetica,_sans-serif]">
+  <div class="pointer-events-none absolute inset-x-0 top-0 h-[32rem] overflow-hidden">
+    <div class="absolute left-[8%] top-[12%] h-72 w-72 rounded-full bg-[#E6F2FD] blur-3xl"></div>
+    <div class="absolute right-[10%] top-[4%] h-80 w-80 rounded-full bg-[#E6F2FD]/70 blur-3xl"></div>
+  </div>
+
+  <div class="relative mx-auto max-w-[1440px] px-6 pb-8 pt-20 md:px-8 md:pb-10 md:pt-28 lg:px-12 lg:pb-12 lg:pt-32">
+    <div class="mx-auto flex max-w-[1280px] flex-col items-center text-center">
+      <h1 class="hero-title text-[2.75rem] font-extrabold leading-[0.98] tracking-[-0.065em] text-[#334155] sm:text-[3.55rem] md:text-[4.35rem] lg:text-[72px] lg:leading-[72px]">
+        <span class="block">Program do obsługi zgłoszeń</span>
+        <span class="block">usterek i zleceń serwisowych</span>
+      </h1>
+
+      <p class="mt-6 max-w-[46rem] text-[1.05rem] leading-[1.65] text-[#64748B] md:mt-7 md:text-[1.25rem] md:leading-8">
+        Działa od razu, w biurze i w terenie. Bez instalacji i długiego wdrożenia.
+      </p>
+
+      <div class="mt-8 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4 md:mt-10">
+        <a href="https://app2.usterka.net/register" data-cta-label="Zacznij za darmo" data-cta-location="home-hero-primary" class="hero-cta hero-cta--primary">
+          <span>Zacznij za darmo</span>
+          <svg class="h-[14px] w-[13px]" viewBox="0 0 13 14" fill="none" aria-hidden="true">
+            <path d="M1.25 7H11.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M6.5 1.75L11.75 7L6.5 12.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/kontakt#demo" data-cta-label="Umów demo" data-cta-location="home-hero-secondary" class="hero-cta hero-cta--secondary">
+          Umów demo
+        </a>
+      </div>
+
+      <HomeHeroDevices />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 56px;
+    flex: none;
+    padding: 14px 24px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    transition: background-color 160ms, border-color 160ms;
+  }
+  .hero-cta--primary {
+    background: #0362BC;
+    color: white;
+    box-shadow: 0 10px 15px -3px #047beb3d, 0 4px 6px -4px #047beb2e;
+  }
+  .hero-cta--primary:hover { background: #0362BC; }
+  .hero-cta--secondary { background: white; color: #334155; border-color: #d7dfe8; }
+  .hero-cta--secondary:hover { background: #E6F2FD; border-color: #a8b8ca; }
+  .hero-cta:focus-visible { outline: 3px solid #0362BC; outline-offset: 4px; }
+  @media (min-width: 640px) { .hero-cta { width: 228px; } }
+</style>

@@ -1,0 +1,100 @@
+WDROŻENIE SEO / GEO / SCHEMA.ORG — 2026-10-18
+
+STATUS I ARCHITEKTURA
+Astro 5 + TypeScript, statyczny build SSG, Firebase Hosting. Metadane, treść i JSON-LD są obecne w HTML przed wykonaniem JavaScript. Bez zmiany frameworka i układu strony. Zmieniono jedynie istniejący akapit opisu produktu na precyzyjny opis CMMS.
+Docelowy host wskazany przez właściciela: https://www.usterka.net/.
+Sprawdzenie domeny: usterka.net nadal przekierowuje na www, które jest obsługiwane przez Webflow. Domena nie została przełączona w tej implementacji.
+
+KONFIGURACJA
+src/lib/seo-config.ts: typy metadanych, teksty strony głównej, kontrola środowiska.
+src/lib/seo.ts: generatory schematów, stabilne @id, serializacja bez możliwości zamknięcia elementu script.
+src/lib/seo-routes.ts: 17 rzeczywistych publicznych tras.
+src/layouts/Layout.astro: pojedynczy canonical i pojedynczy JSON-LD @graph na stronie, Open Graph i X Cards, brak meta keywords.
+src/pages/index.astro: korzysta z homeSeo.
+src/pages/{robots.txt,sitemap.xml,llms.txt}.ts: zasoby generowane dla środowiska.
+public/og/usterka-home.jpg: 1200x630, prawdziwy interfejs produktu i logo.
+scripts/generate-og.cjs: powtarzalne renderowanie grafiki z istniejących assetów.
+tests/seo.test.mjs: kontrola wygenerowanego HTML, grafik, indeksowania i grafu.
+firebase.json: cleanUrls, trailingSlash=false, przekierowania HTTP 301/302.
+firebase.staging.json: dodatkowy X-Robots-Tag: noindex, nofollow.
+Legacy /engineering-support ma noindex i poprawny lang=en; wykluczony z sitemap.
+Naprawiono istniejący błąd typów card.titleLines na stronie wdrożeń bez zmiany treści.
+
+METADANE STRONY GŁÓWNEJ
+Title: Usterka.net – Program do zgłoszeń i system CMMS
+Description: Usterka.net to system CMMS do obsługi zgłoszeń, zleceń serwisowych, urządzeń i przeglądów. Usprawnij utrzymanie ruchu i pracę techników.
+Docelowy canonical: https://www.usterka.net/
+HTML lang=pl, Schema.org inLanguage=pl-PL, og:locale=pl_PL.
+Produkcja robots: index, follow, max-image-preview:large.
+Theme-color: #047BEB.
+OG title: Usterka.net – System CMMS i obsługa zgłoszeń
+OG description: Zarządzaj zgłoszeniami, serwisem, urządzeniami i przeglądami w jednym systemie.
+OG image docelowo: https://www.usterka.net/og/usterka-home.jpg
+OG alt: Usterka.net – system CMMS do zarządzania serwisem
+X title: Usterka.net – System CMMS
+X description: Zgłoszenia, zlecenia serwisowe, urządzenia i przeglądy w jednym miejscu.
+X card: summary_large_image.
+
+SCHEMA.ORG
+Organization: Software Partner sp. z o.o. — nazwa i kontakt pochodzą z istniejącej publicznej polityki prywatności. URL identyfikuje oficjalną stronę oferowanego produktu. Nie wykonywano niezależnego audytu KRS. Nie dodano niepotwierdzonych profili społecznościowych organizacji.
+WebSite, SoftwareApplication (BusinessApplication / CMMS), WebPage; powiązania przez @id.
+Identyfikatory produkcyjne: https://www.usterka.net/#organization, #website, #software, #webpage.
+FAQPage jest typem tego samego WebPage i zawiera istniejące pytania/odpowiedzi z widocznego komponentu FAQ.
+BreadcrumbList na zagnieżdżonych stronach; Article/BlogPosting na istniejących publikacjach; ProfilePage/Person na istniejącym profilu autora. Istniejące dane autora zachowano, nie prowadzono zewnętrznej weryfikacji jego osiągnięć.
+Brak dodanych Offer, Review, AggregateRating, certyfikatów lub niepotwierdzonych platform. Nie dodano nowych statystyk klientów. Istniejące liczby w case studies wymagają potwierdzenia biznesowego przez właściciela.
+Brak Offer/Review może oznaczać brak kwalifikacji do niektórych rozszerzonych wyników SoftwareApplication; nie należy uzupełniać tego fikcyjnymi danymi.
+
+STAGING I PRODUKCJA
+Domyślne npm run build generuje staging https://usterka-lp.web.app, noindex, nofollow oraz pustą sitemapę. Canonical i @id stagingu używają jego własnego hosta; nie wskazują starego Webflow.
+Robots stagingu pozwala pobrać stronę, aby robot zobaczył noindex. Disallow:/ mógłby uniemożliwić odczyt noindex, dlatego go nie stosujemy. Firebase dodaje również nagłówek noindex dla zasobów.
+Staging: npm run build; npm run test:seo; firebase deploy --config firebase.staging.json --project usterka-lp --only hosting --non-interactive.
+Po fizycznym potwierdzeniu konfiguracji www produkcyjny build:
+SEO_ENV=production SEO_SITE_URL=https://www.usterka.net SEO_DOMAIN_CONFIRMED=true npm run build
+SEO_ENV=production SEO_SITE_URL=https://www.usterka.net SEO_DOMAIN_CONFIRMED=true npm run test:seo
+Flagę potwierdzenia wykorzystano lokalnie do testu produkcyjnej konfiguracji; nie stanowi to potwierdzenia migracji domeny.
+Produkcja ma 17 adresów w sitemap, bez legacy, logowania, przekierowań i 404; robots wskazuje sitemapę. Brak sztucznych lastmod.
+Nie publikować produkcyjnego buildu z konfiguracją stagingową — jej nagłówek noindex blokuje indeksowanie również na domenie niestandardowej.
+Nie publikować indeksowalnej produkcji na obecnym publicznym stagingu bez rozwiązania reguł per host. Statyczne HTML i nagłówki Firebase są wspólne dla hostów tego samego wdrożenia. Docelowa architektura powinna oddzielać staging lub zapewniać noindex dla technicznych hostów na warstwie obsługującej host. Należy zweryfikować również automatyczny techniczny host produkcji.
+Przekierowanie domeny apex -> www i ewentualne stare ścieżki Webflow trzeba potwierdzić przed migracją. Przekierowania ścieżek znanych w repo są już w konfiguracji Firebase.
+
+TESTY
+npm run build: staging i produkcja przechodzą.
+npm run test:seo: kontroluje unikalne title/description, canonical, brak keywords, @graph i @id, odwołania organizacji/aplikacji, brak dodanych ratings/offers, obraz OG, sitemap, 404/legacy noindex, nagłówki i przekierowania Firebase oraz ochronę przed script breakout.
+npm run check: Astro + TypeScript bez błędów.
+npm --prefix functions test: 3 testy przechodzą; nie oznacza to gotowości usługi kalendarza.
+Repozytoryjne format:check wykazuje wcześniejsze niespójności formatowania w wielu plikach. Pliki nowej infrastruktury SEO zostały sformatowane. Nie wykonywano masowego formatowania całej aplikacji.
+Przeglądarka: 102 widoki (17 stron x 6 szerokości); kontrola przepełnień, brakujących obrazów i błędów JavaScript. Funkcjonalne API demo pozostaje niedostępne niezależnie od SEO.
+
+WERYFIKACJA ZEWNĘTRZNA PO MIGRACJI
+1. Google Rich Results Test: https://search.google.com/test/rich-results — test strony głównej, wpisu blogowego i case study. Rozróżnić błędy od opcjonalnych pól i kwalifikacji do konkretnego wyniku. Dla stagingu można wkleić HTML zamiast zgłaszać go do indeksowania.
+2. Schema.org Validator: https://validator.schema.org/ — sprawdzić @graph, typy oraz referencje @id; przetestować również FAQ i profil autora.
+3. Google Search Console: zweryfikować własność domeny DNS, zgłosić https://www.usterka.net/sitemap.xml, wykonać inspekcję URL i sprawdzić wybrany canonical, robots, indeksowanie, CWV. Przy przenosinach sprawdzić stare adresy z Webflow.
+4. Bing Webmaster Tools: https://www.bing.com/webmasters/ — zweryfikować domenę, przesłać sitemapę i skontrolować pobieranie stron.
+5. Facebook Sharing Debugger: https://developers.facebook.com/tools/debug/ — pobrać ponownie www URL i potwierdzić grafikę 1200x630, teksty i 200 dla JPEG.
+6. Potwierdzić 301 dla alternatywnego hosta, 404 dla nieistniejących tras, noindex na technicznych/preview hostach, index na www; sprawdzić /kontakt i CTA.
+Nie wykonywano zgłoszenia do Search Console/Bing, zmiany DNS ani zewnętrznej walidacji rich results w tej implementacji.
+
+POZOSTAŁE BLOKADY
+Aktualizacja 2026-10-18: demoBooking i contactForm zostały wdrożone po naprawieniu uprawnień Cloud Build. Staging ma oba rewrite /api/demo i /api/contact. Odczyt wolnych terminów z kalendarza m.czepiela@sppro.io potwierdzony przez /api/demo (HTTP 200). Integracja używa IAM signJwt i delegacji Workspace bez klucza JSON. Wysyłka zaproszenia w pełnym teście rezerwacji pozostaje niezweryfikowana.
+
+KOLEJNE STRONY — BEZ AUTOMATYCZNEGO TWORZENIA
+/system-cmms jest teraz przekierowaniem do sekcji home; warto zastąpić je pełną stroną z rzeczywistymi funkcjami i zastosowaniami.
+/utrzymanie-ruchu, /zlecenia-serwisowe, /przeglady-techniczne: najpierw sprawdzić intencje użytkowników i istniejące artykuły, aby nie dublować treści.
+/zarzadzanie-nieruchomosciami: uwzględnić istniejące /program-dla-zarzadcow-nieruchomosci i case study dla wspólnot; wybrać jeden adres i mapę przekierowań.
+llms.txt jest poprawionym, eksperymentalnym opisem produktu, bez obietnic poprawy rankingu AI.
+
+AKTUALIZACJA 2026-10-26
+Domena www jest produkcyjna. Dawne instrukcje stagingu na projekcie usterka-lp
+nie obowiązują: ten projekt obsługuje teraz publiczne www.usterka.net.
+Produkcja: npm run deploy:production. firebase.json uruchamia verify:production
+przed publikacją. Zwykłe npm run build nadal jest bezpiecznym buildem staging,
+którego nie wolno publikować na produkcyjnym projekcie.
+Reguły przekierowań: firebase.json; Astro czyta tę samą listę. Nie dodawaj
+przekierowań artykułów bez potwierdzenia odpowiadającej im treści.
+Aktualne wyniki i ograniczenia: docs/audyt-seo-geo-2026-10-26.txt.
+
+Public domain update (2026-10-26):
+- Astro site, default SEO origin and local consent/demo API proxies use https://www.usterka.net.
+- Local/default builds remain noindex; production indexing still requires the explicit production build and verification flag.
+- Functions origin defaults and CAPTCHA hostname configuration no longer accept Firebase technical domains. The deployed ALLOWED_ORIGINS secret is separate runtime configuration and must contain the custom domain.
+- Firebase project ID usterka-lp remains an infrastructure identifier, not a public canonical URL.

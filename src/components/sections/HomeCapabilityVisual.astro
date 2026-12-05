@@ -1,0 +1,175 @@
+---
+interface Props { kind: "tree" | "qr" | "schedule" | "dashboard"; }
+const { kind } = Astro.props;
+const descriptions = {
+  tree: "Przykładowa struktura zasobów: organizacja, budynek i urządzenie.",
+  qr: "Skanowanie kodu QR przypisanego do urządzenia w terenie.",
+  schedule: "Ilustracja harmonogramu z przeglądem zakończonym i nadchodzącym terminem.",
+  dashboard: "Przykładowy panel raportowania: 72 zgłoszenia, 54 wykonane, 18 w toku; wykresy statusów i prac w tygodniu.",
+};
+---
+
+<div class:list={["visual-stage", `visual-stage--${kind}`]} role="img" aria-label={descriptions[kind]}>
+  <div class="visual-content" aria-hidden="true">
+    {kind === "tree" && (
+      <div class="ui-card tree-card">
+        <div class="tree-row root">
+          <span class="icon-tile primary"><img src="/home-capabilities/building.svg" alt="" width="18" height="24" /></span>
+          <div><small>STRUKTURA ZASOBÓW</small><strong>Twoja organizacja</strong></div>
+        </div>
+        <div class="tree-branch">
+          <div class="tree-row">
+            <span class="icon-tile muted"><img src="/home-capabilities/location.png" alt="" width="18" height="16" /></span>
+            <div><strong>Budynek A</strong><span class="subtext">Wrocław · obiekt</span></div>
+          </div>
+          <div class="tree-branch nested">
+            <div class="tree-row">
+              <span class="icon-tile light"><img src="/home-capabilities/equipment.svg" alt="" width="16" height="16" /></span>
+              <div><strong>Centrala wentylacyjna</strong><span class="subtext">Urządzenie · historia serwisowa</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    )}
+    {kind === "qr" && (
+      <div class="qr-composition">
+        <img class="qr-photo" src="/case-study-maintenance-line-qr-closeup.webp" alt="Maszyna produkcyjna z grawerowaną tabliczką QR zamocowaną obok napędu" width="1600" height="2131" loading="lazy" decoding="async" />
+        <div class="qr-label"><img src="/home-capabilities/qr.png" width="35" height="40" alt="" /><div><strong>Skanuj i zgłoś</strong><span>Bez zakładania konta</span></div></div>
+      </div>
+    )}
+    {kind === "schedule" && (
+      <div class="ui-card schedule-card">
+        <div class="panel-heading"><strong>Harmonogram</strong><span class="blue-pill">System CMMS</span></div>
+        <div class="schedule-row">
+          <span class="icon-tile light"><img src="/home-capabilities/calendar.svg" alt="" width="14" height="16" /></span>
+          <div class="schedule-copy"><strong>Przegląd instalacji</strong><span class="subtext">10 września</span></div>
+          <span class="status done">Wykonano</span>
+        </div>
+        <div class="schedule-row upcoming">
+          <span class="icon-tile primary"><img src="/home-capabilities/clock.png" alt="" width="16" height="16" /></span>
+          <div class="schedule-copy"><strong>Serwis wentylacji</strong><span class="subtext">15 września</span></div>
+          <span class="status next">Za 3 dni</span>
+        </div>
+        <div class="schedule-footer"><span class="notification-dot"></span>Przypomnienie zostanie wysłane automatycznie</div>
+      </div>
+    )}
+    {kind === "dashboard" && (
+      <div class="ui-card dashboard-card">
+        <div class="panel-heading dashboard-heading"><div class="dashboard-title"><span class="icon-tile primary"><img src="/home-capabilities/chart.svg" width="24" height="24" alt="" /></span><strong>Przegląd prac</strong></div><span class="period">Ten miesiąc</span></div>
+        <div class="dashboard-stats">
+          <div><span>Zgłoszenia</span><strong>72</strong></div>
+          <div><span>Wykonane</span><strong>54</strong></div>
+          <div><span>W toku</span><strong>18</strong></div>
+        </div>
+        <div class="dashboard-charts">
+          <div class="chart-panel"><strong>Status zgłoszeń</strong><div class="donut"><div><b>75%</b><span>wykonano</span></div></div><div class="chart-legend"><span><i></i>Wykonane</span><span><i></i>W toku</span></div></div>
+          <div class="chart-panel"><strong>Prace w tygodniu</strong><div class="bar-chart">{[["Pn", 45], ["Wt", 70], ["Śr", 54], ["Cz", 90], ["Pt", 65]].map(([day, height]) => (<div class="bar-column"><div class="bar-track"><span style={`height: ${height}%`}></span></div><span>{day}</span></div>))}</div></div>
+        </div>
+        <div class="dashboard-footer"><span>Wszystkie lokalizacje</span><span>Dane przykładowe</span></div>
+      </div>
+    )}
+  </div>
+</div>
+
+<style>
+  .visual-stage { container-type: inline-size; position: relative; display: flex; align-items: center; justify-content: center; padding: 28px; border-radius: 32px; background: #E6F2FD; overflow: hidden; }
+  .visual-content { width: 100%; min-width: 0; position: relative; }
+  .ui-card { background: #fff; border: 1px solid #047beb0d; border-radius: 24px; box-shadow: 0 22px 35px -18px #25486c55; color: #334155; }
+  .icon-tile { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; border-radius: 12px; }
+  .icon-tile img { display: block; object-fit: contain; max-width: 24px; max-height: 24px; }
+  .primary { background: #047BEB; box-shadow: 0 5px 12px #047beb22; }
+  .light { background: #E6F2FD; }
+  .muted { background: #F1F5F9; }
+  .subtext { display: block; margin-top: 4px; color: #999; font-size: 11px; line-height: 1.4; }
+  .tree-card { padding: 32px 28px; }
+  .tree-row { display: flex; align-items: center; gap: 16px; }
+  .tree-row strong { display: block; font-size: 14px; line-height: 1.4; }
+  .root .icon-tile { width: 56px; height: 56px; border-radius: 16px; }
+  .root strong { font-size: 17px; }
+  .root small { display: block; margin-bottom: 5px; color: #999; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+  .tree-branch { position: relative; margin: 24px 0 0 27px; padding-left: 28px; border-left: 2px solid #d5e8ff; }
+  .tree-branch > .tree-row::before { content: ""; position: absolute; left: 0; top: 22px; width: 20px; height: 2px; background: #d5e8ff; }
+  .nested { margin-left: 21px; margin-top: 20px; }
+  .nested .tree-row strong { font-size: 12px; }
+  .nested .subtext { font-size: 10px; }
+  .qr-composition { position: relative; padding-bottom: 12px; }
+  .qr-photo { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: 24px; box-shadow: 0 22px 35px -18px #25486c88; }
+  .qr-label { position: absolute; left: -12px; bottom: -8px; display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid #E2E8F0; background: white; border-radius: 16px; box-shadow: 0 12px 25px -12px #25486c55; }
+  .qr-label > img { width: 35px; height: 40px; }
+  .qr-label strong { display: block; font-size: 15px; color: #047BEB; }
+  .qr-label span { display: block; margin-top: 4px; font-size: 11px; color: #64748B; }
+  .schedule-card { padding: 28px 24px; }
+  .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 30px; }
+  .panel-heading > strong { text-transform: uppercase; letter-spacing: 1px; font-size: 11px; }
+  .blue-pill { padding: 5px 9px; border-radius: 20px; background: #047BEB; font-size: 9px; color: #fff; white-space: nowrap; }
+  .schedule-row { display: flex; align-items: center; gap: 12px; padding: 14px 12px; border: 1px solid #E2E8F0; background: #F8FAFC; border-radius: 14px; }
+  .schedule-copy { flex: 1; min-width: 0; }
+  .schedule-copy strong { display: block; font-size: 12px; }
+  .status { font-size: 9px; font-weight: 700; border-radius: 20px; padding: 5px 7px; white-space: nowrap; }
+  .done { background: #e8f8ef; color: #15803d; }
+  .next { background: #E6F2FD; color: #047BEB; }
+  .upcoming { margin: 20px -8px 0; background: #fff; border: 2px solid #047BEB; box-shadow: 0 8px 16px -10px #25486c66; }
+  .schedule-footer { display: flex; align-items: center; gap: 7px; margin-top: 26px; color: #999; font-size: 10px; line-height: 1.5; }
+  .notification-dot { width: 6px; height: 6px; flex: none; background: #047BEB; border-radius: 50%; }
+  .dashboard-card { padding: 24px 20px 18px; }
+  .dashboard-heading { margin-bottom: 22px; }
+  .dashboard-title { display: flex; align-items: center; gap: 10px; }
+  .dashboard-title strong { font-size: 13px; }
+  .dashboard-title .icon-tile { width: 32px; height: 32px; border-radius: 9px; }
+  .period { font-size: 9px; color: #64748B; background: #F1F5F9; border-radius: 6px; padding: 6px 8px; }
+  .dashboard-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .dashboard-stats > div { padding: 12px; border-radius: 12px; border: 1px solid #edf2f8; background: #E6F2FD; }
+  .dashboard-stats span { display: block; color: #64748B; font-size: 10px; }
+  .dashboard-stats strong { display: block; margin-top: 6px; color: #334155; font-size: 28px; line-height: 1.1; letter-spacing: -1px; }
+  .dashboard-stats > div:nth-child(2) strong { color: #047BEB; }
+  .dashboard-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+  .chart-panel { min-width: 0; border: 1px solid #E2E8F0; border-radius: 12px; padding: 14px 10px; }
+  .chart-panel > strong { display: block; font-size: 10px; }
+  .donut { width: 96px; aspect-ratio: 1; margin: 16px auto 12px; border-radius: 50%; background: conic-gradient(#047BEB 0 75%, #cfe5ff 75% 100%); padding: 12px; }
+  .donut > div { background: #fff; border-radius: 50%; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+  .donut b { font-size: 21px; line-height: 1.1; }
+  .donut span { font-size: 8px; color: #999; margin-top: 3px; }
+  .chart-legend { display: flex; justify-content: center; gap: 8px; font-size: 8px; color: #64748B; }
+  .chart-legend span { display: flex; align-items: center; gap: 4px; }
+  .chart-legend i { display: block; width: 5px; height: 5px; border-radius: 50%; background: #047BEB; }
+  .chart-legend span:last-child i { background: #cfe5ff; }
+  .bar-chart { display: flex; gap: 8px; height: 128px; margin-top: 14px; background: repeating-linear-gradient(to top, transparent 0 31px, #f3f5f8 31px 32px); }
+  .bar-column { display: flex; flex-direction: column; flex: 1; min-width: 0; gap: 6px; align-items: center; }
+  .bar-track { display: flex; align-items: flex-end; width: 100%; flex: 1; }
+  .bar-track span { width: 100%; border-radius: 4px 4px 0 0; background: #047BEB; }
+  .bar-column:nth-child(odd) .bar-track span { background: #8ec5fb; }
+  .bar-column > span { font-size: 8px; color: #999; }
+  .dashboard-footer { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 16px; color: #999; font-size: 9px; }
+  @media (max-width: 479px) { .visual-stage { padding: 18px; border-radius: 24px; } }
+  @container (max-width: 400px) {
+    .ui-card { border-radius: 18px; }
+    .tree-card { padding: 26px 18px; }
+    .tree-row { gap: 10px; }
+    .root strong { font-size: 15px; }
+    .tree-branch { padding-left: 18px; margin-left: 20px; }
+    .tree-branch > .tree-row::before { width: 12px; }
+    .nested { margin-left: 10px; }
+    .icon-tile { width: 36px; height: 36px; border-radius: 10px; }
+    .root .icon-tile { width: 44px; height: 44px; }
+    .schedule-card { padding: 32px 16px; }
+    .schedule-row { gap: 8px; padding: 12px 8px; }
+    .schedule-copy strong { font-size: 10px; }
+    .status { font-size: 8px; padding: 4px; }
+    .subtext { font-size: 9px; }
+    .dashboard-card { padding: 18px 12px 14px; }
+    .dashboard-stats > div { padding: 10px 8px; }
+    .dashboard-stats strong { font-size: 24px; }
+    .dashboard-stats span { font-size: 9px; }
+    .chart-panel { padding: 12px 6px; }
+    .donut { width: 80px; padding: 10px; }
+    .bar-chart { height: 110px; gap: 6px; }
+    .chart-legend { gap: 4px; font-size: 7px; }
+    .dashboard-title strong { font-size: 11px; }
+  }
+  @media (max-width: 479px) {
+    .visual-stage { border-radius: 24px; padding: 6%; min-height: 340px; aspect-ratio: auto; }
+    .qr-label { left: -4px; padding: 12px 14px; gap: 10px; }
+    .qr-label > img { width: 28px; height: 32px; }
+    .qr-label strong { font-size: 13px; }
+  }
+</style>

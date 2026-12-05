@@ -1,0 +1,180 @@
+AUDYT USTERKA LP — 18.10.2026
+Zakres: repozytorium i wdrożony staging https://usterka-lp.web.app.
+Audyt obejmuje przegląd kodu, HTTP, metadanych, zasobów, interakcji i rezerwację testową.
+Nie stanowi certyfikacji WCAG ani prawnej oceny zgodności GDPR.
+
+WYNIK TESTÓW
+- Astro/TypeScript: 0 błędów, 0 ostrzeżeń, 2 wskazówki w testach. Build poprawny.
+- 24 testy: 12 frontend/SEO/zgody, 12 backend/kalendarz/CAPTCHA — wszystkie przechodzą.
+- 43 publiczne adresy HTTP, w tym wszystkie wygenerowane trasy, przekierowania, login,
+  rejestracja i kontrolny nieistniejący adres. Trasy docelowe 200, nieistniejąca 404.
+  Jeden przejściowy timeout pobierania artykułu; ta sama strona następnie poprawna w przeglądarce.
+- Statyczny skan wszystkich linków lokalnych i kotwic: brak brakujących celów.
+- Wszystkie obrazy HTML mają atrybut alt; nie jest to ocena jakości każdego opisu.
+- RWD: 18 stron treści sprawdzonych na 320 px; główne strony także na 768/1440 px,
+  artykuły i wdrożenia na 1440 px, home/kontakt dodatkowo 390 px. Brak poziomego overflow strony.
+  Panel zgód przy 320 px przewija się wewnątrz ekranu. To test Chrome, nie fizycznych urządzeń/iOS.
+- Menu mobilne otwiera się i zamyka po przejściu do sekcji; FAQ rozwija odpowiedź.
+- Cennik roczny: START 79 -> 71,1 PLN/miesiąc, 853,2 PLN/rok. Rejestracja otwiera właściwy formularz.
+- CTA: zinwentaryzowano cele we wszystkich HTML; sprawdzono HTTP i kotwice, kluczowe ścieżki
+  kliknięto w przeglądarce. Nie oznacza to ręcznego kliknięcia każdej kopii linku na każdej stronie.
+- Demo: realne sloty; wybór, zmiana, blokada pustego formularza, udana rezerwacja.
+  Test 22.10.2026 15:00–15:30 Europe/Warsaw, oznaczony TEST TECHNICZNY — audyt Usterka LP.
+  Klient potwierdził odbiór wiadomości na podany adres i pokazał zaproszenie oraz przycisk Meet.
+  Slot zniknął z API. Ponowny POST przed wdrożeniem CAPTCHA: HTTP 409, brak drugiej rezerwacji.
+  SMTP dla konsultanta zakończone bez błędu (Promise.all); odbioru w jego skrzynce nie sprawdzano.
+  Spotkanie testowe pozostaje w kalendarzu — nie wykonano anulowania.
+
+P1 — POPRAWKI PRZED WIĘKSZYM RUCHEM
+1. Rezerwacje nie mają atomowej blokady terminu.
+   functions/index.ts: getAvailableDemoSlots -> createCalendarEvent są oddzielnymi operacjami.
+   Dwa równoczesne żądania mogą oba zobaczyć wolny slot. To ustalenie z kodu,
+   nie test obciążeniowy na kalendarzu konsultanta. Dodać transakcję/blokadę slotu w Firestore,
+   idempotency key rezerwacji oraz obsługę wygaśnięcia blokady.
+2. Częściowy sukces rezerwacji jest traktowany jako porażka całości.
+   Calendar event powstaje przed sendDemoEmails. Awaria SMTP zwraca 500, ale wydarzenie zostaje.
+   Ponowienie trafia w zajęty slot. Dodać trwały stan rezerwacji i kolejkę/outbox ponawiającą mail.
+   requestId konferencji nie jest idempotencją utworzenia wydarzenia.
+3. Zależności mają zgłoszenia bezpieczeństwa z npm audit --omit=dev:
+   frontend/build: 21 pozycji (1 critical, 15 high, 4 moderate, 1 low);
+   backend: 18 (2 critical, 4 high, 12 moderate).
+   Dotyczy m.in. Astro, Nodemailer, proxy-addr i websocket-driver. Są to zgłoszenia dla
+   drzewa zależności, a nie potwierdzone exploity tej aplikacji. Staging jest statyczny,
+   więc scenariusze Astro SSR nie działają tu tak jak na serwerze SSR. Aktualizować osobno
+   backend i toolchain, ocenić osiągalność podatnych funkcji, wykonać regresję; bez audit fix --force.
+4. Formularz kontaktowy gubi telefon.
+   Pole phone istnieje w UI, ale nie jest dodawane do payloadu JS ani modelu e-maila backendu.
+   Dodać walidację, przekazanie i wyświetlenie w mailu do konsultanta.
+5. Potwierdzenie formularza kontaktowego ma obcy branding i język.
+   functions/emailTemplates.ts: teksty SP Professionals, język angielski i link do
+   spprofessionals.io/engineering-support; functions/index.ts: nazwa nadawcy SP Professionals.
+   Szablon demo jest polski i poprawny. Przepisać osobno szablon kontaktowy dla Usterki.
+
+P2 — KONWERSJA, ANALITYKA, DOSTĘPNOŚĆ
+6. Niepełny pomiar CTA i brak zdarzenia potwierdzonej konwersji.
+   Brakuje oznaczeń m.in. środkowej sekcji home, linku Porozmawiaj o wdrożeniu,
+   demo w stopce, części linków tabel cenowych i Umów spotkanie online.
+   Zdarzenie cta_click nie potwierdza udanego formularza ani rezerwacji.
+   Dodać demo_booking_success/contact_success wyłącznie po sukcesie API i przy zgodzie,
+   etapy wyboru terminu/formularza, kody błędów bez danych osobowych; w GA4 skonfigurować
+   wymiary cta_location/cta_label i key events. Ustawień konta GA4 nie audytowano.
+7. Kontrast białego tekstu na #047BEB wynosi około 4,17:1.
+   Dla zwykłego tekstu WCAG AA wymaga 4,5:1. Małe przyciski/nawigacja nie spełniają tego
+   progu. Użyć ciemniejszego tokenu marki (np. #0362BC) dla tła z małym białym tekstem;
+   zachować główny kolor marki w dekoracjach. Również niebieskie małe linki na bieli wymagają uwagi.
+8. Formularze nie mają timeoutu fetch; problem sieci może długo pozostawić przycisk zajęty.
+   Dodać AbortSignal timeout, zachowanie danych, osobne komunikaty CAPTCHA/sieć/konflikt.
+   CAPTCHA loader ma własny timeout. Nie wyrzucać użytkownika z kroku danych przy każdym błędzie.
+9. Zakładki dni mają role tab, ale brak kompletnej nawigacji strzałkami i zarządzania tabindex.
+   Dodać obsługę Left/Right/Home/End lub zastosować prostą grupę przycisków wyboru daty.
+10. Drobne błędy tekstów: "10 terminy", "13 terminy" zamiast "terminów".
+    Walidacja backendu kontaktowego zwraca błędy po angielsku. Native required jest zależne
+    od języka przeglądarki — to inne zjawisko niż angielski tekst własnego backendu.
+11. /engineering-support jest nadal publiczną stroną po angielsku, z marką SP Professionals.
+    Ma noindex i nie jest częścią głównej nawigacji, ale nie spełnia celu "cały copy po polsku".
+    Wycofać trasę albo zastąpić uzgodnioną polską treścią.
+12. Wybrane plany i okres rozliczeniowy nie są przenoszone przez CTA do formularza/rejestracji.
+    Wszystkie START/BUSINESS prowadzą do tego samego /register bez kontekstu. Uzgodnić
+    obsługiwane parametry z aplikacją docelową; nie dodawać przypadkowych parametrów.
+
+SZYBKOŚĆ I SEO / GEO
+- Astro SSG, lokalny Geist WOFF2, brak frameworka UI w przeglądarce, mały kontroler zgód
+  (2,4 KB gzip), leniwe ładowanie wielu grafik — dobry punkt wyjścia.
+- HTML home ok. 234 KiB bez kompresji, 42,4 KiB gzip w lokalnym pomiarze; inline CSS ~157 KB.
+  build.inlineStylesheets="always" osadza całe style w kolejnych dokumentach.
+  Rozważyć osobny hashowany CSS z cache i mały critical CSS; zmierzyć przed/po.
+- Część grafik wdrożeń ma 290–392 KiB; brakuje responsywnych wariantów srcset na tych trasach.
+  Niektóre img bez width/height mają rozmiary w CSS: sam brak atrybutów nie dowodzi CLS.
+- HTML serwowany z Cache-Control max-age=3600. W używanym profilu Chrome stary cache
+  przekierowań powodował ERR_TOO_MANY_REDIRECTS dla /kontakt, podczas gdy świeży HTTP 200
+  i adres z parametrem audytu działały. Nie potwierdzono aktualnej pętli po stronie serwera.
+  Ujednolicić cache HTML i politykę przekierowań, aby ograniczyć stare wersje po deployu.
+- PageSpeed API zwróciło 429 quota exceeded. Nie podaję wyniku Lighthouse ani CWV.
+  Pomiary HTTP nie są pomiarem LCP/INP/CLS. Potrzebny lab mobile + dane terenowe po publikacji.
+- Metadane, pojedynczy H1 na stronach treści, JSON-LD, OG i sitemap przechodzą testy.
+  Staging jest celowo noindex (HTML i X-Robots-Tag). Publikacja na www wymaga jawnego
+  buildu production, potwierdzenia domeny oraz produkcyjnego configu hostingu.
+- Treść jest dostępna w HTML i ma definicje produktu, FAQ oraz autora artykułów.
+  Nie można zagwarantować cytowania w systemach AI; warto rozwijać konkretne przykłady
+  wdrożeń i zweryfikowane dane, bez wymyślonych statystyk lub ocen Schema.org.
+- Nagłówki: jest HSTS; nie skonfigurowano CSP, X-Content-Type-Options,
+  Referrer-Policy ani frame-ancestors. Wprowadzić CSP najpierw report-only z uwzględnieniem
+  inline script/CSS, reCAPTCHA i opcjonalnych trackerów.
+
+ZGODY I OCHRONA FORMULARZY
+- Własny panel, odrzucenie, wersjonowanie, potwierdzenia w Firestore i TTL aktywne.
+  GA/Clarity startują po zatwierdzonej zgodzie; reklamy wyłączone. Brak zgody nie blokuje demo.
+- Reguły Firestore zabraniają bezpośredniego odczytu/zapisu z klienta.
+- Limity zapytań formularzy są per instancja, bazują na IP; nie są globalnym limitem.
+  Origin/CORS nie jest ochroną przed klientem serwerowym. Publiczny GET slotów nie ma limitu.
+  Uzupełnić monitoring kosztów i globalne ograniczenia przy wzroście ruchu.
+- CAPTCHA dodana w trakcie audytu na prośbę użytkownika: oddzielny klucz Enterprise,
+  kontrola action/hostname/valid/score, fail closed, skrypt dopiero na submit.
+  Testy jednostkowe odrzucenia błędnych tokenów przechodzą; stan wdrożenia/testu live poniżej.
+- Formalności organizacyjne: procedury retencji w skrzynkach i kalendarzu, obsługa żądań,
+  umowy z dostawcami i transfery wymagają osobnego przeglądu; sam baner nie kończy GDPR.
+
+ZMIANY WYKONANE NA PROŚBĘ UŻYTKOWNIKA W TRAKCIE AUDYTU
+- E-mail demo: biały kafel znaku, niebieskie koło i biały napis z oryginalnych ścieżek logo.
+  Raster PNG dla zgodności klientów pocztowych; skrypt odtwarzania scripts/generate-email-logo.mjs.
+  Funkcja demoBooking z nowym logo wdrożona; CLI ostrzega o nieustawionej polityce cleanup obrazów.
+- Stopka: usunięte System CMMS oraz Dla zarządców nieruchomości, przekierowania zachowane.
+- Dodana ochrona reCAPTCHA i informacje przy formularzach oraz w politykach.
+
+ŹRÓDŁA KRYTERIÓW
+https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html
+https://developers.google.com/search/docs/appearance/core-web-vitals
+https://docs.cloud.google.com/recaptcha/docs/create-assessment-website
+
+PRIORYTET WDRAŻANIA
+1. CAPTCHA: wdrożona; test kontaktu live przeszedł, demo bez tokenu odrzucone HTTP 403.
+2. Atomowe rezerwacje, idempotencja i obsługa częściowych awarii.
+3. Telefon i polskie e-maile kontaktowe; aktualizacja zależności z regresją.
+4. Pełny pomiar CTA i konwersji, kontrast i klawiatura.
+5. Wydzielenie CSS, responsive images, właściwy pomiar szybkości, publikacja www.
+
+AKTUALIZACJA PO PORZĄDKACH I WDROŻENIU HOSTINGU
+- Usunięto 24 nieużywane pliki źródłowe; consent.js zachowany.
+- 42 nieużywane assety (5,4 MiB) przeniesiono do design/archive-assets poza hosting.
+  To redukcja paczki wdrożeniowej, nie pomiar transferu pojedynczej wizyty.
+- Zdjęcia wdrożeń: responsywne WebP 480/768/1200 px, jakość 80, lazy loading.
+  Przykład zdjęcia hali: 392 KB źródła -> 177/96/48 KB.
+- Przywrócono cztery niebieskie ikony stabilności (#047BEB), niezależnie od szarego
+  wypełnienia źródłowych SVG. Potwierdzono wizualnie na Firebase po wdrożeniu.
+- Karty komunikacji i zdjęć przesunięto nad opis systemu zgodnie z prośbą.
+- Check: 0 błędów, ostrzeżeń i hints; build poprawny; 24 testy przeszły.
+- Problemy rezerwacji atomowych, częściowych awarii i pozostałe wskazane wyżej
+  nadal wymagają osobnych poprawek; porządki nie oznaczają ich rozwiązania.
+
+AKTUALIZACJA 2026-10-19 — wdrożone lokalnie, publikacja oczekuje na logowanie
+1. Rezerwacje: transakcyjna blokada slotu, requestId, deterministyczny Calendar ID,
+   odzyskiwanie statusu, osobne flagi SMTP i worker ponawiania. Test rzeczywistego
+   Firestore: 20 równoległych prób -> jeden zwycięzca.
+2. Kontakt: telefon w wiadomości konsultanta; polskie szablony Usterki.
+3. Analityka: jawna lista CTA/nav/FAQ/sekcji, konwersje po API, zgodność ze zgodą.
+   Pełny zakres i wyniki: ANALYTICS_TRACKING_PLAN.md.
+4. Formularze: timeouty, utrzymanie danych po błędzie, status pending i ponowienie.
+5. Dostępność: przyciemnione małe CTA/linki, natywne przyciski dnia i aria-pressed,
+   polska odmiana liczby terminów; Space sprawdzony w Chrome.
+6. Zależności zaktualizowane; audyty npm po aktualizacji: 0 podatności.
+   Nagłówki bezpieczeństwa w konfiguracji, rozszerzony CSP tylko report-only.
+7. CSS w osobnych zasobach; immutable cache hashy, HTML revalidate,
+   kolejność nagłówków zachowuje cache obrazów.
+8. /engineering-support wycofane przekierowaniem 301 do polskiego Enterprise.
+
+OGRANICZENIA / DO DOKOŃCZENIA PO LOGOWANIU
+- Firebase CLI i gcloud odrzuciły odświeżenie tokenów. Nie opublikowano nowego
+  zestawu zmian ani nie włączono TTL demoBookings/demoSlots.
+- Po deployu potrzebny nowy test E2E obu formularzy z SMTP/Calendar oraz
+  potwierdzenie odbioru zdarzeń w GA4 DebugView. Lokalne testy emisji nie dowodzą
+  odbioru w GA4 ani doręczenia nowej wersji e-maili.
+- Integracja konwersji aplikacji app2 i jej cross-domain poza tym repozytorium.
+- SMTP nie gwarantuje exactly-once; awaria między wysłaniem i zapisem flagi może
+  powtórzyć e-mail. Brak automatycznego zwalniania slotu po ręcznym anulowaniu.
+
+AKTUALIZACJA WDROŻENIA 2026-10-19
+Backend i hosting opublikowane, harmonogram ENABLED, TTL ACTIVE.
+Test live rezerwacji: 21.10.2026 15:00–15:30, jeden rekord confirmed,
+customerSent/ownerSent=true; slot znika z dostępności. Kontakt: sukces API/UI.
+Analityka emituje obie konwersje; odbiór GA4 blokowany lokalnie przez
+ERR_BLOCKED_BY_CLIENT. Szczegóły w końcowej sekcji ANALYTICS_TRACKING_PLAN.md.

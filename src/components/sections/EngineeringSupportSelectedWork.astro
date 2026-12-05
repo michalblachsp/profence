@@ -1,0 +1,278 @@
+---
+import { blogPosts } from "../../data/blogPosts";
+
+const items = [...blogPosts]
+  .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+  .slice(0, 3)
+  .map((post) => ({
+    ...post,
+    href: `/blog/${post.slug}`,
+    visual:
+      post.category === "Releases"
+        ? "delivery"
+        : post.category === "CI/CD"
+          ? "devices"
+          : "operations",
+  }));
+---
+
+<section
+  id="insights"
+  class="relative overflow-hidden border-b border-slate-200 bg-[#ffffff]"
+>
+  <div class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div
+      class="absolute left-[8%] top-8 h-56 w-56 rounded-full bg-[#047BEB]/8 blur-3xl"
+    >
+    </div>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-6 py-24 md:px-8 md:py-28">
+    <div
+      class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between"
+    >
+      <div class="max-w-[48rem]">
+        <p
+          class="text-[0.92rem] font-bold uppercase tracking-[0.16em] text-accent md:text-[1rem]"
+        >
+          Selected Insights
+        </p>
+        <h2 class="section-title mt-3 leading-[1.05] tracking-[-0.04em]">
+          Lessons from real delivery work.
+        </h2>
+        <p
+          class="mt-5 max-w-[44rem] text-[1.08rem] leading-[1.8] text-text-secondary"
+        >
+          We do not publish client work directly because much of it sits behind
+          NDA. Instead, we write about the patterns, tradeoffs, and lessons that
+          come out of real projects.
+        </p>
+      </div>
+
+      <a
+        href="/blog"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 transition hover:text-[#047BEB]"
+      >
+        <span>View all articles</span>
+        <svg
+          class="h-[13px] w-[11px]"
+          viewBox="0 0 12 14"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M1 7H10.75"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"></path>
+          <path
+            d="M6.5 2.75L10.75 7L6.5 11.25"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"></path>
+        </svg>
+      </a>
+    </div>
+
+    <div class="mt-12 grid gap-5 lg:grid-cols-3">
+      {
+        items.map((item) => (
+          <a
+            href={item.href}
+            class="selected-work-card group flex h-full cursor-pointer flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-[linear-gradient(180deg,#ffffff_0%,#f8fafc_100%)] p-6 shadow-[0_28px_80px_-52px_rgba(15,23,42,0.24)]"
+          >
+            <div class="selected-work-visual rounded-[22px] border border-[#E2E8F0] bg-white p-4">
+              {item.visual === "delivery" && (
+                <div class="selected-work-scene flex h-full rounded-[18px] bg-[linear-gradient(145deg,#0f172a_0%,#172554_100%)] p-5 text-white">
+                  <div class="w-full">
+                    <div class="flex items-center justify-between text-[0.78rem] font-semibold uppercase tracking-[0.14em] text-white/60">
+                      <span>Release Stability</span>
+                      <span>Article</span>
+                    </div>
+                    <div class="mt-5 grid grid-cols-[0.9fr_1.1fr] gap-4">
+                      <div class="rounded-[16px] border border-white/10 bg-white/5 p-4">
+                        <div class="text-[0.72rem] font-bold uppercase tracking-[0.14em] text-white/50">
+                          Risk
+                        </div>
+                        <div class="mt-3 h-2 rounded-full bg-white/10">
+                          <div class="h-2 w-[32%] rounded-full bg-[linear-gradient(90deg,#22c55e_0%,#38bdf8_100%)]" />
+                        </div>
+                        <div class="mt-5 flex items-end gap-2">
+                          <span class="h-10 w-5 rounded-full bg-white/10" />
+                          <span class="h-16 w-5 rounded-full bg-[#334155]" />
+                          <span class="h-12 w-5 rounded-full bg-[#475569]" />
+                          <span class="h-20 w-5 rounded-full bg-[#047BEB]" />
+                        </div>
+                      </div>
+                      <div class="rounded-[16px] border border-white/10 bg-white/5 p-4">
+                        <div class="flex items-center gap-2">
+                          <span class="h-2.5 w-2.5 rounded-full bg-[#22c55e]" />
+                          <span class="text-sm font-medium text-white/70">
+                            Practical lessons from production
+                          </span>
+                        </div>
+                        <div class="mt-4 space-y-2">
+                          <div class="h-9 rounded-[12px] bg-white/8" />
+                          <div class="h-9 rounded-[12px] bg-white/8" />
+                          <div class="h-9 rounded-[12px] bg-[linear-gradient(90deg,rgba(109,94,252,0.35)_0%,rgba(56,189,248,0.22)_100%)]" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {item.visual === "devices" && (
+                <div class="selected-work-scene grid h-full gap-3 md:grid-cols-[0.92fr_1.08fr]">
+                  <div class="h-full rounded-[18px] bg-[linear-gradient(180deg,#ecfeff_0%,#cffafe_100%)] p-4">
+                    <div class="flex h-20 items-center justify-center rounded-[16px] border border-[#a5f3fc] bg-white/65">
+                      <div class="relative h-11 w-11 rounded-[14px] border-2 border-[#0891b2] bg-[#ecfeff]">
+                        <span class="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-[#06b6d4]" />
+                        <span class="absolute left-1/2 top-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#67e8f9]" />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex h-full flex-col rounded-[18px] bg-[linear-gradient(180deg,#f8fafc_0%,#eef2ff_100%)] p-4">
+                    <div class="flex items-center justify-between">
+                      <span class="text-[0.72rem] font-bold uppercase tracking-[0.14em] text-slate-900/45">
+                        System Patterns
+                      </span>
+                      <span class="rounded-full bg-[#dcfce7] px-2 py-1 text-[0.72rem] font-semibold text-[#166534]">
+                        Guide
+                      </span>
+                    </div>
+                    <div class="mt-4 flex flex-1 flex-col justify-start space-y-3">
+                      <div class="flex items-center gap-3 rounded-[12px] bg-white p-3 shadow-[0_10px_30px_-24px_rgba(15,23,42,0.22)]">
+                        <span class="h-3 w-3 rounded-full bg-[#22c55e]" />
+                        <span class="h-2.5 flex-1 rounded-full bg-[#cbd5e1]" />
+                      </div>
+                      <div class="grid grid-cols-3 gap-2">
+                        <span class="h-10 rounded-[12px] bg-[#CDE5FB]" />
+                        <span class="h-10 rounded-[12px] bg-[#CDE5FB]" />
+                        <span class="h-10 rounded-[12px] bg-[#bae6fd]" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {item.visual === "operations" && (
+                <div class="selected-work-scene grid h-full gap-3 sm:grid-cols-[1.08fr_0.92fr]">
+                  <div class="h-full rounded-[18px] bg-[linear-gradient(180deg,#f8fafc_0%,#eef2ff_100%)] p-4">
+                    <div class="flex items-center justify-between rounded-[12px] border border-slate-200 bg-white px-3 py-3">
+                      <div class="h-2.5 w-20 rounded-full bg-[#cbd5e1]" />
+                      <div class="h-7 w-7 rounded-full bg-[#eef2ff]" />
+                    </div>
+                    <div class="mt-4 space-y-2">
+                      <div class="h-10 rounded-[12px] bg-[#e2e8f0]" />
+                      <div class="h-10 rounded-[12px] bg-[#CDE5FB]" />
+                      <div class="h-10 rounded-[12px] bg-[#e0e7ff]" />
+                    </div>
+                  </div>
+                  <div class="h-full rounded-[18px] bg-[linear-gradient(180deg,#f8f7ff_0%,#ede9fe_100%)] p-4">
+                    <div class="h-full rounded-[14px] bg-white/80 p-4">
+                      <div class="space-y-3">
+                        <div class="h-2.5 w-full rounded-full bg-[#CDE5FB]" />
+                        <div class="h-2.5 w-4/5 rounded-full bg-[#CDE5FB]" />
+                        <div class="h-2.5 w-3/5 rounded-full bg-[#CDE5FB]" />
+                        <div class="h-14 rounded-[14px] bg-[#CDE5FB]" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div class="mt-5 flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full border border-[#CDE5FB] bg-[#E6F2FD] px-3 py-1 text-[0.74rem] font-semibold uppercase tracking-[0.12em] text-[#047BEB]">
+                {item.category}
+              </span>
+            </div>
+
+            <h3 class="card-title mt-5 lg:min-h-[3.2em]">{item.title}</h3>
+
+            <p class="mt-4 text-[1.02rem] leading-[1.8] text-text-secondary lg:min-h-[4.8em]">
+              {item.description}
+            </p>
+
+            <div class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-slate-900 transition duration-300 group-hover:text-[#047BEB]">
+              <span>Read article</span>
+              <svg
+                class="selected-work-arrow h-[13px] w-[11px]"
+                viewBox="0 0 12 14"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M1 7H10.75"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M6.5 2.75L10.75 7L6.5 11.25"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .selected-work-card {
+    transition:
+      transform 260ms ease,
+      box-shadow 260ms ease,
+      border-color 260ms ease,
+      background 260ms ease;
+  }
+
+  .selected-work-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(109, 94, 252, 0.24);
+    box-shadow: 0 38px 90px -50px rgba(15, 23, 42, 0.28);
+    background: linear-gradient(180deg, #ffffff 0%, #f5f7ff 100%);
+  }
+
+  .selected-work-visual {
+    height: 280px;
+    transition:
+      transform 260ms ease,
+      border-color 260ms ease,
+      box-shadow 260ms ease;
+  }
+
+  .selected-work-scene {
+    .selected-work-scene {
+      height: 100%;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .selected-work-visual {
+      height: 300px;
+    }
+  }
+
+  .selected-work-card:hover .selected-work-visual {
+    transform: translateY(-2px) scale(1.01);
+    border-color: rgba(109, 94, 252, 0.18);
+    box-shadow: 0 24px 50px -36px rgba(15, 23, 42, 0.24);
+  }
+
+  .selected-work-arrow {
+    transition: transform 220ms ease;
+  }
+
+  .selected-work-card:hover .selected-work-arrow {
+    transform: translateX(4px);
+  }
+</style>

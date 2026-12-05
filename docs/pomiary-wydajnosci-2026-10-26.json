@@ -1,0 +1,74 @@
+{
+  "method": "Lighthouse: simulated mobile and desktop, one cold-load run per page/profile, without optional analytics consent. Not physical device or field measurements.",
+  "fieldData": "GSC Core Web Vitals: insufficient data for both mobile and desktop (last report update 2026-10-21).",
+  "runs": [
+    {
+      "test": "home-mobile",
+      "url": "https://www.usterka.net/",
+      "time": "2026-10-26T20:03:10.917Z",
+      "lighthouse": "13.5.0",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+        "performance": 94,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCP_ms": 2273.3875,
+      "CLS": 0,
+      "TBT_ms": 0
+    },
+    {
+      "test": "home-desktop",
+      "url": "https://www.usterka.net/",
+      "time": "2026-10-26T20:05:08.287Z",
+      "lighthouse": "13.5.0",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+        "performance": 100,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCP_ms": 605.2239999999999,
+      "CLS": 0,
+      "TBT_ms": 0
+    },
+    {
+      "test": "pricing-mobile",
+      "url": "https://www.usterka.net/cennik/abonament",
+      "time": "2026-10-26T20:04:06.338Z",
+      "lighthouse": "13.5.0",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+        "performance": 98,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCP_ms": 1478.7559999999999,
+      "CLS": 0,
+      "TBT_ms": 90
+    },
+    {
+      "test": "pricing-desktop",
+      "url": "https://www.usterka.net/cennik/abonament",
+      "time": "2026-10-26T20:05:45.487Z",
+      "lighthouse": "13.5.0",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+        "performance": 100,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCP_ms": 419.676,
+      "CLS": 0,
+      "TBT_ms": 0
+    }
+  ]
+}

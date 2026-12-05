@@ -1,0 +1,455 @@
+---
+type Accent = "purple" | "dark" | "blue" | "indigo" | "cyan" | "slate";
+type Visual = "tv" | "search";
+
+interface SystemCard {
+  title: string;
+  description: string;
+  href: string;
+  cta: string;
+  accent: Accent;
+  tags: string[];
+  imageSrc?: string;
+  imageAlt?: string;
+  visual?: Visual;
+  hidden?: boolean;
+}
+
+const systems: SystemCard[] = [
+  {
+    title: "Business System Extensions",
+    description:
+      "Modern, lightweight extensions for <strong>ERP, CRM, and CMMS platforms</strong>, enhancing core systems with <strong>new capabilities</strong> without adding unnecessary complexity.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "purple",
+    tags: ["ERP", "CRM", "CMMS"],
+    imageSrc: "/business-system-extensions.svg",
+    imageAlt: "Business system extensions interface illustration",
+  },
+  {
+    title: "Blockchain & Web3",
+    description:
+      "Mobile solutions handling <strong>secure transactions</strong>, crypto operations, and blockchain-based logic, built for <strong>scalability and reliability</strong>.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "dark",
+    tags: ["Web3", "Blockchain"],
+    imageSrc: "/blockchain-systems.svg",
+    imageAlt: "Blockchain systems blueprint illustration",
+  },
+  {
+    title: "B2B Platforms",
+    description:
+      "Robust platforms for managing <strong>orders, workflows, and day-to-day operations</strong>, designed to streamline <strong>complex business processes</strong>.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "blue",
+    tags: ["Orders", "Workflows", "Operations"],
+    imageSrc: "/figma-b2b-platforms.png",
+    imageAlt: "B2B platform dashboard blueprint from Figma",
+  },
+  {
+    title: "Smart TV Applications",
+    description:
+      "High-performance mobile applications tailored for <strong>Smart TV environments</strong>, delivering <strong>seamless user experiences</strong> across connected screens.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "indigo",
+    tags: ["Smart TV", "Connected UX"],
+    visual: "tv",
+  },
+  {
+    title: "IoT & Hardware Integrations",
+    description:
+      "Applications integrated with <strong>hardware devices</strong>, including medical equipment and IoT systems, enabling <strong>real-time data exchange and control</strong>.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "cyan",
+    tags: ["Hardware", "IoT", "Real-time"],
+    imageSrc: "/medical-device-mobile.svg",
+    imageAlt: "Medical device communicating with mobile app illustration",
+  },
+  {
+    title: "Internal Data Platforms",
+    description:
+      "Custom internal platforms focused on <strong>search, data management, and operational workflows</strong>, supporting <strong>efficient decision-making and execution</strong>.",
+    href: "/wdrozenia",
+    cta: "See case study",
+    accent: "slate",
+    tags: ["Search", "Data", "Operations"],
+    visual: "search",
+    hidden: true,
+  },
+];
+
+const accentClasses: Record<
+  Accent,
+  { line: string; pill: string; link: string; imageFrame: string }
+> = {
+  purple: {
+    line: "bg-[#047BEB]",
+    pill: "border-[#e9d5ff] bg-[#faf5ff] text-[#047BEB]",
+    link: "text-[#047BEB]",
+    imageFrame: "border-[#F1F5F9] bg-[#F8FAFC]",
+  },
+  dark: {
+    line: "bg-[#0b132b]",
+    pill: "border-[#E2E8F0] bg-surface-soft text-[#334155]",
+    link: "text-[#0b132b]",
+    imageFrame: "border-[#F1F5F9] bg-[#F8FAFC]",
+  },
+  blue: {
+    line: "bg-[linear-gradient(90deg,#047BEB_0%,#00b4d8_100%)]",
+    pill: "border-[#e9d5ff] bg-[#faf5ff] text-[#047BEB]",
+    link: "text-[#047BEB]",
+    imageFrame: "border-[#F1F5F9] bg-[#F8FAFC]",
+  },
+  indigo: {
+    line: "bg-[#4f46e5]",
+    pill: "border-[#CDE5FB] bg-[#E6F2FD] text-[#5b4ee6]",
+    link: "text-[#4f46e5]",
+    imageFrame: "border-[#e0e7ff] bg-[#f7f8ff]",
+  },
+  cyan: {
+    line: "bg-[#00b4d8]",
+    pill: "border-[#cceff9] bg-[#f0fbff] text-[#0891b2]",
+    link: "text-[#0891b2]",
+    imageFrame: "border-[#F1F5F9] bg-[#F8FAFC]",
+  },
+  slate: {
+    line: "bg-[#64748b]",
+    pill: "border-[#E2E8F0] bg-surface-soft text-text-secondary",
+    link: "text-text-secondary",
+    imageFrame: "border-slate-200 bg-surface-soft",
+  },
+};
+
+const heroLargeCard = systems.find(
+  (system) => system.title === "Business System Extensions",
+);
+const heroTallCard = systems.find((system) => system.title === "B2B Platforms");
+const supportingCards: SystemCard[] = [
+  systems.find((system) => system.title === "IoT & Hardware Integrations"),
+  systems.find((system) => system.title === "Smart TV Applications"),
+  systems.find((system) => system.title === "Blockchain & Web3"),
+  systems.find((system) => system.title === "Internal Data Platforms"),
+].filter((system): system is SystemCard => Boolean(system && !system.hidden));
+---
+
+<section
+  id="systems"
+  class="relative overflow-hidden border-b border-slate-200 bg-surface-soft"
+>
+  <div class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div
+      class="absolute left-[10%] top-0 h-56 w-56 rounded-full bg-[#047BEB]/8 blur-3xl"
+    >
+    </div>
+    <div
+      class="absolute right-[5%] bottom-0 h-64 w-64 rounded-full bg-[#38bdf8]/8 blur-3xl"
+    >
+    </div>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-6 py-24 md:px-8 md:py-28">
+    <div class="max-w-[46rem]">
+      <p
+        class="text-[0.92rem] font-bold uppercase tracking-[0.16em] text-accent md:text-[1rem]"
+      >
+        Systems We Know Inside Out
+      </p>
+
+      <h2 class="section-title mt-3 leading-[1.05] tracking-[-0.04em]">
+        Systems we know inside out.
+      </h2>
+    </div>
+
+    <div class="mt-12 grid gap-6 xl:grid-cols-12">
+      {
+        heroLargeCard && (
+          <article class="relative overflow-hidden rounded-[24px] border border-[#F1F5F9] bg-white shadow-[0_8px_30px_0_rgba(0,0,0,0.04)] transition-transform duration-300 hover:-translate-y-1 xl:col-span-6 xl:min-h-[500px]">
+            <div
+              class:list={[
+                "absolute left-0 top-0 h-1 w-20",
+                accentClasses[heroLargeCard.accent].line,
+              ]}
+            />
+
+            <div class="flex h-full flex-col p-6 md:p-8">
+              <div
+                class:list={[
+                  "flex h-[230px] items-center justify-center overflow-hidden rounded-[16px] border p-4 md:h-[250px]",
+                  accentClasses[heroLargeCard.accent].imageFrame,
+                ]}
+              >
+                <img
+                  src={heroLargeCard.imageSrc}
+                  alt={heroLargeCard.imageAlt}
+                  class="mx-auto h-full w-full max-w-[300px] object-contain mix-blend-multiply"
+                  loading="lazy"
+                />
+              </div>
+
+              <h3 class="mt-6 text-[1.85rem] font-bold leading-[1.08] tracking-[-0.035em] text-[#0b132b]">
+                {heroLargeCard.title}
+              </h3>
+
+              <p
+                class="mt-4 text-[1rem] leading-[1.62] text-[#4a5568]"
+                set:html={heroLargeCard.description}
+              />
+
+              <div class="mt-auto pt-5">
+                <div class="flex flex-wrap gap-2">
+                  {heroLargeCard.tags.map((tag) => (
+                    <span
+                      class:list={[
+                        "rounded-full border px-3 py-1 text-[0.76rem] font-medium",
+                        accentClasses[heroLargeCard.accent].pill,
+                      ]}
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href={heroLargeCard.href}
+                  class:list={[
+                    "mt-7 inline-flex items-center gap-2 text-[1rem] font-semibold",
+                    accentClasses[heroLargeCard.accent].link,
+                  ]}
+                >
+                  <span>{heroLargeCard.cta}</span>
+                  <svg
+                    class="h-[13px] w-[11px]"
+                    viewBox="0 0 12 14"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M1 7H10.75"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M6.5 2.75L10.75 7L6.5 11.25"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        )
+      }
+
+      {
+        heroTallCard && (
+          <article class="relative overflow-hidden rounded-[24px] border border-[#F1F5F9] bg-white shadow-[0_8px_30px_0_rgba(0,0,0,0.04)] transition-transform duration-300 hover:-translate-y-1 xl:col-span-6 xl:min-h-[500px]">
+            <div
+              class:list={[
+                "absolute left-0 top-0 h-1 w-20",
+                accentClasses[heroTallCard.accent].line,
+              ]}
+            />
+
+            <div class="flex h-full flex-col p-6 md:p-8">
+              <div
+                class:list={[
+                  "flex h-[230px] items-center justify-center overflow-hidden rounded-[16px] border md:h-[250px]",
+                  accentClasses[heroTallCard.accent].imageFrame,
+                ]}
+              >
+                <img
+                  src={heroTallCard.imageSrc}
+                  alt={heroTallCard.imageAlt}
+                  class="h-full w-full object-contain mix-blend-multiply"
+                  loading="lazy"
+                />
+              </div>
+
+              <h3 class="mt-6 text-[1.85rem] font-bold leading-[1.08] tracking-[-0.035em] text-[#0b132b]">
+                {heroTallCard.title}
+              </h3>
+
+              <p
+                class="mt-4 text-[1rem] leading-[1.62] text-[#4a5568]"
+                set:html={heroTallCard.description}
+              />
+
+              <div class="mt-auto pt-5">
+                <div class="flex flex-wrap gap-2">
+                  {heroTallCard.tags.map((tag) => (
+                    <span
+                      class:list={[
+                        "rounded-full border px-3 py-1 text-[0.76rem] font-medium",
+                        accentClasses[heroTallCard.accent].pill,
+                      ]}
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href={heroTallCard.href}
+                  class:list={[
+                    "mt-7 inline-flex items-center gap-2 text-[1rem] font-semibold",
+                    accentClasses[heroTallCard.accent].link,
+                  ]}
+                >
+                  <span>{heroTallCard.cta}</span>
+                  <svg
+                    class="h-[13px] w-[11px]"
+                    viewBox="0 0 12 14"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M1 7H10.75"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M6.5 2.75L10.75 7L6.5 11.25"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        )
+      }
+
+      {
+        supportingCards.map((system) => (
+          <article class="relative overflow-hidden rounded-[24px] border border-[#F1F5F9] bg-white shadow-[0_8px_30px_0_rgba(0,0,0,0.04)] transition-transform duration-300 hover:-translate-y-1 xl:col-span-6 xl:min-h-[258px]">
+            <div
+              class:list={[
+                "absolute left-0 top-0 h-1 w-20",
+                accentClasses[system.accent].line,
+              ]}
+            />
+
+            <div class="grid gap-6 p-6 md:grid-cols-[minmax(0,1fr)_192px] md:items-start md:p-8">
+              <div class="flex h-full flex-col">
+                <h3 class="text-[1.55rem] font-bold leading-[1.16] tracking-[-0.03em] text-[#0b132b]">
+                  {system.title}
+                </h3>
+
+                <p
+                  class="mt-3 text-[0.96rem] leading-[1.6] text-[#4a5568]"
+                  set:html={system.description}
+                />
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                  {system.tags.map((tag) => (
+                    <span
+                      class:list={[
+                        "rounded-full border px-3 py-1 text-[0.76rem] font-medium",
+                        accentClasses[system.accent].pill,
+                      ]}
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href={system.href}
+                  class:list={[
+                    "mt-auto inline-flex items-center gap-2 pt-6 text-[0.96rem] font-semibold",
+                    accentClasses[system.accent].link,
+                  ]}
+                >
+                  <span>{system.cta}</span>
+                  <svg
+                    class="h-[13px] w-[11px]"
+                    viewBox="0 0 12 14"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M1 7H10.75"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M6.5 2.75L10.75 7L6.5 11.25"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              <div
+                class:list={[
+                  "overflow-hidden rounded-[16px] border p-3",
+                  accentClasses[system.accent].imageFrame,
+                ]}
+              >
+                {system.imageSrc ? (
+                  <img
+                    src={system.imageSrc}
+                    alt={system.imageAlt}
+                    class="h-full w-full object-cover mix-blend-multiply"
+                    loading="lazy"
+                  />
+                ) : (
+                  <>
+                    {system.visual === "tv" && (
+                      <div class="flex h-full min-h-[166px] items-center justify-center">
+                        <div class="rounded-[18px] bg-slate-900 p-3 shadow-[0_18px_32px_-24px_rgba(15,23,42,0.55)]">
+                          <div class="aspect-[16/10] w-[132px] rounded-[12px] border border-white/10 bg-[linear-gradient(135deg,#1e293b_0%,#334155_100%)] p-2">
+                            <div class="grid h-full grid-cols-[0.85fr_1.15fr] gap-2 rounded-lg bg-[linear-gradient(135deg,#047BEB_0%,#38bdf8_100%)] p-2">
+                              <span class="rounded-[6px] bg-white/20" />
+                              <div class="grid gap-2">
+                                <span class="rounded-[6px] bg-white/18" />
+                                <span class="rounded-[6px] bg-white/12" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+
+                    {system.visual === "search" && (
+                      <div class="flex h-full min-h-[166px] items-center justify-center">
+                        <div class="flex w-full items-center gap-4">
+                          <div class="relative h-14 w-14 rounded-full border-4 border-[#64748b]">
+                            <span class="absolute -bottom-2 -right-3 h-4 w-10 rotate-45 rounded-full bg-[#64748b]" />
+                          </div>
+                          <div class="grid flex-1 grid-cols-4 gap-2">
+                            <span class="h-10 rounded-[10px] bg-[#e2e8f0]" />
+                            <span class="h-14 rounded-[10px] bg-[#cbd5e1]" />
+                            <span class="h-8 rounded-[10px] bg-[#94a3b8]" />
+                            <span class="h-12 rounded-[10px] bg-[#64748b]" />
+                          </div>
+                        </div>
+                      </div>
+                    )}
+                  </>
+                )}
+              </div>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,126 @@
+---
+import { plans } from '../../data/pricing';
+import { extraPrices } from '../../lib/pricing-calculator';
+---
+<section id="kalkulator" class="calculator" aria-labelledby="calculator-title">
+  <header>
+    <p class="kicker">Policz koszt dla swojego zespołu</p>
+    <h2 id="calculator-title">Ile zapłacisz za Usterkę?</h2>
+    <p>Dobierz pakiet i dodatkową pomoc. Zgłaszający są bezpłatni. Płacisz za osoby obsługujące sprawy, w tym administratorów i managerów.</p>
+  </header>
+  <div class="calculator-grid">
+    <form id="pricing-calculator-form">
+      <div class="field-grid">
+        <label>Osoby obsługujące sprawy<input name="people" type="number" min="1" max="10000" step="1" value="3" required inputmode="numeric" /><small>Płatne konta operacyjne</small></label>
+        <label>Osoby zgłaszające<input name="reporters" type="number" min="0" max="1000000" step="1" value="100" required inputmode="numeric" /><small>0 zł: bez limitu kont</small></label>
+        <label>Pakiet<span class="select-wrap"><select name="plan">{plans.map(plan => <option value={plan.price}>{plan.name}: {plan.price} zł / konto / miesiąc</option>)}</select></span></label>
+        <label>Rozliczenie<span class="select-wrap"><select name="billing"><option value="monthly">Miesięczne</option><option value="annual">Roczne: 10% taniej, z góry</option></select></span></label>
+      </div>
+      <fieldset>
+        <legend>Dodatkowe usługi</legend>
+        <label class="option"><input type="checkbox" name="care" /><span><strong>Dedykowana opieka</strong><small>Bez limitu godzin</small></span><b>{extraPrices.care} zł / mies.</b></label>
+        <label class="option"><input type="checkbox" name="setup" /><span><strong>Wdrożenie standardowe</strong><small>Bez limitu godzin i rekordów</small></span><b>{extraPrices.setup} zł</b></label>
+        <label class="option"><input type="checkbox" name="training" /><span><strong>Szkolenie online</strong><small>Bez limitu czasu i liczby uczestników</small></span><b>{extraPrices.training} zł</b></label>
+      </fieldset>
+      <p class="fine-print">Wszystkie ceny netto. Wdrożenie i szkolenie są jednorazowe. Oznaczenia QR, sprzęt i indywidualne integracje wymagają osobnej wyceny.</p>
+    </form>
+    <aside class="summary" aria-label="Podsumowanie kosztów">
+      <p class="kicker">Twoja kalkulacja</p>
+      <div id="calculator-result" aria-live="polite" aria-atomic="true">
+        <p class="total-label">Pierwsza płatność <span>netto</span></p>
+        <strong class="total" data-result="first">108 zł</strong>
+        <p class="payment-note" data-result="explanation">Pierwszy miesiąc abonamentu i wybrane usługi jednorazowe.</p>
+        <dl>
+          <div><dt>Pakiet / mies. przed rabatem</dt><dd data-result="subscription">108 zł</dd></div>
+          <div><dt>Opieka / mies. przed rabatem</dt><dd data-result="care">0 zł</dd></div>
+          <div><dt>Zgłaszający</dt><dd>0 zł</dd></div>
+          <div><dt>Usługi jednorazowe</dt><dd data-result="oneOff">0 zł</dd></div>
+          <div class="monthly-total"><dt>Koszt w przeliczeniu na miesiąc</dt><dd data-result="monthly">108 zł</dd></div>
+          <div><dt data-result="periodLabel">Kolejna płatność miesięczna</dt><dd data-result="recurring">108 zł</dd></div>
+        </dl>
+      </div>
+      <p id="calculator-error" role="status" hidden>Podaj poprawne, pełne liczby osób: minimum 1 konto operacyjne i minimum 0 zgłaszających.</p>
+      <p class="fine-print">Kwoty netto, bez VAT. Rozliczenie roczne: 12 × koszt miesięczny pomniejszony o 10%, z opieką (jeśli wybrana). Rabat nie obejmuje usług jednorazowych. Kalkulacja orientacyjna.</p>
+    </aside>
+  </div>
+  <noscript>Włącz JavaScript, aby przeliczać koszt. Ceny poszczególnych pakietów i usług znajdziesz powyżej.</noscript>
+</section>
+<script>
+  import { calculatePrice } from '../../lib/pricing-calculator';
+  const form = document.querySelector<HTMLFormElement>('#pricing-calculator-form');
+  const result = document.querySelector<HTMLElement>('#calculator-result');
+  const error = document.querySelector<HTMLElement>('#calculator-error');
+  const currency = new Intl.NumberFormat('pl-PL', { style: 'currency', currency: 'PLN', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function update() {
+    if (!form || !result || !error) return;
+    const data = new FormData(form);
+    const annual = data.get('billing') === 'annual';
+    const totals = form.checkValidity() ? calculatePrice({ people: Number(data.get('people')), reporters: Number(data.get('reporters')), price: Number(data.get('plan')), annual, care: data.has('care'), setup: data.has('setup'), training: data.has('training') }) : null;
+    result.hidden = !totals;
+    error.hidden = !!totals;
+    if (!totals) return;
+    const values = { first: currency.format(totals.firstPayment), subscription: currency.format(totals.subscription), care: currency.format(totals.care), oneOff: currency.format(totals.oneOff), monthly: currency.format(totals.monthlyEquivalent), recurring: currency.format(totals.recurringPayment), periodLabel: annual ? 'Kolejna płatność roczna' : 'Kolejna płatność miesięczna', explanation: annual ? '12 miesięcy abonamentu i opieki (jeśli wybrana) z rabatem 10% oraz usługi jednorazowe. Miesięczny koszt poniżej to przeliczenie rocznej opłaty.' : 'Pierwszy miesiąc abonamentu i wybrane usługi jednorazowe.' };
+    for (const [key, value] of Object.entries(values)) {
+      const element = result.querySelector(`[data-result="${key}"]`);
+      if (element) element.textContent = value;
+    }
+  }
+  form?.addEventListener('input', update);
+  form?.addEventListener('submit', (event) => event.preventDefault());
+  update();
+</script>
+<style>
+  .calculator { max-width: 1280px; margin: 32px auto 80px; padding: 0 32px; color: var(--color-text-primary); scroll-margin-top: 160px; }
+  header { max-width: 760px; margin-bottom: 32px; }
+  .kicker { color: var(--color-accent-hover); font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { font-size: clamp(28px,3.4vw,42px); font-weight: 700; letter-spacing: -.03em; line-height: 1.2; margin: 14px 0 20px; }
+  p { font-size: 16px; line-height: 1.65; }
+  .calculator-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: start; }
+  form { border: 1px solid var(--color-border); padding: 28px; border-radius: 24px; background: white; }
+  .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+  label { display: flex; flex-direction: column; gap: 8px; font-weight: 600; font-size: 15px; }
+  input[type=number], select { width: 100%; min-width: 0; min-height: 48px; border: 1px solid #94a3b8; border-radius: 10px; padding: 12px; font: inherit; background: white; color: var(--color-text-primary); }
+  .field-grid > label { min-width: 0; }
+  .select-wrap { position: relative; display: block; min-width: 0; }
+  .select-wrap select {
+    appearance: none;
+    padding: 12px 44px 12px 16px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+  .select-wrap::after {
+    content: "";
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+  }
+  small { font-size: 13px; font-weight: 400; line-height: 1.5; color: var(--color-text-muted); }
+  fieldset { margin: 28px 0 20px; border: 0; padding: 0; }
+  legend { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+  .option { display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: 12px; border-top: 1px solid var(--color-border); padding: 18px 0; cursor: pointer; }
+  .option input { width: 20px; height: 20px; accent-color: var(--color-accent-hover); }
+  .option small { display: block; margin-top: 4px; }
+  .option b { font-size: 14px; }
+  .summary { background: var(--color-accent-soft); border: 1px solid var(--color-brand-1); border-radius: 24px; padding: 28px; }
+  .total-label { margin: 24px 0 4px; font-weight: 600; }
+  .total-label span { font-weight: 400; }
+  .total { font-size: clamp(32px,3vw,44px); letter-spacing: -.04em; color: var(--color-accent-hover); }
+  .payment-note { font-size: 14px; margin: 12px 0 24px; }
+  dl { margin: 0; }
+  dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--color-brand-1); font-size: 14px; }
+  dd { margin: 0; font-weight: 700; white-space: nowrap; }
+  .monthly-total { font-size: 16px; font-weight: 700; }
+  .fine-print { font-size: 13px; line-height: 1.65; margin-top: 20px; }
+  input:focus-visible,select:focus-visible { outline: 3px solid var(--color-brand-3); outline-offset: 3px; }
+  [hidden] { display: none; }
+  @media(max-width: 900px) { .calculator-grid { grid-template-columns: 1fr; } }
+  @media(max-width: 520px) { .calculator { padding-inline: 24px; } .field-grid { grid-template-columns: 1fr; } form,.summary { padding: 20px; } .option { grid-template-columns: 20px 1fr; } .option b { grid-column: 2; } }
+</style>

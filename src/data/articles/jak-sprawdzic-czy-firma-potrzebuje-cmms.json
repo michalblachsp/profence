@@ -1,0 +1,149 @@
+{
+  "metaTitle": "Jak sprawdzić, czy firma potrzebuje CMMS? | Usterka",
+  "intro": "Przed wyborem nowego rozwiązania warto przeprowadzić prostą analizę obecnego procesu. Jeśli większość odpowiedzi jest twierdząca, obecny proces prawdopodobnie wymaga rozszerzenia.",
+  "answerTitle": "",
+  "answer": "",
+  "diagramLabel": "",
+  "diagramSteps": [],
+  "insightLabel": "Jeden proces utrzymania",
+  "insights": [],
+  "sections": [
+    {
+      "id": "jak-sprawdzic-czy-firma-potrzebuje-cmms",
+      "title": "Jak sprawdzić, czy firma potrzebuje CMMS?",
+      "blocks": [
+        {
+          "kind": "list",
+          "items": [
+            "Terminy przeglądów i konserwacji znajdują się poza systemem zgłoszeń.",
+            "Trudno znaleźć pełną historię prac dotyczących konkretnego urządzenia.",
+            "Technicy często muszą dopytywać o wcześniejsze naprawy.",
+            "Informacje o częściach zamiennych są rozproszone.",
+            "Nie ma jednego miejsca do obsługi awarii i planowanych prac.",
+            "Kierownik nie potrafi łatwo wskazać urządzeń, przy których powtarzają się problemy.",
+            "Dokumentacja wykonanych prac jest przechowywana w różnych miejscach."
+          ]
+        },
+        {
+          "kind": "callout",
+          "title": "Ważne",
+          "text": "Nie musi to oznaczać zakupu nowego systemu. Najpierw warto sprawdzić, czy obecne oprogramowanie może obsłużyć ewidencję urządzeń, historię napraw i zadania cykliczne. Dopiero jeśli nie pokrywa potrzeb organizacji, warto porównać bardziej rozbudowane rozwiązania CMMS."
+        }
+      ]
+    },
+    {
+      "id": "jak-przejsc-od-obslugi-zgloszen-do-uporzadkowanego-utrzymania-technicznego",
+      "title": "Jak przejść od obsługi zgłoszeń do uporządkowanego utrzymania technicznego?",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nie warto rozpoczynać od wprowadzania do systemu wszystkich urządzeń, procedur i historycznych danych. Lepszym rozwiązaniem jest wdrożenie jednego kompletnego procesu."
+        },
+        {
+          "kind": "card",
+          "title": "Krok 1. Wybierz konkretną grupę urządzeń.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Może to być instalacja wentylacyjna w jednym budynku albo grupa maszyn, przy których regularnie występują problemy."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Krok 2. Uporządkuj ewidencję.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Każde urządzenie powinno mieć jednoznaczne oznaczenie, lokalizację i podstawowe informacje potrzebne do identyfikacji."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Krok 3. Powiąż zgłoszenia z urządzeniami.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Zamiast ogólnego zgłoszenia „awaria wentylacji” zapisuj problem przy konkretnym elemencie infrastruktury."
+            },
+            {
+              "kind": "asset-context"
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Krok 4. Dodaj planowane prace.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Wprowadź harmonogram najważniejszych konserwacji i kontroli, zgodny z wymaganiami dotyczącymi danych urządzeń."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Krok 5. Ustal sposób zamykania prac.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Technik powinien zapisać, co zostało wykonane, a w razie potrzeby dodać zdjęcia lub komentarz."
+            }
+          ]
+        },
+        {
+          "kind": "card",
+          "title": "Krok 6. Sprawdź rezultaty procesu.",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Po kilku tygodniach oceń, czy można łatwo znaleźć historię urządzenia, ustalić odpowiedzialność i sprawdzić wykonanie zaplanowanych prac. Dopiero wtedy rozszerzaj proces na kolejne elementy infrastruktury."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "czy-usterka-moze-byc-pierwszym-krokiem-w-kierunku-cmms",
+      "title": "Czy Usterka może być pierwszym krokiem w kierunku CMMS?",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nie każda organizacja potrzebuje od razu rozbudowanego oprogramowania do utrzymania ruchu. Często pierwszym wyzwaniem jest stworzenie jednego miejsca do obsługi awarii, prac planowanych i historii urządzeń. Usterka wspiera taki proces poprzez połączenie zgłoszeń z infrastrukturą."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Model Oddział → Lokalizacja → Element pozwala uporządkować obiekty i urządzenia."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/diagrams/infrastruktura-cmms.svg",
+          "alt": "Przykładowa struktura: Oddział Magazyn A, Lokalizacja Pomieszczenie techniczne, Element Centrala wentylacyjna CW04.",
+          "text": "Przykład przypisania urządzenia do lokalizacji i oddziału."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Zgłoszenia mogą być przypisywane do odpowiedzialnych osób, otrzymywać priorytety i statusy, a ich realizacja może być dokumentowana komentarzami oraz zdjęciami. System obsługuje również zgłoszenia cykliczne, dzięki którym powtarzalne zadania trafiają do procesu zgodnie z harmonogramem. To funkcje, które pozwalają wyjść poza samo reagowanie na awarie i uporządkować podstawowy proces utrzymania technicznego."
+        },
+        {
+          "kind": "callout",
+          "title": "Ważne",
+          "text": "Jeżeli organizacja potrzebuje dodatkowo zaawansowanej gospodarki częściami zamiennymi, planowania na podstawie danych z czujników lub szczegółowej analityki utrzymania ruchu, należy osobno zweryfikować dostępność tych funkcji i rozważyć szersze rozwiązanie."
+        }
+      ]
+    }
+  ],
+  "midCtaAfter": -1,
+  "midCta": {
+    "title": "Połącz zgłoszenia z urządzeniami",
+    "text": "Sprawdź obsługę awarii i planowanych prac w jednym systemie.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "finalCta": {
+    "title": "Zacznij od uporządkowania prac technicznych",
+    "text": "Jeśli awarie obsługujesz w jednym miejscu, przeglądy planujesz w Excelu, a historia urządzeń znajduje się w osobnych dokumentach, warto połączyć te informacje w jeden proces. Sprawdź, jak Usterka pomaga zarządzać zgłoszeniami, urządzeniami i powtarzalnymi zadaniami technicznymi.",
+    "label": "Wypróbuj bezpłatnie przez 14 dni"
+  },
+  "introBlocks": []
+}

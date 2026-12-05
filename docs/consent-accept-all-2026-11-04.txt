@@ -1,0 +1,61 @@
+Baner „Akceptuj wszystkie” i zachowanie aktywnych zgód
+
+Zakres: baner oraz kontroler zgody. Brak deployu, zmian Google Ads i zmian
+natywnej konwersji formularza wdrożonej w PR #7.
+
+Akceptuj wszystkie: choose(true, true). Odrzuć opcjonalne: choose(false, false).
+Dostosuj: dwa niezależne, domyślnie niezaznaczone checkboxy. Przyciski odrzucenia
+i akceptacji korzystają z identycznych stylów i układają się pionowo na telefonie.
+
+Przyczyna reloadu: state() odrzucał każde pending, również nową decyzję dodającą
+Ads do wcześniej potwierdzonej analityki. update() rozpoznawał to jako wycofanie.
+Pending zawiera teraz ograniczony snapshot confirmed. Efektywny wybór stanowi
+przecięcie nadal wybranych i wcześniej potwierdzonych uprawnień. Snapshot nie
+przedłuża pierwotnego okresu ważności i jest ograniczany przy każdej decyzji,
+aby ponowne zaznaczenie wycofanego celu wymagało nowego potwierdzenia serwera.
+Snapshot zachowuje uprawnienia przy odświeżeniu i synchronizacji między kartami.
+API otrzymuje wyłącznie dotychczasowe pola; snapshot nie trafia do backendu.
+Po poprawnym potwierdzeniu snapshot jest usuwany. Kontrola eventId, wersji,
+wszystkich celów i czasu zapisu oraz ochrona przed spóźnionymi odpowiedziami
+pozostają aktywne. Błąd zapisu nie aktywuje nowych uprawnień.
+
+Faktyczne wycofanie nadal natychmiast wysyła denied, blokuje pomiar i czyści
+cookies danego celu, po czym przeładowuje stronę, aby usunąć skrypty. Przy
+wycofaniu tylko Ads zachowana analityka uruchamia się po reloadzie również wtedy,
+gdy zapis nowej decyzji pozostaje pending. Dodanie Ads nie powoduje reloadu.
+
+functions/consent-policy.json przejrzano i pozostawiono bez zmian: zakres celów
+jest ten sam. Brak zmiany wersji zachowuje istniejące wybory. Dotychczasowa zgoda
+na samą analitykę nie udziela zgody Ads. Starsze pending bez snapshotu pozostają
+zablokowane do potwierdzenia API. Personalizacja, remarketing, konwersje rozszerzone
+i wysyłanie danych formularzy do Google pozostają wyłączone.
+
+Test po osobno zatwierdzonym deployu (Tag Assistant / DevTools Network):
+1. Nowy profil, wyczyść decyzję. Przed wyborem brak pomiaru i niezaznaczone pola.
+2. Akceptuj wszystkie: POST /api/consent ma statistics=true i adsMeasurement=true.
+   Zatrzymaj odpowiedź API: brak Google/Clarity przed potwierdzeniem. Po odpowiedzi
+   poprawny consent update, jeden config GA4 i jeden config AW-17689312654.
+3. Osobna sesja: wybierz tylko analitykę, potem dodaj Ads. Zatrzymaj API: brak
+   nawigacji/reloadu, GA4 pozostaje aktywne, Ads jeszcze wyłączone. Po odpowiedzi
+   Ads config raz. Symulacja offline: Ads nadal nieaktywne, retry zachowuje eventId.
+4. Wycofaj tylko Ads: denied natychmiast, cookies Ads usunięte; po oczekiwanym
+   cleanup reloadzie GA4 nadal aktywne, Ads nie. Sprawdź też odmowę obu celów.
+5. Po zgodzie Ads, osobno zatwierdzony rzeczywisty formularz: sukces POST /api/contact
+   poprzedza jedno conversion z send_to AW-17689312654/YvBdCLuKoLIdEI779fJB.
+   Network: właściwa etykieta w żądaniu Google Ads, odpowiedź 200. Przy zgodzie
+   statystycznej również contact_success w GA4. Bez Ads lub przy błędzie formularza
+   brak natywnej konwersji. Nie generować fikcyjnych konwersji na produkcji.
+6. Network i Tag Assistant potwierdzają transport; raportowanie w Google Ads/GA4
+   należy sprawdzić oddzielnie. Przytoczonego 51.har nie analizowano w tym zadaniu.
+
+Testy lokalne używają atrap API/tagów i nie wysyłają zdarzeń do Google.
+
+Wyniki weryfikacji lokalnej:
+- Build produkcyjny: OK.
+- Testy frontendu z konfiguracją produkcyjnego SEO: 68/68.
+- Testy backendu (npm --prefix functions test): 29/29.
+- Astro check + tsc: 0 błędów, 0 ostrzeżeń.
+- Headless Chrome, lokalny build, ruch zewnętrzny zablokowany: szerokości 390 i
+  1366 px, brak overflow; wszystkie trzy przyciski mają tę samą wysokość 50 px,
+  kolor i szerokość w danym układzie (328 px mobile, około 203 px desktop).
+- Nie wykonano produkcyjnego testu Network/Tag Assistant ani emisji konwersji.
