@@ -2,11 +2,11 @@ import guideAuthors from './guide-authors.json';
 
 export const profenceAuthor = {
   name: 'Michał Błach',
-  title: 'mgr inż.',
+  title: '',
   displayName: 'Michał Błach',
   path: '/poradnik/autorzy/michal-blach',
   image: '/profence/contact.webp',
-  description: 'Magister inżynier, absolwent Politechniki Wrocławskiej. W ProFence odpowiada za przygotowanie ofert pod względem technicznym i formalnym oraz uzgadnianie warunków handlowych. Koordynuje dobór rozwiązań do wymagań inwestycji i ustala z klientami zakres zamówień.',
+  description: 'Absolwent Politechniki Wrocławskiej. W ProFence odpowiada za przygotowanie ofert pod względem technicznym i formalnym oraz uzgadnianie warunków handlowych. Koordynuje dobór rozwiązań do wymagań inwestycji i ustala z klientami zakres zamówień.',
 };
 
 export const konradAuthor = {
