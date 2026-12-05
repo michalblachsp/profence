@@ -1,0 +1,2739 @@
+[
+  {
+    "width": 320,
+    "path": "/",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "\n\nCel\nZakres\nPodstawa RODO\n\n"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nCel\nZakres\nPodstawa RODO\n"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Podstawa RODO"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "\n\nOdpowiedź na zapytanie o ofertę i działania przed zawarciem umowy na"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nOdpowiedź na zapytanie o ofertę i działania przed zawarciem umowy na "
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. b — gdy jesteś potencjalną stroną umowy"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nKontakt z przedstawicielami firm i odpowiedzi na inne pytania\nDane za"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — uzasadniony interes w prowadzeniu korespondencj"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nUdostępnienie i zabezpieczenie strony, diagnostyka nadużyć\nAdres IP, "
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — bezpieczne i sprawne działanie serwisu"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nStatystyki Google Analytics 4\nPseudonimowe identyfikatory, odsłony, ź"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — dobrowolna zgoda"
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "\n\nNazwa\nDostawca / technologia\nCel\nOkres\nWarunek\n\n"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nNazwa\nDostawca / technologia\nCel\nOkres\nWarunek\n"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Dostawca / technologia"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Cel"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Okres"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Warunek"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "\n\nprofence.consent.v2\nProFence / localStorage\nZapamiętanie wersji komu"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nprofence.consent.v2\nProFence / localStorage\nZapamiętanie wersji komun"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "ProFence / localStorage"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapamiętanie wersji komunikatu, decyzji, daty i losowego identyfikator"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Uznawany za ważny przez 180 dni; zastępowany kolejnym wyborem"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapis niezbędny do obsługi decyzji"
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "\n\nCel\nZakres\nPodstawa RODO\n\n"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nCel\nZakres\nPodstawa RODO\n"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Podstawa RODO"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "\n\nOdpowiedź na zapytanie o ofertę i działania przed zawarciem umowy na"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nOdpowiedź na zapytanie o ofertę i działania przed zawarciem umowy na "
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. b — gdy jesteś potencjalną stroną umowy"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nKontakt z przedstawicielami firm i odpowiedzi na inne pytania\nDane za"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — uzasadniony interes w prowadzeniu korespondencj"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nUdostępnienie i zabezpieczenie strony, diagnostyka nadużyć\nAdres IP, "
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — bezpieczne i sprawne działanie serwisu"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nStatystyki Google Analytics 4\nPseudonimowe identyfikatory, odsłony, ź"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — dobrowolna zgoda"
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "\n\nNazwa\nDostawca / technologia\nCel\nOkres\nWarunek\n\n"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nNazwa\nDostawca / technologia\nCel\nOkres\nWarunek\n"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Cel"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Okres"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Warunek"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "\n\nprofence.consent.v2\nProFence / localStorage\nZapamiętanie wersji komu"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\nprofence.consent.v2\nProFence / localStorage\nZapamiętanie wersji komun"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapamiętanie wersji komunikatu, decyzji, daty i losowego identyfikator"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Uznawany za ważny przez 180 dni; zastępowany kolejnym wyborem"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapis niezbędny do obsługi decyzji"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "\n_ga\nGoogle Analytics / cookie własne\nRozróżnienie przeglądarek w stat"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Rozróżnienie przeglądarek w statystykach"
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      },
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1101,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [
+      {
+        "tag": "IMG",
+        "cls": "figma-icon",
+        "text": ""
+      }
+    ],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/profence/fence-parts-hd.webp",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/dla-inwestorow",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/kontakt",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/kalkulator",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/regulamin",
+      "/cookies"
+    ],
+    "forms": 1,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/deski-wspolwytlaczane",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/kompozyt-czy-lite-drewno",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/piec-powierzchni-desek-wpc",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/deski-wspolwytlaczane",
+      "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/deski-wspolwytlaczane",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/piec-powierzchni-desek-wpc",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/poradnik/jak-zmierzyc-ogrodzenie",
+      "/poradnik/kompozyt-czy-lite-drewno",
+      "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/polityka-prywatnosci",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-prywatnosci.txt",
+      "/cookies",
+      "/regulamin",
+      "/polityka-prywatnosci"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/cookies",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/polityka-cookies.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/regulamin",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/dokumenty/regulamin-serwisu.txt",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "path": "/404",
+    "overflow": false,
+    "wide": [],
+    "icons": [],
+    "brokenImages": [],
+    "anchors": [],
+    "links": [
+      "/",
+      "/dla-inwestorow",
+      "/poradnik",
+      "/kontakt",
+      "/kalkulator",
+      "/polityka-prywatnosci",
+      "/cookies",
+      "/regulamin"
+    ],
+    "forms": 0,
+    "errors": []
+  }
+]
