@@ -44,7 +44,7 @@
     page_ready:['page_type'], cta_click:['destination','placement'], contact_click:['contact_method','placement'],
     model_select:['model'], surface_select:['surface'], gallery_open:['image_index'], faq_open:['faq_index'],
     section_view:['section'], scroll_depth:['percent'], calculator_start:[], calculator_option:['option','value'],
-    form_start:['form_id'], form_validation_error:['form_id','field_type'], inquiry_prepared:['form_id']
+    form_start:['form_id'], form_validation_error:['form_id','field_type'], inquiry_prepared:['form_id'], generate_lead:['form_id']
   };
   const permitted = {
     page_type:['home','calculator','contact','investors','guide','legal','other'],
@@ -161,7 +161,7 @@
       if(value)track('calculator_option',{option:name,value});
     });
   }
-  document.addEventListener('profence:inquiry-prepared',event=>track('inquiry_prepared',{form_id:event.detail?.formId}));
+  document.addEventListener('profence:inquiry-submitted',event=>track('generate_lead',{form_id:event.detail?.formId}));
   if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting&&(choice.analytics||choice.recordings)&&!once.has('section:'+entry.target.id)){once.add('section:'+entry.target.id);track('section_view',{section:entry.target.id});}}},{threshold:0.25});document.querySelectorAll('main section[id]').forEach(el=>observer.observe(el));}
   window.addEventListener('scroll',()=>{if(!(choice.analytics||choice.recordings))return;const total=document.documentElement.scrollHeight-window.innerHeight;if(total<=0)return;const percent=window.scrollY/total*100;for(const threshold of [25,50,75,90])if(percent>=threshold&&!once.has('scroll:'+threshold)){once.add('scroll:'+threshold);track('scroll_depth',{percent:String(threshold)});}},{passive:true});
 })();

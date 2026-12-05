@@ -5,7 +5,7 @@ import Footer from '../../../components/layout/Footer.astro';
 import PageHero from '../../../components/editorial/PageHero.astro';
 import ArticleCard from '../../../components/editorial/ArticleCard.astro';
 import { guides } from '../../../data/guide';
-import { profenceAuthor as author, authorSchema } from '../../../data/profence-author';
+import { profenceAuthor as author, authorSchema, guideAuthor } from '../../../data/profence-author';
 import '../../../styles/editorial.css';
 const origin = seoEnvironment.siteUrl;
 const schema = {
@@ -16,23 +16,24 @@ const schema = {
   mainEntity: authorSchema(origin),
 };
 ---
-<Layout title={`${author.displayName} — autor poradnika | ProFence`} description="Michał Błach, autor poradnika ProFence. Praktyczne informacje o doborze ogrodzeń kompozytowych, montażu i przygotowaniu wyceny." pageType="ProfilePage" structuredData={[schema]}>
+<Layout title={`${author.displayName} — autor poradnika | ProFence`} description="Michał Błach — magister inżynier, absolwent Politechniki Wrocławskiej. W ProFence odpowiada za techniczne i formalne ustalenia oraz przygotowanie oferty." pageType="ProfilePage" structuredData={[schema]}>
 <main id="main-content" class="ed-page">
   <PageHero label="Autor poradnika" article>
     <p class="eyebrow">Autor poradnika ProFence</p>
     <h1>{author.displayName}</h1>
-    <p class="ed-lead">Dobór ogrodzeń kompozytowych i przygotowanie oferty.</p>
+    <p class="ed-lead">Przygotowanie techniczne ofert i uzgadnianie warunków zamówień.</p>
   </PageHero>
   <section class="pf-wrap section-pad author-profile" aria-labelledby="author-about">
     <img src={author.image} alt={author.name} width="240" height="240" />
     <div><h2 id="author-about">O autorze</h2><p>{author.description}</p>
-      <p>Poradniki powstają na podstawie katalogu ProFence i wskazanych w artykułach źródeł. Warunki montażu oraz szczegóły oferty ustalamy indywidualnie dla konkretnej posesji.</p>
+      <p>W publikacjach omawia parametry systemów ogrodzeniowych, kryteria doboru materiałów oraz zakres informacji niezbędnych do przygotowania oferty.</p>
+      <p>Poznaj również <a href="/poradnik/autorzy/konrad-szymonow">Konrada Szymonowa</a> — specjalistę z doświadczeniem budowlanym i wykończeniowym.</p>
       <a class="pf-button" href="/kontakt">Porozmawiaj o swoim ogrodzeniu</a>
     </div>
   </section>
   <section class="pf-wrap section-pad author-articles" aria-labelledby="author-articles">
     <h2 id="author-articles">Artykuły autora</h2>
-    <div class="ed-cards">{guides.map(item => <ArticleCard item={item} />)}</div>
+    <div class="ed-cards">{guides.filter(item => guideAuthor(item.slug).path === author.path).map(item => <ArticleCard item={item} />)}</div>
   </section>
 </main><Footer /></Layout>
 <style>

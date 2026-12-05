@@ -3,8 +3,8 @@
  * Update assumptions together after a supplier / forwarder quotation.
  */
 export const fencePricing = {
-  usdPln: 4.0808, exwModuleUsd: 2442.4 / 23, wicketCost: 850,
-  moduleWidth: 2, referenceHeight: 160, margin: 0.25, vatRate: 0.23,
+  usdPln: 4.1175, exwModuleUsd: 1992.86 / 20, wicketCost: 850,
+  moduleWidth: 2, referenceHeight: 180, margin: 0.25, vatRate: 0.23,
   origin: 1800, agency: 450, domestic: 1600, reserve: 2650,
   referenceGoods: 70 * (2442.4 / 23) * 4.0808 + 3400,
   minimumWM: 1, batchLength: 140, batchWickets: 4, extraDelivery: 250,
@@ -14,13 +14,15 @@ export type FenceInput = {
   length: number; height: number; wickets: number; model: string;
   delivery: DeliveryMode; sections?: number[]; gate?: boolean;
 };
-const freightPoints = [[2.6451, 565], [8.05, 1648], [9.5, 1924], [11, 2213]];
+// MAG Qingdao–Gdańsk, 2026-12-05: ocean + documents + THC + release.
+// Intermediate volumes are budget interpolations, not forwarder quotations.
+const freightPoints = [[2.6451, 436], [9.5, 1459]];
 const round = (n: number) => Math.round(n * 100) / 100;
 
 export function freightUsd(wm: number): number {
-  if (!Number.isFinite(wm) || wm <= 0 || wm > 11) throw new RangeError('Freight requires an individual quote.');
+  if (!Number.isFinite(wm) || wm <= 0 || wm > 9.5) throw new RangeError('Freight requires an individual quote.');
   const paid = Math.max(wm, fencePricing.minimumWM);
-  if (paid <= 2.6451) return 35 + 530 * paid / 2.6451;
+  if (paid <= 2.6451) return 35 + 401 * paid / 2.6451;
   for (let i = 1; i < freightPoints.length; i++) {
     const [x0, y0] = freightPoints[i - 1], [x1, y1] = freightPoints[i];
     if (paid <= x1) return y0 + (y1 - y0) * (paid - x0) / (x1 - x0);
@@ -50,7 +52,7 @@ export function estimateFence(input: FenceInput) {
       !Number.isFinite(height) || height < 20 || height > 300 ||
       !Number.isInteger(wickets) || wickets < 0 || wickets > 99 ||
       !['dedicated', 'shared'].includes(delivery)) return manual('Uzupełnij poprawne wymiary, liczbę furtek i sposób dostawy.');
-  if (model !== 'Pełny' || height !== p.referenceHeight) return manual('Ten model lub wysokość wymaga indywidualnej wyceny. Automatyczny szacunek dotyczy pełnego F-02 o wysokości 160 cm.');
+  if (model !== 'Pełny' || height !== p.referenceHeight) return manual('Ten model lub wysokość wymaga indywidualnej wyceny. Automatyczny szacunek dotyczy pełnego F-02 o wysokości 180 cm.');
   if (sections && (!sections.length || sections.some(n => !Number.isFinite(n) || n <= 0) || Math.abs(sections.reduce((a,b) => a+b,0)-length) > .001)) return manual('Suma długości odcinków musi odpowiadać długości przęseł. Oddziel odcinki średnikami, np. 10; 7,5; 2,5.');
   const modules = (sections ?? [length]).reduce((sum, n) => sum + Math.ceil(n / p.moduleWidth), 0);
   const own = shipment(modules, wickets);
@@ -60,7 +62,7 @@ export function estimateFence(input: FenceInput) {
     const batch = shipment(p.batchLength / p.moduleWidth, p.batchWickets);
     cost = landedCost(batch) * own.goods / batch.goods + p.extraDelivery;
   } else {
-    if (own.wm > 11) return manual('Dla tej wielkości zamówienia ustalimy indywidualną cenę transportu i całej dostawy.');
+    if (own.wm > 9.5) return manual('Dla tej wielkości zamówienia ustalimy indywidualną cenę transportu i całej dostawy.');
     cost = landedCost(own);
   }
   const net = round(cost / (1 - p.margin));
@@ -79,6 +81,6 @@ export function automaticLengthLimit(wickets: number, delivery: DeliveryMode): n
   if (delivery === 'shared') return wickets <= fencePricing.batchWickets ? fencePricing.batchLength : 0;
   if (delivery !== 'dedicated') return 0;
   let modules = 0;
-  while (shipment(modules + 1, wickets).wm <= 11) modules++;
+  while (shipment(modules + 1, wickets).wm <= 9.5) modules++;
   return modules * fencePricing.moduleWidth;
 }

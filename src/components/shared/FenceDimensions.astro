@@ -1,0 +1,29 @@
+---
+interface Props { calculator?: boolean }
+const { calculator = false } = Astro.props;
+---
+<div class="fence-dimensions" data-fence-dimensions>
+ <fieldset class="dimension-choice">
+  <legend>Jak chcesz podać wymiary?</legend>
+  <div class="dimension-options">
+   <label><input type="radio" name="lengthMode" value="direct" checked /><span>Znam długość ogrodzenia</span></label>
+   <label><input type="radio" name="lengthMode" value="plot" /><span>Podam wymiary działki</span></label>
+  </div>
+ </fieldset>
+ <div data-plot-fields hidden>
+  <p class="dimension-hint">Przyjmujemy działkę w kształcie prostokąta. Podaj przybliżone długości dwóch sąsiednich boków.</p>
+  <div class="dimension-grid">
+   <label>Długość działki (m)<input name="plotLength" type="number" min="0.1" max="499.9" step="0.1" placeholder="Np. 30" disabled /></label>
+   <label>Szerokość działki (m)<input name="plotWidth" type="number" min="0.1" max="499.9" step="0.1" placeholder="Np. 20" disabled /></label>
+  </div>
+  <p class="dimension-hint" data-perimeter-result aria-live="polite">Uzupełnij oba wymiary, aby obliczyć długość ogrodzenia.</p>
+  <p class="dimension-hint">Liczymy cały obwód działki, bez odejmowania otworów na furtki i bramy. Jeśli chcesz ogrodzić tylko część działki lub odjąć otwory, wybierz „Znam długość ogrodzenia” i wpisz odpowiednią długość.</p>
+ </div>
+ <div class="dimension-grid">
+  <label><span data-length-label>Przybliżona długość ogrodzenia (m)</span><div class:list={{'calc-range':calculator}}><input id={calculator?'calc-length':undefined} name="length" type="number" min="0.1" max="1000" step="0.1" value={calculator?'25':undefined} placeholder="Np. 25" required />{calculator&&<input type="range" min="0.1" max="158" step="0.1" value="25" data-range="length" aria-label="Długość ogrodzenia — suwak" />}</div></label>
+  <label>Planowana wysokość ogrodzenia (cm)<div class:list={{'calc-range':calculator}}><input id={calculator?'calc-height':undefined} name="height" type="number" min={calculator?'20':'1'} max="300" step="1" value={calculator?'180':undefined} placeholder="Np. 180" required={calculator} /></div></label>
+ </div>
+</div>
+<style>
+.fence-dimensions{min-width:0;margin-bottom:16px}.dimension-choice{border:0;padding:0;margin:0 0 16px;min-width:0}.dimension-choice legend{font-size:14px;font-weight:700;margin-bottom:10px}.dimension-options{display:flex;flex-wrap:wrap;gap:8px}.dimension-options label{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;min-height:44px;padding:10px 12px;border:1px solid #c9c4bd;border-radius:8px;cursor:pointer;font-size:14px!important;margin:0!important}.dimension-options label:has(input:checked){border-color:#0f2a43;background:#f2eee8}.dimension-options input[type=radio]{appearance:auto;width:18px!important;height:18px;min-height:0!important;flex:0 0 18px;margin:0;padding:0;accent-color:#0f2a43}.dimension-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dimension-grid label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600;min-width:0}.dimension-grid input{width:100%;min-width:0}.dimension-grid input[readonly]{background:#f2eee8;color:#0f2a43}.dimension-hint{font-size:13px!important;line-height:1.6!important;color:#595b5c;margin:8px 0 16px!important}[hidden]{display:none!important}@media(max-width:600px){.dimension-grid{grid-template-columns:1fr}.dimension-options{flex-direction:column}}
+</style>

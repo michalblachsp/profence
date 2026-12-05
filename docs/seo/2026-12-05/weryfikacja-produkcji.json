@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-05",
+  "sitemapStatus": 200,
+  "sitemapCount": 22,
+  "robotsTxt": "User-agent: *\nAllow: /\n\nSitemap: https://profence.pro/sitemap.xml\n",
+  "allPass": true,
+  "pages": [
+    {
+      "url": "https://profence.pro/",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/dla-inwestorow",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/dla-inwestorow",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/kalkulator",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/kalkulator",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/kontakt",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/kontakt",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/autorzy/michal-blach",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/autorzy/michal-blach",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/kompozyt-czy-lite-drewno",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/kompozyt-czy-lite-drewno",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/jak-zmierzyc-ogrodzenie",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/jak-zmierzyc-ogrodzenie",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/piec-powierzchni-desek-wpc",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/piec-powierzchni-desek-wpc",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/deski-wspolwytlaczane",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/deski-wspolwytlaczane",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/furtka-kompozytowa-jak-dobrac",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/furtka-kompozytowa-jak-dobrac",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/poradnik/ogrodzenie-poziome-czy-pionowe",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/poradnik/ogrodzenie-poziome-czy-pionowe",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/polityka-prywatnosci",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/polityka-prywatnosci",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/cookies",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/cookies",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    },
+    {
+      "url": "https://profence.pro/regulamin",
+      "status": 200,
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://profence.pro/regulamin",
+      "xRobotsTag": null,
+      "pass": true,
+      "removedLinks": false
+    }
+  ]
+}

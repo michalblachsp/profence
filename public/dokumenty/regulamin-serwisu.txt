@@ -11,7 +11,7 @@ Regulamin określa zasady bezpłatnego korzystania z informacji o ogrodzeniach, 
 
 ## 2. Warunki techniczne i bezpieczeństwo
 
-Potrzebujesz urządzenia z dostępem do internetu i aktualnej przeglądarki obsługującej HTML, CSS i JavaScript. Kalkulator i przygotowanie wiadomości wymagają JavaScript. Aby wysłać przygotowaną wiadomość, potrzebujesz skonfigurowanego programu pocztowego lub poczty internetowej. Jeśli program się nie otworzy, możesz napisać bezpośrednio na adres kontaktowy.
+Potrzebujesz urządzenia z dostępem do internetu i aktualnej przeglądarki obsługującej HTML, CSS i JavaScript. Kalkulator i wysyłka formularza wymagają JavaScript. Po wysłaniu formularza strona wyświetla potwierdzenie przyjęcia zgłoszenia albo informację o błędzie. Możesz również napisać bezpośrednio na adres kontaktowy.
 
 Nie musisz wyrażać zgody na analitykę ani zezwalać na opcjonalne cookies, aby korzystać z podstawowych funkcji. Koszt połączenia z internetem lub telefonu wynika z Twojej umowy z operatorem.
 
@@ -33,9 +33,9 @@ Zdjęcia, kolory i schematy mają charakter prezentacyjny. Wygląd na ekranie mo
 
 ## 5. Przygotowanie zapytania
 
-Formularz sprawdza poprawność podstawowych pól i tworzy wiadomość w Twoim programie pocztowym. **Wiadomość musisz wysłać samodzielnie.** Do tego momentu nie trafia ona do usługodawcy. Nie gwarantujemy dostarczenia wiadomości przez zewnętrznego dostawcę poczty; w razie braku odpowiedzi skontaktuj się ponownie.
+Formularz sprawdza poprawność podstawowych pól i przesyła zgłoszenie do serwera po naciśnięciu przycisku wysyłki. Potwierdzenie na stronie oznacza zapis zgłoszenia. Powiadomienie dla obsługi i potwierdzenie dla klienta są wysyłane e-mailem; w razie chwilowej awarii wysyłka jest ponawiana. Sprawdź również folder spam. W razie braku odpowiedzi skontaktuj się telefonicznie lub e-mailem.
 
-Pola wymagane są oznaczone w formularzu lub walidowane przed przygotowaniem wiadomości. Telefon i dodatkowe informacje są opcjonalne. Pliki nie są przesyłane przez serwis — załącz je samodzielnie w poczcie. Zapytanie służy uzyskaniu informacji lub oferty; nie jest zakupem.
+Pola wymagane są oznaczone w formularzu lub walidowane przed wysłaniem zgłoszenia. Telefon i dodatkowe informacje są opcjonalne. W kalkulatorze można przesłać maksymalnie 3 załączniki JPG, PNG, WebP lub PDF, łącznie do 500 KB. Większe pliki należy dosłać e-mailem. Zapytanie służy uzyskaniu informacji lub oferty; nie jest zakupem.
 
 ## 6. Reklamacje dotyczące działania serwisu
 

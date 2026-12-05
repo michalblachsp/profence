@@ -1,3 +1,4 @@
+import { bindFenceDimensions } from './fence-dimensions';
 import { bindInquiryForm } from './inquiry-form';
 import { estimateFence, automaticLengthLimit, type DeliveryMode } from '../data/fence-pricing';
 const form=document.querySelector<HTMLFormElement>('#calculator-form');
@@ -8,14 +9,14 @@ if(form){
  const money=(value:number)=>new Intl.NumberFormat('pl-PL',{style:'currency',currency:'PLN'}).format(value);
  const update=()=>{
   const data=new FormData(form), length=number('length'), height=number('height');
-  const valid=length.validity.valid&&height.validity.valid;
+  const valid=!!length.value&&length.validity.valid&&height.validity.valid;
   const limit=automaticLengthLimit(number('wickets').valueAsNumber,String(data.get('delivery')) as DeliveryMode);
   const range=form.querySelector<HTMLInputElement>('[data-range=length]')!;
   range.max=String(Math.max(.1,limit));
-  range.disabled=!limit;
+  range.disabled=!limit||length.readOnly;
   if(length.validity.valid)range.value=length.value;
   range.setAttribute('aria-valuetext', `${length.value} m${length.valueAsNumber>limit?' — poza zakresem automatycznej wyceny':''}`);
-  text('length-range-hint',limit?`Suwak: do ${limit} m dla wybranej liczby furtek i dostawy, przy jednym odcinku. Większą długość wpisz w polu — wycenimy ją indywidualnie. Inny układ lub wysokość niż 160 cm wymaga osobnej oferty.`:'Dla tej liczby furtek potrzebna jest indywidualna wycena dostawy. Długość wpisz w polu.');
+  text('length-range-hint',limit?`Suwak: do ${limit} m dla wybranej liczby furtek i dostawy, przy jednym odcinku. Większą długość wpisz w polu — wycenimy ją indywidualnie. Inny układ lub wysokość niż 180 cm wymaga osobnej oferty.`:'Dla tej liczby furtek potrzebna jest indywidualna wycena dostawy. Długość wpisz w polu.');
   const rawSections=String(data.get('sections')||'').trim();
   const sections=rawSections ? rawSections.split(';').map(value=>Number(value.trim().replace(',','.'))) : undefined;
   const result=estimateFence({length:length.valueAsNumber,height:height.valueAsNumber,wickets:number('wickets').valueAsNumber,model:String(data.get('model')),delivery:String(data.get('delivery')) as DeliveryMode,sections,gate:data.has('gate')});
@@ -45,6 +46,7 @@ if(form){
  const requestedDelivery=params.get('delivery');if(requestedDelivery==='shared'||requestedDelivery==='dedicated')form.querySelector<HTMLSelectElement>('[name=delivery]')!.value=requestedDelivery;
  const requestedWickets=params.get('wickets');if(requestedWickets!==null){const field=number('wickets'),before=field.value;field.value=requestedWickets;if(!field.validity.valid)field.value=before;}
  for(const key of ['length','height']){const value=params.get(key);if(value){const field=number(key),before=field.value;field.value=value;if(!field.validity.valid)field.value=before;const range=form.querySelector<HTMLInputElement>(`[data-range="${key}"]`);if(range)range.value=field.value;}}
+ bindFenceDimensions(form);
  update();
  bindInquiryForm(form, 'calculator', document.getElementById('calc-status')!, update);
 }

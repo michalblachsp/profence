@@ -1,3 +1,5 @@
+> Aktualizacja 2026-12-05: formularze zostały przepięte z mailto na Cloud Functions i kolejkę Firestore. Aktualny opis konfiguracji, potwierdzeń, załączników i ponawiania wysyłki: `functions/README.md`. Starsze wzmianki o mailto poniżej opisują historię wdrożenia.
+
 # ProFence — implementation notes
 
 ## Design source

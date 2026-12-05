@@ -22,7 +22,7 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
   assert.equal(await page.locator('[data-range=length]').isDisabled(),!limit);
   for(const length of [.1,1.9,2,2.1,20,25,26,26.1,140,limit||1,(limit||0)+.1,1000]){
    await fill('length',length);
-   const expected=estimateFence({length,height:160,wickets,delivery,model:'Pełny'});
+   const expected=estimateFence({length,height:180,wickets,delivery,model:'Pełny'});
    assert.equal(await page.locator('#summary-price').innerText(),expected.status==='estimated'?`${money(expected.net)} netto`:'Wycena indywidualna');
    if(expected.status==='estimated')assert.equal(await page.locator('#summary-modules').innerText(),String(expected.modules));
    scenarios++;
@@ -31,7 +31,7 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  await fill('wickets',0);await page.locator('[name=delivery]').selectOption('dedicated');await fill('length',20);
  const slider=page.locator('[data-range=length]');
  await slider.focus();await page.keyboard.press('End');
- assert.equal(await page.locator('[name=length]').inputValue(),'190');
+ assert.equal(await page.locator('[name=length]').inputValue(),String(automaticLengthLimit(0,'dedicated')));
  assert.notEqual(await page.locator('#summary-price').innerText(),'Wycena indywidualna');
  await page.keyboard.press('Home');assert.equal(await page.locator('[name=length]').inputValue(),'0.1');
  await fill('length',20);const before=await page.locator('#summary-price').innerText();
@@ -39,10 +39,10 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  assert.equal(await page.locator('#summary-price').innerText(),'Wycena indywidualna');
  assert.ok((await page.locator('#summary-partial').innerText()).includes(before));
  await page.locator('[name=gate]').uncheck();assert.equal(await page.locator('#summary-price').innerText(),before);
- for(const height of [20,159,160,161,180,300]){
-  await fill('height',height);assert.equal((await page.locator('#summary-price').innerText())==='Wycena indywidualna',height!==160);scenarios++;
+ for(const height of [20,159,180,161,160,300]){
+  await fill('height',height);assert.equal((await page.locator('#summary-price').innerText())==='Wycena indywidualna',height!==180);scenarios++;
  }
- await fill('height',160);
+ await fill('height',180);
  for(const model of ['Pełny','Z prześwitami','Mieszany','Pionowy','Potrzebuję pomocy w wyborze']){
   await page.locator(`[name=model][value="${model}"]`).locator('..').click();
   assert.equal((await page.locator('#summary-price').innerText())==='Wycena indywidualna',model!=='Pełny');scenarios++;
@@ -65,17 +65,17 @@ for(const engine of [chromium,webkit].filter(e=>!process.env.TEST_ENGINE||e.name
  await fill('sections','');
  for(const [name,value] of [['length',''],['length','0'],['length','1001'],['height',''],['height','19'],['wickets','1.5'],['wickets','-1'],['wickets','100']]){
   await fill(name,value);assert.equal(await page.locator('#summary-price').innerText(),'Wycena indywidualna');assert.match(await page.locator('#summary-delivery').innerText(),/poprawne/);
-  await fill('length',20);await fill('height',160);await fill('wickets',0);scenarios++;
+  await fill('length',20);await fill('height',180);await fill('wickets',0);scenarios++;
  }
  await page.locator('[data-count="-1"]').click();assert.equal(await page.locator('[name=wickets]').inputValue(),'0');
  await page.locator('[data-count="1"]').click();assert.equal(await page.locator('[name=wickets]').inputValue(),'1');assert.notEqual(await page.locator('#summary-price').innerText(),before);
  await fill('wickets',99);await page.locator('[data-count="1"]').click();assert.equal(await page.locator('[name=wickets]').inputValue(),'99');
- await page.goto(origin+'/kalkulator?height=180&length=200&gate=1&wickets=2&delivery=shared&model=Pionowy&color=Teak&surface=Gładka');
+ await page.goto(origin+'/kalkulator?height=160&length=200&gate=1&wickets=2&delivery=shared&model=Pionowy&color=Teak&surface=Gładka');
  await page.locator('#summary-price').filter({hasText:'Wycena indywidualna'}).waitFor();
  assert.equal(await page.locator('#summary-model').innerText(),'Pionowy');assert.equal(await page.locator('#summary-gate').innerText(),'Tak');
  await page.goto(origin+'/kalkulator?height=bad&length=-1&wickets=100&model=invalid&delivery=invalid');
  await page.locator('#summary-price').filter({hasText:'netto'}).waitFor();
- assert.equal(await page.locator('[name=height]').inputValue(),'160');assert.equal(await page.locator('[name=length]').inputValue(),'25');
+ assert.equal(await page.locator('[name=height]').inputValue(),'180');assert.equal(await page.locator('[name=length]').inputValue(),'25');
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow');
  // Native validation must block preparation; a valid form prepares mail only.
  await page.evaluate(()=>{window.inquiries=0;document.addEventListener('profence:inquiry-prepared',()=>window.inquiries++);});

@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://profence.pro/poradnik/autorzy/michal-blach",
+    "status": 200,
+    "pass": true
+  },
+  {
+    "url": "https://profence.pro/poradnik/autorzy/konrad-szymonow",
+    "status": 200,
+    "pass": true
+  },
+  {
+    "url": "https://profence.pro/poradnik/autorzy/kacper-mielczarek",
+    "status": 200,
+    "pass": true
+  },
+  {
+    "sitemap": true
+  },
+  {
+    "avatar": "konrad-szymonow",
+    "status": 200
+  },
+  {
+    "avatar": "kacper-mielczarek",
+    "status": 200
+  }
+]

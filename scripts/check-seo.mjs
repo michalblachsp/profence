@@ -3,6 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { productionOrigin } from '../src/lib/site-config.mjs';
 
+const guideAuthors = JSON.parse(await readFile(new URL('../src/data/guide-authors.json', import.meta.url), 'utf8'));
 const root = path.resolve(process.env.SEO_OUTPUT_DIR || 'dist');
 const preview = (process.env.SEO_EXPECT_MODE || process.env.SEO_ENV) === 'preview';
 const origin = process.env.SEO_EXPECT_ORIGIN || productionOrigin;
@@ -60,7 +61,9 @@ for (const file of htmlFiles) {
   if (route.startsWith('/poradnik/') && !route.includes('/autorzy/')) {
     const articles = nodes.filter(n => n['@type'] === 'Article');
     check(articles.length === 1, `${route}: expected one Article`);
-    check(articles[0]?.author?.url === origin + '/poradnik/autorzy/michal-blach', `${route}: author not connected`);
+    const authorSlug = guideAuthors[route.slice('/poradnik/'.length)] || 'michal-blach';
+    check(articles[0]?.author?.url === origin + '/poradnik/autorzy/' + authorSlug, `${route}: author not connected`);
+    check(html.includes(`href="/poradnik/autorzy/${authorSlug}" rel="author"`), `${route}: visible author not connected`);
     check(meta('og:type') === 'article', `${route}: missing article OG type`);
   }
   if (html.includes('class="pf-breadcrumb"')) check(nodes.filter(n => n['@type'] === 'BreadcrumbList').length === 1, `${route}: missing breadcrumb schema`);

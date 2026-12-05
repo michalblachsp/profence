@@ -1,0 +1,11 @@
+rules_version = '2';
+// inquiries: validated contact/quote payload, attachments and mail delivery state.
+// inquiryLimits: HMAC rate-limit keys, counters and expiry; no plaintext IPs.
+// Only the Admin SDK in Cloud Functions accesses these collections through IAM.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -35,7 +35,7 @@ test('campaign, URL, event parameters exclude personal payloads',()=>{
  const a=boot(saved(true,false));const config=a.window.dataLayer.find(x=>x[0]==='config')[2];
  assert.equal(config.page_location,'https://profence-lp.web.app/kontakt');assert.equal(config.page_referrer,'https://example.com');assert.equal(config.campaign_source,'google');assert.equal(config.campaign_name,undefined);
  a.window.profenceTrack('inquiry_prepared',{form_id:'contact',email:'private@example.com'});const event=a.window.dataLayer.at(-1);assert.equal(event[1],'inquiry_prepared');assert.deepEqual(Object.keys(event[2]),['form_id']);
- const count=a.window.dataLayer.length;a.window.profenceTrack('generate_lead',{email:'private@example.com'});assert.equal(a.window.dataLayer.length,count);
+ a.window.profenceTrack('generate_lead',{form_id:'calculator',email:'private@example.com'});const lead=a.window.dataLayer.at(-1);assert.equal(lead[1],'generate_lead');assert.deepEqual(Object.keys(lead[2]),['form_id']);
 });
 test('production custom domain enables consented analytics',()=>{
  for(const host of ['profence.pro','www.profence.pro'])assert.equal(boot(saved(true,true),host).scripts.length,2);

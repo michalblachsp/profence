@@ -1,0 +1,46 @@
+---
+import { seoEnvironment } from '../../../lib/seo-config';
+import Layout from '../../../layouts/Layout.astro';
+import Footer from '../../../components/layout/Footer.astro';
+import ArticleCard from '../../../components/editorial/ArticleCard.astro';
+import { guides } from '../../../data/guide';
+import PageHero from '../../../components/editorial/PageHero.astro';
+import { konradAuthor as author, authorSchema, guideAuthor } from '../../../data/profence-author';
+import '../../../styles/editorial.css';
+const origin = seoEnvironment.siteUrl;
+const schema = {
+  '@type': 'ProfilePage',
+  '@id': `${origin}${author.path}#webpage`,
+  url: new URL(author.path, origin).href,
+  name: `${author.displayName} — autor poradnika ProFence`,
+  mainEntity: authorSchema(origin, author),
+};
+---
+<Layout title={`${author.displayName} — autor poradnika | ProFence`} description="Konrad Szymonow — specjalista z wieloletnim doświadczeniem w budownictwie, pracach wykończeniowych, zagospodarowaniu posesji i ogrodzeniach." pageType="ProfilePage" structuredData={[schema]}>
+<main id="main-content" class="ed-page">
+  <PageHero label="Autor poradnika" article>
+    <p class="eyebrow">Autor poradnika ProFence</p>
+    <h1>{author.displayName}</h1>
+    <p class="ed-lead">Budownictwo, zagospodarowanie posesji i montaż ogrodzeń.</p>
+  </PageHero>
+  <section class="pf-wrap section-pad author-profile" aria-labelledby="author-about">
+    <img src={author.image} alt="" width="240" height="240" />
+    <div><h2 id="author-about">O autorze</h2><p>{author.description}</p>
+      <p>W publikacjach przedstawia praktyczne aspekty realizacji ogrodzeń: pomiary, przygotowanie terenu, dobór sposobu posadowienia oraz kolejność prac montażowych.</p>
+      <p>Poznaj również <a href="/poradnik/autorzy/michal-blach">Michała Błacha</a>, który odpowiada za techniczną i formalną stronę oferty.</p>
+      <a class="pf-button" href="/kontakt">Porozmawiaj o swoim ogrodzeniu</a>
+    </div>
+  </section>
+  <section class="pf-wrap section-pad author-articles" aria-labelledby="author-articles">
+    <h2 id="author-articles">Artykuły autora</h2>
+    <div class="ed-cards">{guides.filter(item => guideAuthor(item.slug).path === author.path).map(item => <ArticleCard item={item} />)}</div>
+  </section>
+</main><Footer /></Layout>
+<style>
+.author-profile{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start;}
+.author-profile>img{width:240px;height:auto;border-radius:24px;}
+.author-profile p{font-size:18px;line-height:1.75;margin-top:20px;max-width:760px;}
+.author-profile .pf-button{margin-top:24px;}
+.author-articles{padding-top:0;}.author-articles .ed-cards{margin-top:32px;}
+@media(max-width:700px){.author-profile{grid-template-columns:1fr;gap:28px;}.author-profile>img{width:160px;}.author-profile p{font-size:16px;}}
+</style>
