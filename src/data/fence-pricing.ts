@@ -12,7 +12,7 @@ export const fencePricing = {
 export type DeliveryMode = 'dedicated' | 'shared';
 export type FenceInput = {
   length: number; height: number; wickets: number; model: string;
-  delivery: DeliveryMode; sections?: number[];
+  delivery: DeliveryMode; sections?: number[]; gate?: boolean;
 };
 const freightPoints = [[2.6451, 565], [8.05, 1648], [9.5, 1924], [11, 2213]];
 const round = (n: number) => Math.round(n * 100) / 100;
@@ -66,9 +66,19 @@ export function estimateFence(input: FenceInput) {
   const net = round(cost / (1 - p.margin));
   const fenceShare = modules * p.exwModuleUsd * p.usdPln / own.goods;
   const fence = round(net * fenceShare), wicket = round(net - fence);
-  return { status: 'estimated' as const, fence, wicket, net, gross: round(net * (1+p.vatRate)),
+  return { status: input.gate ? 'partial' as const : 'estimated' as const, fence, wicket, net, gross: round(net * (1+p.vatRate)),
     perMeter: round(fence / length), modules, delivery, cost: round(cost),
     reason: delivery === 'shared'
       ? 'Szacunek przy dołączeniu do większej dostawy. Dostępność partii, termin i koszt dowozu potwierdzimy w ofercie.'
       : 'Szacunek osobnej dostawy, uwzględniający wielkość zamówienia. Termin i transport pod wskazany adres potwierdzimy w ofercie.' };
+}
+
+/** Maximum continuous fence length supported by the quoted delivery model. */
+export function automaticLengthLimit(wickets: number, delivery: DeliveryMode): number {
+  if (!Number.isInteger(wickets) || wickets < 0 || wickets > 99) return 0;
+  if (delivery === 'shared') return wickets <= fencePricing.batchWickets ? fencePricing.batchLength : 0;
+  if (delivery !== 'dedicated') return 0;
+  let modules = 0;
+  while (shipment(modules + 1, wickets).wm <= 11) modules++;
+  return modules * fencePricing.moduleWidth;
 }

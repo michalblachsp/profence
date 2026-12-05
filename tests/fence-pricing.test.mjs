@@ -37,3 +37,49 @@ test('all supported volumes retain target margin and reconcile display totals',(
   assert.equal(r.wicket,0);assert.equal(r.fence,r.net);
  }
 });
+
+test('gate marks an incomplete total and preserves the priced material subtotal',()=>{
+ const full=estimateFence(base),partial=estimateFence({...base,gate:true});
+ assert.equal(partial.status,'partial');assert.equal(partial.net,full.net);
+ assert.equal(estimateFence({...base,gate:true,height:180}).status,'manual');
+});
+test('exhaustive length sweep: monotonic module prices, delivery boundaries, VAT and allocation',()=>{
+ let checked=0;
+ for(const delivery of ['shared','dedicated'])for(const wickets of [0,1,2,4,5,10,20,30,99]){
+  let previous=null,manualReached=false;
+  for(let decimeters=1;decimeters<=10000;decimeters++){
+   const r=estimateFence({...base,length:decimeters/10,wickets,delivery});checked++;
+   if(r.status==='manual'){manualReached=true;continue;}
+   assert.equal(manualReached,false,'price must not reappear above freight limit');
+   assert.ok(Number.isFinite(r.net)&&r.net>0);
+   assert.equal(r.modules,Math.ceil(decimeters/20));
+   assert.ok(Math.abs(r.net-r.fence-r.wicket)<.011);
+   assert.equal(r.gross,Math.round(r.net*1.23*100)/100);
+   if(previous){
+    if(r.modules===previous.modules)assert.equal(r.net,previous.net);
+    else assert.ok(r.net>previous.net);
+   }
+   previous=r;
+  }
+ }
+ console.log(`Checked ${checked} length / wicket / delivery combinations`);
+});
+test('all heights, models, malformed sections and invalid numeric boundaries',()=>{
+ for(let height=20;height<=300;height++)for(const model of ['Pełny','Z prześwitami','Mieszany','Pionowy','Potrzebuję pomocy w wyborze']){
+  assert.equal(estimateFence({...base,height,model}).status,height===160&&model==='Pełny'?'estimated':'manual');
+ }
+ for(const sections of [[],[NaN],[Infinity],[-1,141],[0,140],[139.9]]) assert.equal(estimateFence({...base,sections}).status,'manual');
+ for(const key of ['length','height','wickets'])for(const value of [NaN,Infinity,-Infinity,-1,1001]) assert.equal(estimateFence({...base,[key]:value}).status,'manual');
+ for(const wickets of [0,1,2,3]){
+  const a=estimateFence({...base,wickets}),b=estimateFence({...base,wickets:wickets+1});
+  assert.ok(b.net>a.net);assert.ok(b.wicket>a.wicket);
+ }
+});
+test('slider limits exactly match valid freight boundaries for each wicket count',async()=>{
+ const {automaticLengthLimit}=await import('../src/data/fence-pricing.ts');
+ for(const delivery of ['dedicated','shared'])for(let wickets=0;wickets<=99;wickets++){
+  const length=automaticLengthLimit(wickets,delivery);
+  if(length)assert.equal(estimateFence({...base,length,wickets,delivery}).status,'estimated');
+  assert.equal(estimateFence({...base,length:length+.1,wickets,delivery}).status,'manual');
+ }
+});

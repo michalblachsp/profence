@@ -28,9 +28,12 @@ try{
  assert.match(await page.locator('#summary-gross').innerText(),/78\s860,45/);
  await page.locator('[name=gate]').check();
  assert.match(await page.locator('#summary-price-scope').innerText(),/Brama do osobnej wyceny/);
- await page.locator('[name=model][value=Mieszany]').check({force:true});
  assert.equal(await page.locator('#summary-price').innerText(),'Wycena indywidualna');
- await page.locator('[name=model][value=Pełny]').check({force:true});
+ assert.match(await page.locator('#summary-partial').innerText(),/64\s114,19/);
+ await page.locator('[name=gate]').uncheck();
+ await page.locator('[name=model][value=Mieszany]').locator('..').click();
+ assert.equal(await page.locator('#summary-price').innerText(),'Wycena indywidualna');
+ await page.locator('[name=model][value=Pełny]').locator('..').click();
  await page.locator('[name=length]').fill('200');
  assert.equal(await page.locator('#summary-price').innerText(),'Wycena indywidualna');
  await page.locator('[name=length]').fill('20');await page.locator('[name=wickets]').fill('0');await page.locator('[name=delivery]').selectOption('shared');

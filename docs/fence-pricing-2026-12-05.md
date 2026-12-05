@@ -15,3 +15,5 @@ Podstawa: [analiza kosztów i wolumenów](https://docs.google.com/document/d/1aq
 Kontrole: `node --test tests/fence-pricing.test.mjs tests/profence-analytics.test.mjs`, `npm run check`, `npm run build`, `node scripts/check-fence-calculator.mjs` (adres przez CALCULATOR_URL). Testy przeglądarkowe wymagają Chrome.
 
 Kontrola referencji: 140 m + 4 furtki, osobny import: koszt 48 085,64 zł, sprzedaż 64 114,19 zł netto / 78 860,45 zł brutto. 20 m bez furtek: 640,47 zł netto/mb osobno lub 428,47 zł netto/mb w partii zbiorczej.
+
+Aktualizacja po audycie kalkulatora: zaznaczenie bramy zwraca status `partial` — kwoty oznaczają tylko przęsła i furtki, nie pełne zamówienie. Suwak długości jest ograniczony do maksymalnej długości obsługiwanej dla wybranej dostawy i liczby furtek; większe wymiary można wpisać ręcznie. Suwak wysokości usunięto, pozostawiając pole liczbowe. Zakres weryfikacji i ograniczenia: [audyt kalkulatora](calculator-audit-2026-12-05.md).
