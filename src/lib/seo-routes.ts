@@ -1,60 +1,11 @@
-/** Public canonical content routes. Redirects and legacy pages are excluded. */
+import { guides } from '../data/guide';
+import { profenceAuthor } from '../data/profence-author';
+
+// Content revision, not the build timestamp. Update after meaningful page changes.
+export const contentModified = '2026-12-05';
 export const seoRoutes = [
-  { path: "/blog/historia-napraw-urzadzenia", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/najczestsze-bledy-w-protokolach-serwisowych", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/protokol-serwisowy-wzor", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/dokumentacja-serwisowa", changefreq: "monthly", priority: "0.6" },
-  { path: "/", changefreq: "weekly", priority: "1.0" },
-  { path: "/cennik/abonament", changefreq: "monthly", priority: "0.9" },
-  { path: "/cennik/licencja", changefreq: "monthly", priority: "0.9" },
-  { path: "/rozwiazania/enterprise", changefreq: "monthly", priority: "0.9" },
-  { path: "/kontakt", changefreq: "monthly", priority: "0.8" },
-  { path: "/polityka-prywatnosci", changefreq: "yearly", priority: "0.3" },
-  { path: "/cookies", changefreq: "yearly", priority: "0.3" },
-  { path: "/blog", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/jak-sprawdzic-czy-firma-potrzebuje-cmms", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/najczestsze-bledy-przy-wdrazaniu-cmms", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/cmms-a-system-zgloszen-serwisowych", changefreq: "monthly", priority: "0.6" },
-  { path: "/blog/cmms-co-to-jest", changefreq: "monthly", priority: "0.6" },
-  {
-    path: "/blog/excel-email-czy-program-serwisowy",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/blog/zgloszenia-serwisowe-od-zgloszenia-do-zamkniecia",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/blog/zglaszanie-usterek-kodem-qr",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/blog/autorzy/kacper-jagiello",
-    changefreq: "monthly",
-    priority: "0.5",
-  },
-  { path: "/wdrozenia", changefreq: "monthly", priority: "0.6" },
-  {
-    path: "/wdrozenia/system-cmms-dla-producenta-spozywczego",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/wdrozenia/system-dyspozytorski-dla-firmy-transportowej",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/wdrozenia/system-utrzymania-dla-sieci-hoteli",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-  {
-    path: "/wdrozenia/system-obslugi-prac-dla-firmy-remontowej",
-    changefreq: "monthly",
-    priority: "0.6",
-  },
-];
+  '/', '/dla-inwestorow', '/kalkulator', '/kontakt', '/poradnik',
+  profenceAuthor.path,
+  ...guides.map(item => `/poradnik/${item.slug}`),
+  '/polityka-prywatnosci', '/cookies', '/regulamin',
+].map(path => ({ path, lastmod: contentModified }));

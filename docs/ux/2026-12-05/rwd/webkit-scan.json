@@ -1,0 +1,1579 @@
+[
+  {
+    "width": 320,
+    "route": "/",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/kalkulator",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "gate",
+        "height": 24
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/kontakt",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SELECT",
+        "cls": "",
+        "text": "PełnyZ prześwitamiMieszanyPionowyPo",
+        "height": 27
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/dla-inwestorow",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/kompozyt-czy-lite-drewno",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/piec-powierzchni-desek-wpc",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/deski-wspolwytlaczane",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/furtka-kompozytowa-jak-dobrac",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/ogrodzenie-poziome-czy-pionowe",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/poradnik/autorzy/michal-blach",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/cookies",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "Nazwa\nDostawca / technologia\nCel\nOkres\nWarunek"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Nazwa\nDostawca / technologia\nCel\nOkres\nWarunek"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Dostawca / technologia"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Cel"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Okres"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Warunek"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "profence.consent.v2\nProFence / localStorage\nZapamiętani"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "profence.consent.v2\nProFence / localStorage\nZapamiętani"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "ProFence / localStorage"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapamiętanie wersji komunikatu, decyzji, daty i losoweg"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Uznawany za ważny przez 180 dni; zastępowany kolejnym w"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapis niezbędny do obsługi decyzji"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "_ga\nGoogle Analytics / cookie własne\nRozróżnienie przeg"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Google Analytics / cookie własne"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Rozróżnienie przeglądarek w statystykach"
+      }
+    ],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/polityka-prywatnosci",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "Cel\nZakres\nPodstawa RODO"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Cel\nZakres\nPodstawa RODO"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Podstawa RODO"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "Odpowiedź na zapytanie o ofertę i działania przed zawar"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Odpowiedź na zapytanie o ofertę i działania przed zawar"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. b — gdy jesteś potencjalną stroną um"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Kontakt z przedstawicielami firm i odpowiedzi na inne p"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — uzasadniony interes w prowadzeni"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Udostępnienie i zabezpieczenie strony, diagnostyka nadu"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — bezpieczne i sprawne działanie s"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Statystyki Google Analytics 4\nPseudonimowe identyfikato"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — dobrowolna zgoda"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Mapy kliknięć i nagrania sesji Microsoft Clarity\nIntera"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — osobno wybierana zgoda"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Zapamiętanie i obsługa decyzji dotyczącej prywatności\nW"
+      }
+    ],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/regulamin",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 320,
+    "route": "/404",
+    "status": 404,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/kalkulator",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "gate",
+        "height": 24
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/kontakt",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SELECT",
+        "cls": "",
+        "text": "PełnyZ prześwitamiMieszanyPionowyPo",
+        "height": 27
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/dla-inwestorow",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/kompozyt-czy-lite-drewno",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/piec-powierzchni-desek-wpc",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/deski-wspolwytlaczane",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/furtka-kompozytowa-jak-dobrac",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/ogrodzenie-poziome-czy-pionowe",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/poradnik/autorzy/michal-blach",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/cookies",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "Nazwa\nDostawca / technologia\nCel\nOkres\nWarunek"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Nazwa\nDostawca / technologia\nCel\nOkres\nWarunek"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Cel"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Okres"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Warunek"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "profence.consent.v2\nProFence / localStorage\nZapamiętani"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "profence.consent.v2\nProFence / localStorage\nZapamiętani"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapamiętanie wersji komunikatu, decyzji, daty i losoweg"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Uznawany za ważny przez 180 dni; zastępowany kolejnym w"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zapis niezbędny do obsługi decyzji"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "_ga\nGoogle Analytics / cookie własne\nRozróżnienie przeg"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Rozróżnienie przeglądarek w statystykach"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Do 180 dni w konfiguracji strony"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Zgoda na GA4"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "_ga_F8EKWQ3239\nGoogle Analytics / cookie własne\nStan se"
+      }
+    ],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/polityka-prywatnosci",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [
+      {
+        "tag": "THEAD",
+        "cls": "",
+        "text": "Cel\nZakres\nPodstawa RODO"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Cel\nZakres\nPodstawa RODO"
+      },
+      {
+        "tag": "TH",
+        "cls": "",
+        "text": "Podstawa RODO"
+      },
+      {
+        "tag": "TBODY",
+        "cls": "",
+        "text": "Odpowiedź na zapytanie o ofertę i działania przed zawar"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Odpowiedź na zapytanie o ofertę i działania przed zawar"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. b — gdy jesteś potencjalną stroną um"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Kontakt z przedstawicielami firm i odpowiedzi na inne p"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — uzasadniony interes w prowadzeni"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Udostępnienie i zabezpieczenie strony, diagnostyka nadu"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. f — bezpieczne i sprawne działanie s"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Statystyki Google Analytics 4\nPseudonimowe identyfikato"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — dobrowolna zgoda"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Mapy kliknięć i nagrania sesji Microsoft Clarity\nIntera"
+      },
+      {
+        "tag": "TD",
+        "cls": "",
+        "text": "Art. 6 ust. 1 lit. a — osobno wybierana zgoda"
+      },
+      {
+        "tag": "TR",
+        "cls": "",
+        "text": "Zapamiętanie i obsługa decyzji dotyczącej prywatności\nW"
+      }
+    ],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/regulamin",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 390,
+    "route": "/404",
+    "status": 404,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/kalkulator",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "gate",
+        "height": 24
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/kontakt",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SELECT",
+        "cls": "",
+        "text": "PełnyZ prześwitamiMieszanyPionowyPo",
+        "height": 27
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/dla-inwestorow",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/kompozyt-czy-lite-drewno",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/piec-powierzchni-desek-wpc",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/deski-wspolwytlaczane",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/furtka-kompozytowa-jak-dobrac",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/ogrodzenie-poziome-czy-pionowe",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/poradnik/autorzy/michal-blach",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/cookies",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/polityka-prywatnosci",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/regulamin",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 768,
+    "route": "/404",
+    "status": 404,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": []
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/kalkulator",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "gate",
+        "height": 24
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/kontakt",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SELECT",
+        "cls": "",
+        "text": "PełnyZ prześwitamiMieszanyPionowyPo",
+        "height": 27
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/dla-inwestorow",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/kompozyt-czy-lite-drewno",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/ogrodzenia-kompozytowe-wady-i-zalety",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/jak-zmierzyc-ogrodzenie",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/piec-powierzchni-desek-wpc",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/deski-wspolwytlaczane",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/sztachety-kompozytowe-czy-gotowe-przesla",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/furtka-kompozytowa-jak-dobrac",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/brama-przesuwna-wpc-co-ustalic-przed-wycena",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/ogrodzenie-poziome-czy-pionowe",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/poradnik/autorzy/michal-blach",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/cookies",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/polityka-prywatnosci",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/regulamin",
+    "status": 200,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/404",
+    "status": 404,
+    "errors": [],
+    "overflow": false,
+    "offenders": [],
+    "broken": [],
+    "smallControls": [
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Pełne dane firmy",
+        "height": 22
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Ustawienia cookies",
+        "height": 20
+      }
+    ]
+  }
+]

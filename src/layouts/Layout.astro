@@ -1,23 +1,43 @@
 ---
-import "../styles/global.css";
-import ProFenceAnalytics from "../components/analytics/ProFenceAnalytics.astro";
-import "../styles/profence.css";
-import type { SeoMetadata } from "../lib/seo-config";
-interface Props extends SeoMetadata { structuredData?: unknown[]; breadcrumbItems?: unknown[]; preloadImage?: string | {href:string;srcset?:string;sizes?:string;type?:string}; }
-const { lang="pl", title="Ogrodzenia kompozytowe WPC – systemy modułowe | ProFence", description="Ogrodzenia kompozytowe WPC: pełne, z prześwitami i mieszane. Dobierz furtkę oraz bramę. Zapytaj o wycenę.", noindex=false } = Astro.props;
-const origin=import.meta.env.SEO_SITE_URL;
-const indexable=import.meta.env.SEO_ENV === "production" && import.meta.env.SEO_DOMAIN_CONFIRMED === "true" && !!origin && !noindex;
+import '../styles/global.css';
+import '../styles/profence.css';
+import ProFenceAnalytics from '../components/analytics/ProFenceAnalytics.astro';
+import { seoEnvironment, type SeoMetadata } from '../lib/seo-config';
+import { canonicalUrl, robotsValue, serializeJsonLd } from '../lib/site-config.mjs';
+import { organizationSchema, websiteSchema } from '../lib/structured-data';
+interface Props extends SeoMetadata {}
+const {
+  lang = 'pl', title = 'Ogrodzenia kompozytowe WPC – systemy modułowe | ProFence',
+  description = 'Ogrodzenia kompozytowe WPC: pełne, z prześwitami i mieszane. Dobierz kolor, powierzchnię, furtkę oraz bramę. Skorzystaj z kalkulatora i zapytaj o wycenę.',
+  noindex = false, ogImage = '/og/profence.jpg',
+  ogImageAlt = 'ProFence — ogrodzenia kompozytowe WPC', ogType = 'website', pageType = 'WebPage', structuredData = [],
+} = Astro.props;
+const origin = seoEnvironment.siteUrl;
+const canonical = canonicalUrl(Astro.url.pathname, origin);
+const image = new URL(ogImage, origin).href;
+const is404 = Astro.url.pathname === '/404' || Astro.url.pathname === '/404.html';
+const graph = [
+  ...(Astro.url.pathname === '/' ? [organizationSchema(origin), websiteSchema(origin)] : []),
+  ...(!is404 ? [{ '@type': pageType, '@id': `${canonical}#webpage`, url: canonical, name: title, description, inLanguage: 'pl-PL', isPartOf: { '@id': `${origin}/#website` }, about: { '@id': `${origin}/#organization` } }] : []),
+  ...structuredData,
+];
 ---
 <!doctype html>
 <html lang={lang}>
  <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title><meta name="description" content={description} />
-  <meta name="robots" content={indexable ? "index, follow" : "noindex, nofollow"} />
+  <meta name="robots" content={robotsValue(seoEnvironment.indexable && !noindex && !is404)} />
   <meta name="theme-color" content="#0F2A43" /><meta name="application-name" content="ProFence" />
   <link rel="icon" type="image/svg+xml" href="/brand/profence/favicon.svg" />
-  {origin && <link rel="canonical" href={new URL(Astro.url.pathname,origin).href} />}
-  <meta property="og:site_name" content="ProFence" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:locale" content="pl_PL" />
+  <link rel="preload" href="/fonts/profence-font-0.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="apple-touch-icon" sizes="180x180" href="/brand/profence/apple-touch-icon.png" />
+  {!is404 && <link rel="canonical" href={canonical} />}
+  <meta property="og:site_name" content="ProFence" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={ogType} /><meta property="og:locale" content="pl_PL" />
+  {!is404 && <meta property="og:url" content={canonical} />}
+  <meta property="og:image" content={image} /><meta property="og:image:secure_url" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:type" content="image/jpeg" /><meta property="og:image:alt" content={ogImageAlt} />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={image} /><meta name="twitter:image:alt" content={ogImageAlt} />
+  {graph.length > 0 && <script type="application/ld+json" set:html={serializeJsonLd({ '@context': 'https://schema.org', '@graph': graph })} />}
  </head>
  <body><a class="pf-skip" href="#main-content">Przejdź do treści</a><slot /><ProFenceAnalytics /></body>
 </html>

@@ -12,7 +12,7 @@
   const gaInput = document.getElementById('pf-consent-ga');
   const clarityInput = document.getElementById('pf-consent-clarity');
   const status = document.getElementById('pf-consent-status');
-  const hosts = ['profence-lp.web.app', 'profence-lp.firebaseapp.com'];
+  const hosts = ['profence.pro', 'www.profence.pro', 'profence-lp.web.app', 'profence-lp.firebaseapp.com'];
   const allowedHost = hosts.includes(location.hostname);
   let choice = {analytics:false, recordings:false};
   let gaStarted = false, clarityStarted = false;

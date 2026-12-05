@@ -1,26 +1,38 @@
 # ProFence
 
-Astro + Tailwind landing page based on the ProFence Figma design. Scaffold originally copied from UsterkaLP.
+Serwis ProFence w Astro i Tailwind CSS: strona główna, oferta dla inwestorów, kalkulator, kontakt, poradnik i dokumenty prawne.
+Domena kanoniczna: **https://profence.pro**.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Validation: `npm run build`, `npm run check`.
+Weryfikacja: `npm run check`, `npm test`, `npm run build`, `npm run check:seo`.
+Build generuje grafiki Open Graph. Test SEO sprawdza wszystkie gotowe strony, metadane, JSON-LD, mapę i odwołania do plików.
+Testy przeglądarkowe: `scripts/check-fence-calculator.mjs` i `scripts/check-rwd.mjs`.
 
-Implemented: responsive home page, brand identity, original local design assets and fonts, investor page, menu, FAQ and quote form.
+Formularze przygotowują wiadomość w programie pocztowym (mailto). Użytkownik wysyła ją samodzielnie. Pomiar GA4 i Clarity działa po uzyskaniu zgody.
 
-Quote form currently prepares an email in the user's email client (mailto). Automatic lead capture / sending is not connected.
+## Build i publikacja
 
-See `docs/profence-implementation.md` for design sources, known differences and pre-launch work. Legacy Usterka routes and helpers are still present in the copied scaffold and must not be published as ProFence content.
-
-Firebase Hosting project: `profence-lp` — https://profence-lp.web.app
+Domyślny build produkcyjny umożliwia indeksowanie i używa wyłącznie `https://profence.pro` jako adresu kanonicznego.
 
 ```sh
-SEO_SITE_URL=https://profence-lp.web.app npm run build
-node scripts/prepare-hosting.mjs
+npm run prepare:hosting
 npx firebase-tools deploy --project profence-lp --only hosting
 ```
 
-`firebase.json` publishes only the prepared ProFence pages and their assets. The current draft retains `noindex, nofollow`.
+Przed pierwszą publikacją produkcyjną domena musi mieć działający DNS i poprawny certyfikat HTTPS.
+`firebase.json` publikuje zawartość `output/firebase-profence`, przygotowaną i zweryfikowaną z aktualnego buildu.
+
+Wersja robocza bez indeksowania:
+
+```sh
+SEO_ENV=preview npm run prepare:hosting
+```
+
+Dev automatycznie używa `noindex`. Preview ma `noindex, follow`, pustą mapę i nie reklamuje mapy w robots.txt.
+Przed publikacją produkcji należy ponownie wykonać zwykłe `npm run prepare:hosting`.
+
+Szczegóły: [techniczne SEO/GEO](docs/seo/2026-12-05/techniczne-seo-geo.md), [informacje wdrożeniowe](docs/profence-implementation.md).

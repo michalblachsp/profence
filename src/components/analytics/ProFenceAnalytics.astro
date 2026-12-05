@@ -12,9 +12,16 @@
  </div>
  <p id="pf-consent-status" role="status" aria-live="polite"></p>
 </aside>
-<nav class="pf-privacy-settings" aria-label="Prywatność i informacje prawne"><a href="/polityka-prywatnosci">Polityka prywatności</a><a href="/cookies">Polityka cookies</a><a href="/regulamin">Regulamin serwisu</a><button type="button" data-pf-cookie-settings aria-controls="pf-consent" aria-expanded="false">Ustawienia prywatności</button></nav>
 <script src="/profence/privacy.js" is:inline defer></script>
 <style>
 #pf-consent{position:fixed;z-index:10000;bottom:20px;left:20px;width:min(620px,calc(100% - 40px));max-height:85vh;overflow:auto;background:#fff;color:#0f2a43;border:1px solid #d5d9dc;border-radius:16px;padding:24px;box-shadow:0 6px 40px #0002;font:14px/1.6 Manrope,sans-serif}
-[hidden]{display:none!important}h2{font-size:20px;margin:0 0 8px}p{margin:8px 0}a{text-decoration:underline}.pf-consent-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pf-consent-actions button{flex:1;min-width:145px;border:1px solid #0f2a43;border-radius:8px;padding:11px 12px;cursor:pointer;background:white;color:#0f2a43;font-weight:600}#pf-consent-reject,#pf-consent-accept{background:#0f2a43;color:#fff}.pf-privacy-settings{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;padding:18px;background:#f8f6f2;font:12px/1.6 Manrope,sans-serif}.pf-privacy-settings button{cursor:pointer;text-decoration:underline;color:#0f2a43}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b27850;outline-offset:3px}label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid #ddd}input{width:20px;height:20px;flex-shrink:0;margin-top:4px;accent-color:#0f2a43}#pf-consent-options{margin-top:16px}#pf-consent-status:empty{display:none}@media print{#pf-consent,.pf-privacy-settings{display:none!important}}
+[hidden]{display:none!important}h2{font-size:20px;margin:0 0 8px}p{margin:8px 0}a{text-decoration:underline}.pf-consent-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pf-consent-actions button{flex:1;min-width:145px;border:1px solid #0f2a43;border-radius:8px;padding:11px 12px;cursor:pointer;background:white;color:#0f2a43;font-weight:600}#pf-consent-reject,#pf-consent-accept{background:#0f2a43;color:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b27850;outline-offset:3px}label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid #ddd}input{width:20px;height:20px;flex-shrink:0;margin-top:4px;accent-color:#0f2a43}#pf-consent-options{margin-top:16px}#pf-consent-status:empty{display:none}@media print{#pf-consent{display:none!important}}
+@media(max-width:480px){
+#pf-consent{left:12px;bottom:12px;width:calc(100% - 24px);padding:16px;font-size:12px;line-height:1.5;border-radius:12px}
+#pf-consent h2{font-size:17px;margin-bottom:6px}
+.pf-consent-actions{gap:6px;margin-top:12px}
+.pf-consent-actions button{min-width:0;min-height:44px;padding:8px 6px;font-size:11px}
+#pf-consent-options .pf-consent-actions{flex-wrap:wrap}
+#pf-consent-options .pf-consent-actions button{min-width:120px}
+}
 </style>

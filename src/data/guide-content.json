@@ -3,7 +3,6 @@
     "slug": "ogrodzenia-kompozytowe-wady-i-zalety",
     "title": "Ogrodzenia kompozytowe — wady i zalety. Co sprawdzić przed zakupem?",
     "category": "Materiał",
-    "image": "255ec.png",
     "description": "Wygląd drewna, wybór powierzchni i modułowa budowa. Sprawdź również ograniczenia WPC, zanim wybierzesz ogrodzenie.",
     "summary": "WPC warto rozważyć, jeśli chcesz dobrać kolor i fakturę do domu oraz zbudować ogrodzenie z elementów jednego systemu. O wyborze powinny decydować konkretny profil, warunki montażu i sposób pielęgnacji.",
     "sections": [
@@ -45,13 +44,13 @@
       }
     ],
     "minutes": 3,
-    "wordCount": 370
+    "wordCount": 370,
+    "sourceNote": ""
   },
   {
     "slug": "jak-zrobic-ogrodzenie-z-deski-kompozytowej",
     "title": "Jak zrobić ogrodzenie z deski kompozytowej? Elementy systemu i etapy montażu",
     "category": "Montaż",
-    "image": "a4a9e.png",
     "description": "Od szkicu odcinków po kompletne przęsło. Poznaj elementy ProFence i kolejność przygotowania montażu.",
     "summary": "Zacznij od podziału ogrodzenia na odcinki i doboru mocowania słupków. Dopiero do uzgodnionego układu dobieraj deski, listwy oraz pozostałe części systemu.",
     "sections": [
@@ -88,13 +87,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 372
+    "wordCount": 372,
+    "sourceNote": ""
   },
   {
     "slug": "co-obejmuje-wycena-ogrodzenia",
     "title": "Ile kosztuje ogrodzenie kompozytowe? Przykładowa wycena 25, 50 i 100 metrów",
     "category": "Wycena",
-    "image": "47c2e.png",
     "description": "Porównaj szacunki dla pełnego F-02 o wysokości 160 cm. Zobacz, jak długość ogrodzenia i sposób dostawy wpływają na cenę.",
     "summary": "Cena za metr zależy od konfiguracji i wielkości dostawy. Poniżej porównujemy ten sam model przy trzech długościach, osobno pokazując dostawę indywidualną i warunkową dostawę łączoną.",
     "sections": [
@@ -137,13 +136,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 373
+    "wordCount": 373,
+    "sourceNote": ""
   },
   {
     "slug": "kompozyt-czy-lite-drewno",
     "title": "Kompozyt czy lite drewno? Jak wybrać materiał na ogrodzenie",
     "category": "Materiał",
-    "image": "3d19a.png",
     "description": "Porównaj wygląd, pielęgnację i sposób budowy. Wybierz ogrodzenie dopasowane do domu i tego, jak chcesz o nie dbać.",
     "summary": "Kompozyt daje wybór powtarzalnego koloru i powierzchni w ramach systemu. Lite drewno ma indywidualny rysunek. W obu przypadkach liczą się właściwy produkt, montaż i zasady pielęgnacji.",
     "sections": [
@@ -195,13 +194,13 @@
       }
     ],
     "minutes": 3,
-    "wordCount": 395
+    "wordCount": 395,
+    "sourceNote": ""
   },
   {
     "slug": "montaz-na-betonie-czy-w-gruncie",
     "title": "Montaż ogrodzenia na betonie czy w gruncie — który sposób wybrać?",
     "category": "Montaż",
-    "image": "a4a9e.png",
     "description": "Masz gotowy murek czy zaczynasz od pustej działki? Porównaj dwa sposoby osadzenia słupków ProFence.",
     "summary": "Wybór zależy od podłoża, konstrukcji i planowanego ogrodzenia. Na odpowiednim betonie stosuje się stopę z kotwami; w gruncie — dłuższy słupek osadzony w betonowym fundamencie.",
     "sections": [
@@ -238,13 +237,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 302
+    "wordCount": 302,
+    "sourceNote": ""
   },
   {
     "slug": "jak-zmierzyc-ogrodzenie",
     "title": "Jak zmierzyć ogrodzenie do wyceny? Szkic działki, narożniki, furtka i brama",
     "category": "Wycena",
-    "image": "56c92.png",
     "description": "Przygotuj prosty szkic i zestawienie odcinków. Dzięki temu łatwiej porównać konfiguracje i uniknąć podwójnego liczenia otworów.",
     "summary": "Do wstępnej wyceny podaj długości samych przęseł, planowaną wysokość i osobno wymiary otworów na furtkę oraz bramę. Każdy odcinek między narożnikami zapisz oddzielnie.",
     "sections": [
@@ -281,13 +280,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 343
+    "wordCount": 343,
+    "sourceNote": ""
   },
   {
     "slug": "jak-dopasowac-kolor-ogrodzenia",
     "title": "Jak dopasować kolor ogrodzenia do elewacji, okien i tarasu?",
     "category": "Kolory i faktury",
-    "image": "ac57a.png",
     "description": "Brąz, szarość czy grafit? Dobierz odcień do otoczenia i sprawdź go na próbce, zanim zamówisz cały system.",
     "summary": "Zacznij od stałych elementów posesji: elewacji, stolarki i nawierzchni. Następnie wybierz kilka odcieni ogrodzenia i porównaj je w świetle dziennym przy domu.",
     "sections": [
@@ -324,13 +323,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 339
+    "wordCount": 339,
+    "sourceNote": ""
   },
   {
     "slug": "piec-powierzchni-desek-wpc",
     "title": "Ryflowana, gładka czy słój 3D? Jak wybrać powierzchnię desek WPC",
     "category": "Kolory i faktury",
-    "image": "8dbe6.png",
     "description": "Poznaj pięć powierzchni z katalogu ProFence. Porównaj rytm, rysunek i efekt na całym przęśle.",
     "summary": "Powierzchnia zmienia charakter ogrodzenia nawet przy podobnym kolorze. Wybieraj ją razem z modelem i profilem, a dostępność wariantu potwierdź przed zamówieniem.",
     "sections": [
@@ -367,13 +366,13 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 307
+    "wordCount": 307,
+    "sourceNote": ""
   },
   {
     "slug": "deski-wspolwytlaczane",
     "title": "Deski współwytłaczane — co daje warstwa ochronna ogrodzenia WPC?",
     "category": "Materiał",
-    "image": "255ec.png",
     "description": "Rdzeń, zewnętrzna powłoka i powierzchnia deski. Wyjaśniamy, co oznacza współwytłaczanie i o co zapytać przy zakupie.",
     "summary": "Współwytłaczana deska ma rdzeń WPC i dodatkową warstwę ochronną. W katalogu ProFence producent przypisuje tej powłoce większą odporność na plamy i łatwiejszą pielęgnację.",
     "sections": [
@@ -410,6 +409,197 @@
     ],
     "sources": [],
     "minutes": 3,
-    "wordCount": 339
+    "wordCount": 339,
+    "sourceNote": ""
+  },
+  {
+    "slug": "sztachety-kompozytowe-czy-gotowe-przesla",
+    "title": "Sztachety kompozytowe czy gotowe przęsła — czym się różnią?",
+    "category": "Materiał",
+    "description": "Pionowe sztachety i poziome wypełnienie między słupkami to różne konstrukcje. Sprawdź, co porównywać i co powinno znaleźć się w zestawie.",
+    "summary": "Najpierw wybierz układ i stopień osłonięcia, a potem porównaj kompletne zestawy. Cena jednej sztachety nie odpowiada cenie całego przęsła, a określenie „gotowe przęsło” nie zawsze oznacza element dostarczany w całości.",
+    "sections": [
+      {
+        "id": "roznice",
+        "title": "Sztacheta, deska i przęsło — co właściwie kupujesz?",
+        "html": "<p>Sztacheta jest pojedynczym elementem wypełnienia. W pionowym ogrodzeniu powtarza się wzdłuż poprzecznych elementów konstrukcji. Przęsło oznacza odcinek ogrodzenia pomiędzy słupkami. Może zawierać pionowe sztachety lub deski układane poziomo.</p><p>W katalogu MacroTech pokazano zarówno pionowy układ na podkonstrukcji aluminiowej, jak i poziome systemy pełne oraz z prześwitami. Samo słowo „kompozytowe” opisuje materiał wypełnienia — nie mówi, jak będzie zbudowane ogrodzenie ani co obejmuje cena.</p>",
+        "kind": ""
+      },
+      {
+        "id": "sztachety",
+        "title": "Jak zbudowane jest ogrodzenie ze sztachet?",
+        "html": "<p>Katalogowy wariant pionowy wykorzystuje profile WPC o przekroju 115 × 10 mm oraz cztery aluminiowe elementy podkonstrukcji. Na ilustracji widać pionowy rytm wypełnienia i prześwity. To konkretny przykład systemu producenta, a nie uniwersalny rozstaw mocowań dla każdego płotu.</p><p>Przy zamówieniu trzeba ustalić liczbę i długość sztachet, konstrukcję nośną, słupki oraz sposób mocowania. Jeżeli chcesz wykorzystać istniejącą konstrukcję, prześlij jej zdjęcia i wymiary. Możliwość zastosowania nowego wypełnienia wymaga oceny; podobny wygląd profilu nie potwierdza zgodności.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowe sztachety WPC z prześwitami na aluminiowej podkonstrukcji\" loading=\"lazy\" /><figcaption>Przykład producenta MacroTech: pionowe wypełnienie na podkonstrukcji. Przekrój profilu pokazano na pełnej stronie katalogu. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-24.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "kind": ""
+      },
+      {
+        "id": "przesla",
+        "title": "Co oznacza system przęseł poziomych?",
+        "html": "<p>W poziomym systemie deski tworzą wypełnienie pomiędzy słupkami. Wariant pełny zamyka tę płaszczyznę, a wariant z prześwitami pozostawia odstępy. Katalog pokazuje osobne przekroje profili i akcesoria dla poszczególnych rozwiązań.</p><p>Przed zakupem sprawdź, czy otrzymasz złożony element, czy komplet do montażu na miejscu. Poproś o listę desek, słupków, listew, zaślepek i mocowań. Zobacz też <a href=\"/poradnik/jak-zrobic-ogrodzenie-z-deski-kompozytowej\">schemat elementów systemu ogrodzeniowego</a>.</p>",
+        "kind": ""
+      },
+      {
+        "id": "porownanie",
+        "title": "Jak uczciwie porównać obie oferty?",
+        "html": "<ul><li><strong>Ten sam odcinek:</strong> porównaj jednakową długość i wysokość ogrodzenia.</li><li><strong>Podobna prywatność:</strong> pełne wypełnienie i szerokie prześwity dają inny efekt.</li><li><strong>Pełen zakres:</strong> uwzględnij konstrukcję, słupki, mocowania i wykończenie.</li><li><strong>Zakres dostawy:</strong> sprawdź, co wymaga złożenia i czy montaż jest w cenie.</li><li><strong>Wejście i wjazd:</strong> policz furtkę i bramę oddzielnie.</li></ul><p>Nie mnożysz jedynie ceny pojedynczej deski przez długość posesji. Narożniki, zakończenia i podział na odcinki wpływają na zestawienie elementów. W <a href=\"/poradnik/co-obejmuje-wycena-ogrodzenia\">poradniku o cenie</a> pokazujemy, jak czytać szacunkową wycenę całego układu.</p>",
+        "kind": ""
+      },
+      {
+        "id": "wybor",
+        "title": "Który wariant wybrać do swojej posesji?",
+        "html": "<p>Pionowe sztachety warto rozważyć, gdy zależy Ci na wyraźnym rytmie i prześwitach. Poziomy system pełny pozwala uzyskać bardziej zamkniętą płaszczyznę. Kierunek desek nie przesądza jednak o prywatności — równie istotne są wysokość, przerwy i widok pod kątem.</p><p>Do zapytania dołącz szkic, długości odcinków, planowaną wysokość oraz zdjęcie wybranego wariantu. Dopisz, czy budujesz całe ogrodzenie od początku. <a href=\"/kontakt\">Pomożemy zestawić elementy</a> i potwierdzimy, które rozwiązanie jest dostępne w ProFence.</p>",
+        "kind": ""
+      }
+    ],
+    "sources": [],
+    "sourceNote": "Podstawa produktowa: katalog MacroTech, strony PDF 17–24 (schemat sztachet: strona drukowana 19). Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "minutes": 3,
+    "wordCount": 351
+  },
+  {
+    "slug": "furtka-kompozytowa-jak-dobrac",
+    "title": "Furtka kompozytowa — jak dobrać ją do ogrodzenia?",
+    "category": "Montaż",
+    "description": "Wypełnienie to tylko część furtki. Sprawdź ramę, słupki, zawiasy, zamek i wymiary potrzebne do przygotowania oferty.",
+    "summary": "Dobrze dobrana furtka pasuje do przęseł i wygodnie obsługuje codzienną drogę do domu. W zamówieniu trzeba określić zarówno wygląd, jak i światło przejścia, kierunek otwierania oraz wyposażenie.",
+    "sections": [
+      {
+        "id": "budowa",
+        "title": "Z czego składa się furtka kompozytowa?",
+        "html": "<p>WPC tworzy wypełnienie skrzydła, natomiast rama, zawiasy i słupki pełnią odrębne funkcje konstrukcyjne. Katalog MacroTech pokazuje aluminiowe słupki i ramę, panele WPC, zawiasy, narożniki łączące elementy ramy, śruby oraz zamek. Dlatego przy porównaniu ofert warto sprawdzić cały zestaw, a nie tylko kolor desek.</p><p>Rysunek producenta pomaga nazwać elementy, ale nie jest listą wyposażenia każdej oferty. Przed zamówieniem potwierdzamy zakres konkretnej konfiguracji: co jest w komplecie, jakie okucia zastosowano i jakie prace pozostają po stronie montażu.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/wicket.webp\" alt=\"Furtka MacroTech z ramą, słupkami i wypełnieniem WPC\" loading=\"lazy\" /><figcaption>Furtka z katalogu MacroTech. Schemat elementów jest dostępny na pełnej stronie katalogu. Wyposażenie zamówienia wymaga potwierdzenia. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-26.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "kind": ""
+      },
+      {
+        "id": "wymiary",
+        "title": "Wymiar skrzydła a światło przejścia",
+        "html": "<p>Światło przejścia, odległość między słupkami i szerokość skrzydła to różne wymiary. Okucia oraz wymagane luzy zajmują miejsce. Zapis „furtka 90 cm” bez doprecyzowania może więc oznaczać coś innego dla klienta i wykonawcy.</p><p>Katalog podaje wariant nominalny 1,8 × 0,9 m i możliwość wykonania innych wymiarów. Nie traktuj tych liczb jako potwierdzonego światła przejścia ani wymiaru gotowego otworu. W zapytaniu podaj oczekiwane przejście, a szczegóły potwierdź na rysunku wybranej furtki.</p>",
+        "kind": ""
+      },
+      {
+        "id": "otwieranie",
+        "title": "Zaplanuj codzienną drogę do domu",
+        "html": "<p>Na szkicu zaznacz stronę posesji, położenie zawiasów i łuk otwierania. Samo określenie „lewa” lub „prawa” bywa niejednoznaczne, jeśli druga osoba patrzy na furtkę z przeciwnej strony. Strzałka na rysunku usuwa tę wątpliwość.</p><p>Sprawdź, czy skrzydło nie będzie kolidować ze stopniem, roślinami, zaparkowanym autem lub inną częścią ogrodzenia. Jeżeli przeprowadzasz tędy rower albo wózek, uwzględnij to przy ustalaniu przejścia. Różnice poziomów i nachylenie nawierzchni pokaż na zdjęciach wykonawcy.</p>",
+        "kind": ""
+      },
+      {
+        "id": "wyposazenie",
+        "title": "Zamek, klamka i kontrola dostępu",
+        "html": "<p>Ustal, jak chcesz korzystać z furtki: otwierać ją kluczem, przyciskiem z domu czy w połączeniu z domofonem. Elektrozaczep, samozamykacz i inne dodatki wymagają sprawdzenia zgodności z ramą i okuciami. Obecność zamka na katalogowym schemacie nie potwierdza tych funkcji.</p><p>Jeśli planujesz zasilanie lub przewody sterujące, zgłoś to przed przygotowaniem słupków i nawierzchni. Zakres wyposażenia i prowadzenie instalacji powinny być uzgodnione z wykonawcą, zanim powstaną elementy utrudniające późniejsze prace.</p>",
+        "kind": ""
+      },
+      {
+        "id": "wyglad",
+        "title": "Jak zachować spójność z przęsłami?",
+        "html": "<p>Porównaj kolor i fakturę desek, kolor ramy, kierunek wypełnienia oraz wysokość górnej krawędzi. Ta sama nazwa koloru nie zastępuje potwierdzenia profilu i powierzchni. Rama furtki pozostaje widoczna, dlatego uwzględnij ją razem ze słupkami w zestawieniu kolorystycznym.</p><p>Pomocne będą <a href=\"/poradnik/jak-dopasowac-kolor-ogrodzenia\">wskazówki dotyczące kolorów</a> i <a href=\"/poradnik/ogrodzenie-poziome-czy-pionowe\">porównanie układu poziomego i pionowego</a>.</p>",
+        "kind": ""
+      },
+      {
+        "id": "wycena",
+        "title": "Co przesłać do wyceny furtki?",
+        "html": "<ul><li>Szkic wejścia z wymiarami i planowaną wysokością.</li><li>Oczekiwane światło przejścia oraz informację o istniejących słupkach.</li><li>Kierunek otwierania zaznaczony strzałką.</li><li>Zdjęcia podłoża, wejścia i połączenia z ogrodzeniem.</li><li>Wybrany kolor, powierzchnię i układ wypełnienia.</li><li>Oczekiwany sposób zamykania i dodatki.</li></ul><p><a href=\"/kontakt\">Prześlij informacje o wejściu</a>. Dobierzemy wariant do wyceny i potwierdzimy jego wymiary oraz wyposażenie przed zamówieniem.</p>",
+        "kind": ""
+      }
+    ],
+    "sources": [],
+    "sourceNote": "Podstawa produktowa: katalog MacroTech, strona PDF 26, strona drukowana 21. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "minutes": 3,
+    "wordCount": 392
+  },
+  {
+    "slug": "brama-przesuwna-wpc-co-ustalic-przed-wycena",
+    "title": "Brama przesuwna z wypełnieniem WPC — co ustalić przed wyceną?",
+    "category": "Montaż",
+    "description": "Światło wjazdu, miejsce na odsuw, rama i automatyka. Zbierz dane, dzięki którym oferta na bramę będzie dotyczyć Twojej posesji.",
+    "summary": "Zdjęcie bramy pozwala wybrać styl, ale do wyceny potrzebny jest również szkic wjazdu. Wymiary konstrukcji, sposób prowadzenia, napęd i przygotowanie podłoża ustala się dla konkretnego rozwiązania.",
+    "sections": [
+      {
+        "id": "katalog",
+        "title": "Jaką bramę pokazuje katalog MacroTech?",
+        "html": "<p>Producent prezentuje przesuwną bramę z wypełnieniem WPC, w której pełna dolna część łączy się z poziomymi prześwitami u góry. Wskazuje profile 90 × 20 mm i 160 × 20 mm oraz możliwość dopasowania specyfikacji. W opisie ramy wymienia wariant ocynkowany lub aluminiowy.</p><p>To podstawa do rozmowy o wyglądzie i konstrukcji. Katalog nie potwierdza jednak wyposażenia każdej bramy ProFence ani parametrów konkretnego napędu. Materiał ramy, sposób prowadzenia i zakres automatyki powinny być zapisane w ofercie.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/catalog/sliding-gate.webp\" alt=\"Brama przesuwna MacroTech z pełnym wypełnieniem WPC i prześwitami w górnej części\" loading=\"lazy\" /><figcaption>Przykład bramy producenta MacroTech. Zdjęcie nie określa kompletnego zakresu dostawy ani wymagań montażowych. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-25.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "kind": ""
+      },
+      {
+        "id": "pomiar",
+        "title": "Zmierz wjazd i miejsce na odsuw",
+        "html": "<p>Na początek podaj oczekiwane światło wjazdu, czyli szerokość przejazdu przy otwartej bramie, oraz planowaną wysokość. Osobno zaznacz dostępną przestrzeń po stronie, w którą ma przesuwać się skrzydło. Nie utożsamiaj szerokości przejazdu z całkowitą długością konstrukcji.</p><p>Na szkicu umieść słupki, furtkę, narożniki i przeszkody. Pokaż zdjęcia całego wjazdu z obu stron. Wymaganą długość odsuwu i wymiary elementów konstrukcyjnych potwierdza się dla wybranego systemu — nie wyznaczamy ich z proporcji zdjęcia w katalogu.</p>",
+        "kind": ""
+      },
+      {
+        "id": "podloze",
+        "title": "Prowadzenie bramy i przygotowanie podłoża",
+        "html": "<p>Przed pracami ziemnymi trzeba ustalić, jak brama będzie podparta i prowadzona. Rozwiązanie z szyną i rozwiązanie samonośne mają różne wymagania konstrukcyjne. Sam katalogowy opis „brama przesuwna” nie wystarcza do wyboru fundamentu ani przygotowania nawierzchni.</p><p>Prześlij informacje o istniejących fundamentach, nawierzchni, spadkach terenu i instalacjach przy wjeździe. Rysunki montażowe oraz zalecenia dla konkretnej konstrukcji powinny poprzedzać wykonanie fundamentu. Nie podajemy jednej głębokości betonowania odpowiedniej dla każdej działki.</p>",
+        "kind": ""
+      },
+      {
+        "id": "automatyka",
+        "title": "Co ustalić w sprawie napędu?",
+        "html": "<p>Opisz przewidywany sposób użytkowania: wjazd do domu jednorodzinnego czy częściej używany wjazd wspólny. Dopisz, jak chcesz otwierać bramę i czy ma współpracować z domofonem lub innym systemem sterowania.</p><p>Dobór napędu wymaga danych gotowej konstrukcji i zaleceń jej producenta. Poproś o wskazanie modelu urządzenia, elementów zabezpieczających, sposobu awaryjnego otwierania oraz zakresu instalacji i uruchomienia. Nie zakładaj, że określenie „elektryczna” oznacza komplet tych elementów w cenie.</p>",
+        "kind": ""
+      },
+      {
+        "id": "oferta",
+        "title": "Jak porównać dwie wyceny bramy?",
+        "html": "<ul><li><strong>Konstrukcja:</strong> materiał i wykończenie ramy, wymiary oraz sposób prowadzenia.</li><li><strong>Wypełnienie:</strong> profile WPC, kolor, powierzchnia i układ prześwitów.</li><li><strong>Wyposażenie:</strong> napęd, sterowanie, zabezpieczenia i akcesoria wymienione z nazwy.</li><li><strong>Prace:</strong> fundament, instalacja elektryczna, montaż i uruchomienie.</li><li><strong>Dostawa:</strong> transport, rozładunek i warunki dostępu do posesji.</li><li><strong>Obsługa:</strong> dokumentacja, gwarancja i zasady serwisowania.</li></ul><p>Brama jest osobną pozycją wyceny. Szacunek za metr przęseł w <a href=\"/kalkulator\">kalkulatorze ogrodzenia</a> nie określa ceny kompletnego wjazdu.</p>",
+        "kind": ""
+      },
+      {
+        "id": "zapytanie",
+        "title": "Przygotuj jedno kompletne zapytanie",
+        "html": "<p>Zbierz szkic z szerokością wjazdu i miejscem na odsuw, oczekiwaną wysokość, zdjęcia podłoża oraz wzór wypełnienia. Dodaj miejscowość dostawy, sposób użytkowania i oczekiwania dotyczące sterowania. Zaznacz, które elementy już istnieją, a które mają wejść do nowej oferty.</p><p>Jeśli planujesz osobną furtkę, sprawdź też <a href=\"/poradnik/furtka-kompozytowa-jak-dobrac\">poradnik jej doboru</a>. <a href=\"/kontakt\">Prześlij materiały do ProFence</a> — potwierdzimy dostępny wariant i zakres wyceny bramy.</p>",
+        "kind": ""
+      }
+    ],
+    "sources": [],
+    "sourceNote": "Podstawa produktowa: katalog MacroTech, strona PDF 25, strona drukowana 20. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "minutes": 3,
+    "wordCount": 411
+  },
+  {
+    "slug": "ogrodzenie-poziome-czy-pionowe",
+    "title": "Ogrodzenie poziome czy pionowe — jak dopasować układ do domu?",
+    "category": "Kolory i faktury",
+    "description": "Porównaj rytm desek, prześwity i połączenie z wejściem. Zobacz, jak ocenić oba układy na swojej posesji.",
+    "summary": "Kierunek wypełnienia wpływa na wygląd ogrodzenia, ale nie przesądza o jego prywatności ani trwałości. Wybierz układ razem z wysokością, odstępami, kolorem i konstrukcją konkretnego systemu.",
+    "sections": [
+      {
+        "id": "poziomy",
+        "title": "Jak wygląda ogrodzenie poziome?",
+        "html": "<p>Poziome deski prowadzą wzrok wzdłuż linii ogrodzenia. W pełnym wariancie tworzą wyraźną płaszczyznę, a w układzie z prześwitami — powtarzające się pasy. W katalogu MacroTech znajdziesz oba rozwiązania, więc można porównać nie tylko kierunek, lecz również sposób wypełnienia przęsła.</p><p>Oceń ten układ przy dłuższych liniach elewacji, zadaszeniu i krawędzi tarasu. Jest to wskazówka kompozycyjna, a nie zasada mówiąca, że poziome deski pasują wyłącznie do nowoczesnego domu. O końcowym efekcie decydują też proporcje i kolor.</p>",
+        "kind": ""
+      },
+      {
+        "id": "pionowy",
+        "title": "Co zmienia pionowy układ sztachet?",
+        "html": "<p>Pionowe sztachety tworzą rytm kolejnych wąskich elementów. Katalog pokazuje taki wariant na aluminiowej podkonstrukcji, z odstępami pomiędzy profilami. W odbiorze wizualnym znaczenie ma zarówno szerokość sztachety, jak i widoczne za nią tło.</p><p>Porównaj ten rytm z podziałami okien, słupami przy wejściu lub pionowymi detalami elewacji. Nie musisz powtarzać każdego podziału domu w ogrodzeniu. Warto natomiast sprawdzić, czy zestawienie kilku różnych rytmów nie staje się zbyt intensywne.</p><figure class=\"ed-catalog-figure\"><img src=\"/profence/editorial/vertical.webp\" alt=\"Pionowy układ sztachet WPC na przykładzie ogrodzenia MacroTech\" loading=\"lazy\" /><figcaption>Pionowe sztachety w realizacji pokazanej przez producenta. Widoczne przerwy są częścią tego konkretnego wariantu. <a class=\"ed-catalog-link\" href=\"/brand/editorial/macrotech-24.webp\" target=\"_blank\" rel=\"noopener\">Zobacz pełną stronę katalogu i schemat ↗</a></figcaption></figure>",
+        "kind": ""
+      },
+      {
+        "id": "prywatnosc",
+        "title": "O prywatności decydują również prześwity",
+        "html": "<p>Ogrodzenie poziome nie musi być pełne, a sama pionowa orientacja nie określa stopnia osłonięcia. Przy porównaniu dwóch wzorów zwróć uwagę na wysokość, szerokość przerw i to, z jakiego miejsca patrzysz na ogród.</p><p>Sprawdź widok na wprost i pod kątem, szczególnie z chodnika, wjazdu oraz miejsca wypoczynku. Zdjęcie wykonane z jednej strony może nie pokazywać, jak prześwity działają z innej perspektywy. Do oceny wykorzystaj zdjęcia posesji z miejsc, w których rzeczywiście przebywają domownicy i przechodnie.</p>",
+        "kind": ""
+      },
+      {
+        "id": "konstrukcja",
+        "title": "Zmiana kierunku oznacza wybór odpowiedniego systemu",
+        "html": "<p>Nie traktuj pionowego wariantu jak poziomego przęsła obróconego o 90 stopni. Katalogowe rozwiązania mają różne profile i sposób podparcia. Zastosowanie desek, rozstaw konstrukcji i mocowanie muszą odpowiadać wybranemu systemowi.</p><p>Jeżeli wymieniasz wypełnienie istniejącego płotu, najpierw sprawdź możliwość wykorzystania jego konstrukcji. Różnice omawiamy w artykule <a href=\"/poradnik/sztachety-kompozytowe-czy-gotowe-przesla\">sztachety kompozytowe czy gotowe przęsła</a>. Wygląd i techniczną zgodność warto rozpatrywać razem.</p>",
+        "kind": ""
+      },
+      {
+        "id": "spojnosc",
+        "title": "Połącz przęsła z furtką, bramą i kolorem domu",
+        "html": "<p>Spójrz na cały front posesji: ogrodzenie, wejście i wjazd. Ustal, czy kierunek wypełnienia ma się powtarzać oraz jak będą wyglądały ramy i słupki. Dostępność wybranego układu w furtce lub bramie trzeba potwierdzić — zdjęcie przęsła nie określa automatycznie pozostałych elementów.</p><p>Do porównania wybierz jeden kolor i podobną wysokość obu wariantów. Dzięki temu łatwiej ocenisz sam kierunek, bez wpływu zupełnie innej kolorystyki. Następnie dobierz <a href=\"/poradnik/jak-dopasowac-kolor-ogrodzenia\">kolor do elewacji i stolarki</a> oraz sprawdź fakturę na próbce.</p>",
+        "kind": ""
+      },
+      {
+        "id": "decyzja",
+        "title": "Prosty sposób na podjęcie decyzji",
+        "html": "<ol><li>Zrób zdjęcie całego frontu posesji oraz widoku z tarasu.</li><li>Wybierz po jednym przykładzie układu poziomego i pionowego.</li><li>Zapisz oczekiwaną wysokość i stopień osłonięcia.</li><li>Uwzględnij furtkę, bramę i widoczne elementy konstrukcji.</li><li>Porównaj materiał na próbce i potwierdź dostępność konfiguracji.</li></ol><p>Jeżeli nadal wahasz się między wariantami, <a href=\"/kontakt\">prześlij zdjęcia i wybrane przykłady</a>. Pomożemy określić, jakie elementy należy uwzględnić w ofercie i które rozwiązania można zastosować na Twojej posesji.</p>",
+        "kind": ""
+      }
+    ],
+    "sources": [],
+    "sourceNote": "Podstawa produktowa: katalog MacroTech, strony PDF 17–24. Pokazane warianty i ilustracje pochodzą od producenta; dostępność oraz wyposażenie konfiguracji ProFence potwierdzamy przed zamówieniem.",
+    "minutes": 3,
+    "wordCount": 424
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "source": "../ogrodzenie-grafitowe.webp",
+  "method": "Central crop and downsize only; no generated content or upscaling",
+  "variants": [
+    {
+      "file": "assets/grafitowe/ogrodzenie-grafitowe-1200x628.jpg",
+      "width": 1200,
+      "height": 628,
+      "bytes": 126733
+    },
+    {
+      "file": "assets/grafitowe/ogrodzenie-grafitowe-600x314.jpg",
+      "width": 600,
+      "height": 314,
+      "bytes": 36677
+    },
+    {
+      "file": "assets/grafitowe/ogrodzenie-grafitowe-960x960.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 146707
+    },
+    {
+      "file": "assets/grafitowe/ogrodzenie-grafitowe-600x600.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 67809
+    },
+    {
+      "file": "assets/grafitowe/ogrodzenie-grafitowe-300x300.jpg",
+      "width": 300,
+      "height": 300,
+      "bytes": 19763
+    }
+  ]
+}

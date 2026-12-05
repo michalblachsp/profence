@@ -7,7 +7,7 @@ download: regulamin-serwisu
 
 ## 1. Usługodawca i zakres
 
-Usługodawcą serwisu ProFence pod adresem https://profence-lp.web.app jest SOFTWARE PARTNER sp. z o.o., ul. Klecińska 125, 54-413 Wrocław, KRS 0000889557, NIP 8943165368, REGON 388432121, kapitał zakładowy 22 000 zł. Sąd rejestrowy: Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy Krajowego Rejestru Sądowego.
+Usługodawcą serwisu ProFence pod adresem https://profence.pro jest SOFTWARE PARTNER sp. z o.o., ul. Klecińska 125, 54-413 Wrocław, KRS 0000889557, NIP 8943165368, REGON 388432121, kapitał zakładowy 22 000 zł. Sąd rejestrowy: Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy Krajowego Rejestru Sądowego.
 
 Kontakt: [m.blach@sppro.io](mailto:m.blach@sppro.io), telefon +48 607 268 457; adres do korespondencji i reklamacji — jak adres siedziby.
 

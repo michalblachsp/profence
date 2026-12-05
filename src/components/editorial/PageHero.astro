@@ -1,5 +1,6 @@
 ---
 import Header from '../layout/Header.astro';
+import Breadcrumb from '../shared/Breadcrumb.astro';
 import Icon from '../shared/FigmaIcon.astro';
 interface Props { label:string; article?:boolean; }
 const {label,article=false}=Astro.props;
@@ -8,6 +9,6 @@ const {label,article=false}=Astro.props;
 <Header overlay />
 <div class="ed-wave"><Icon src="/brand/editorial/850cb.svg" /></div>
 <div class:list={['pf-wrap ed-hero-inner',{'ed-narrow':article}]}>
-<nav class="ed-breadcrumb" aria-label="Ścieżka nawigacji"><a href="/">Strona główna</a><Icon src="/brand/editorial/4cc66.svg" />{article&&<><a href="/poradnik">Poradnik</a><Icon src="/brand/editorial/4cc66.svg" /></>}<span aria-current="page">{label}</span></nav>
+<Breadcrumb label={label} article={article} />
 <slot />
 </div></div>

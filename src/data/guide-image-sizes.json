@@ -1,0 +1,68 @@
+{
+  "/profence/hero.webp": {
+    "width": 1675,
+    "height": 992,
+    "src": "/profence/editorial/images/profence-hero-1600.webp",
+    "srcset": "/profence/editorial/images/profence-hero-480.webp 480w, /profence/editorial/images/profence-hero-960.webp 960w, /profence/editorial/images/profence-hero-1600.webp 1600w"
+  },
+  "/profence/fence-parts-hd.webp": {
+    "width": 1086,
+    "height": 1448,
+    "src": "/profence/editorial/images/profence-fence-parts-hd-1086.webp",
+    "srcset": "/profence/editorial/images/profence-fence-parts-hd-480.webp 480w, /profence/editorial/images/profence-fence-parts-hd-960.webp 960w, /profence/editorial/images/profence-fence-parts-hd-1086.webp 1086w"
+  },
+  "/brand/surfaces/f3e23.png": {
+    "width": 440,
+    "height": 587,
+    "src": "/profence/editorial/images/brand-surfaces-f3e23-440.webp",
+    "srcset": "/profence/editorial/images/brand-surfaces-f3e23-440.webp 440w"
+  },
+  "/brand/surfaces/eff0a.png": {
+    "width": 440,
+    "height": 587,
+    "src": "/profence/editorial/images/brand-surfaces-eff0a-440.webp",
+    "srcset": "/profence/editorial/images/brand-surfaces-eff0a-440.webp 440w"
+  },
+  "/brand/surfaces/43181.png": {
+    "width": 440,
+    "height": 587,
+    "src": "/profence/editorial/images/brand-surfaces-43181-440.webp",
+    "srcset": "/profence/editorial/images/brand-surfaces-43181-440.webp 440w"
+  },
+  "/brand/surfaces/a78ad.png": {
+    "width": 440,
+    "height": 587,
+    "src": "/profence/editorial/images/brand-surfaces-a78ad-440.webp",
+    "srcset": "/profence/editorial/images/brand-surfaces-a78ad-440.webp 440w"
+  },
+  "/brand/surfaces/e5c52.png": {
+    "width": 440,
+    "height": 587,
+    "src": "/profence/editorial/images/brand-surfaces-e5c52-440.webp",
+    "srcset": "/profence/editorial/images/brand-surfaces-e5c52-440.webp 440w"
+  },
+  "/profence/editorial/vertical.webp": {
+    "width": 1092,
+    "height": 817,
+    "src": "/profence/editorial/images/profence-editorial-vertical-1092.webp",
+    "srcset": "/profence/editorial/images/profence-editorial-vertical-480.webp 480w, /profence/editorial/images/profence-editorial-vertical-960.webp 960w, /profence/editorial/images/profence-editorial-vertical-1092.webp 1092w"
+  },
+  "/profence/catalog/wicket.webp": {
+    "width": 690,
+    "height": 1400,
+    "src": "/profence/editorial/images/profence-catalog-wicket-690.webp",
+    "srcset": "/profence/editorial/images/profence-catalog-wicket-480.webp 480w, /profence/editorial/images/profence-catalog-wicket-690.webp 690w"
+  },
+  "/profence/catalog/sliding-gate.webp": {
+    "width": 1400,
+    "height": 869,
+    "src": "/profence/editorial/images/profence-catalog-sliding-gate-1400.webp",
+    "srcset": "/profence/editorial/images/profence-catalog-sliding-gate-480.webp 480w, /profence/editorial/images/profence-catalog-sliding-gate-960.webp 960w, /profence/editorial/images/profence-catalog-sliding-gate-1400.webp 1400w"
+  },
+  "/profence/open.webp": {
+    "width": 1675,
+    "height": 990,
+    "src": "/profence/editorial/images/profence-open-1600.webp",
+    "srcset": "/profence/editorial/images/profence-open-480.webp 480w, /profence/editorial/images/profence-open-960.webp 960w, /profence/editorial/images/profence-open-1600.webp 1600w"
+  }
+}

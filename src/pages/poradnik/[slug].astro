@@ -1,10 +1,15 @@
 ---
+import { seoEnvironment } from '../../lib/seo-config';
+import { guideTitles } from '../../data/guide-seo';
+import { contentModified } from '../../lib/seo-routes';
 import Layout from '../../layouts/Layout.astro';
 import Footer from '../../components/layout/Footer.astro';
 import PageHero from '../../components/editorial/PageHero.astro';
 import GuideCTA from '../../components/editorial/GuideCTA.astro';
+import ArticleVisual from '../../components/editorial/ArticleVisual.astro';
 import ArticleCard from '../../components/editorial/ArticleCard.astro';
 import Icon from '../../components/shared/FigmaIcon.astro';
+import { profenceAuthor as author, authorSchema } from '../../data/profence-author';
 import {articles,featured} from '../../data/guide';
 import '../../styles/editorial.css';
 import PriceExamples from '../../components/editorial/PriceExamples.astro';
@@ -12,31 +17,54 @@ import MountingSection from '../../components/landing/MountingSection.astro';
 export function getStaticPaths(){return [featured,...articles].map(item=>({params:{slug:item.slug},props:{item}}));}
 const {item}=Astro.props;
 const primary=item.slug===featured.slug;
+// Only explanatory visuals belong in the article, after the relevant section copy.
+// Other covers remain thumbnails; existing product photos and mounting diagrams stay in place.
+const inlineVisualSections: Record<string,string> = {
+ 'jak-zmierzyc-ogrodzenie':'szkic',
+ 'jak-dopasowac-kolor-ogrodzenia':'paleta',
+ 'deski-wspolwytlaczane':'budowa',
+ 'sztachety-kompozytowe-czy-gotowe-przesla':'porownanie',
+ 'ogrodzenie-poziome-czy-pionowe':'prywatnosc',
+};
+const origin = seoEnvironment.siteUrl;
+const schema = {
+ '@type': 'Article', '@id': `${origin}/poradnik/${item.slug}#article`,
+ inLanguage: 'pl-PL', dateModified: contentModified,
+ headline: item.title, description: item.description,
+ mainEntityOfPage: new URL(`/poradnik/${item.slug}`, origin).href,
+ image: new URL(`/og/poradnik/${item.slug}.jpg`, origin).href,
+ author: authorSchema(origin),
+ publisher: { '@id': `${origin}/#organization` },
+};
 const contents=item.sections.map(section=>[section.id,section.title]);
 const all=[featured,...articles];
 const related=all.filter(article=>article.slug!==item.slug).sort((a,b)=>Number(b.category===item.category)-Number(a.category===item.category)).slice(0,3);
 
 ---
-<Layout title={`${item.title} | ProFence`} description={item.description}>
+<Layout title={`${guideTitles[item.slug] || item.title} | ProFence`} description={item.description} ogType="article" ogImage={`/og/poradnik/${item.slug}.jpg`} ogImageAlt={item.title} structuredData={[schema]}>
 <main id="main-content" class="ed-page ed-article">
-<PageHero label="Artykuł" article><span class="ed-tag">{item.category}</span><h1>{primary?<>Kompozyt czy lite drewno? <em>Jak wybrać materiał</em> na ogrodzenie</>:item.title}</h1><p class="ed-lead">{item.description}</p><div class="ed-author ed-author-top"><img src="/profence/contact.webp" width="44" height="44" alt="Michał Błach" /><div><strong>Michał Błach</strong><p>ProFence · {item.minutes} min czytania</p></div></div></PageHero>
-<img class="ed-article-cover" src={'/brand/editorial/'+(primary?'c9a7c.png':item.image)} alt={primary?'Ogrodzenie kompozytowe WPC przy tarasie':item.title} fetchpriority="high" />
-<div class="ed-article-layout"><aside class="ed-toc"><nav aria-label="Spis treści"><p class="eyebrow">W tym artykule</p><div>{contents.map(([id,title],i)=><a href={'#'+id} aria-current={i===0?'location':undefined}>{title}</a>)}</div></nav><a class="ed-toc-contact" href="/kontakt"><strong>Masz pytania?</strong><p>Pomożemy dobrać materiał do Twojego ogrodzenia.</p><span class="ed-read">Napisz do nas <Icon src="/brand/editorial/4c4e1.svg" /></span></a></aside>
+<PageHero label="Artykuł" article><span class="ed-tag">{item.category}</span><h1>{primary?<>Kompozyt czy lite drewno? <em>Jak wybrać materiał</em> na ogrodzenie</>:item.title}</h1><p class="ed-lead">{item.description}</p><div class="ed-author ed-author-top"><img src="/profence/contact.webp" width="44" height="44" alt="Michał Błach" /><div><strong><a href={author.path} rel="author">{author.displayName}</a></strong><p>ProFence · {item.minutes} min czytania · Aktualizacja: <time datetime={contentModified}>{new Intl.DateTimeFormat('pl-PL', {day:'numeric', month:'long', year:'numeric', timeZone:'Europe/Warsaw'}).format(new Date(contentModified+'T12:00:00+01:00'))}</time></p></div></div></PageHero>
+<div class="ed-article-layout"><aside class="ed-toc"><details class="ed-toc-details" open><summary>W tym artykule</summary><nav aria-label="Spis treści"><div>{contents.map(([id,title],i)=><a href={'#'+id} aria-current={i===0?'location':undefined}>{title}</a>)}</div></nav></details><a class="ed-toc-contact" href="/kontakt"><strong>Masz pytania?</strong><p>Pomożemy dobrać materiał do Twojego ogrodzenia.</p><span class="ed-read">Napisz do nas <Icon src="/brand/editorial/4c4e1.svg" /></span></a></aside>
 <article class="ed-prose">
 <div class="ed-article-summary"><p class="eyebrow">Najważniejsze przed wyborem</p><p>{item.summary}</p></div>
 {item.sections.map(section=><section id={section.id}><h2>{section.title}</h2><div class="ed-section-copy" set:html={section.html} />
+{inlineVisualSections[item.slug]===section.id&&<figure class="ed-inline-visual"><ArticleVisual visual={item.visual} /><figcaption>{item.visual.caption}</figcaption></figure>}
 {section.kind==='prices'&&<PriceExamples />}
 {section.kind==='parts'&&<figure class="ed-parts-figure"><img src="/profence/fence-parts-hd.webp" alt="Poglądowy schemat elementów przęsła pełnego: deski, słupki i listwy systemowe" loading="lazy" width="1086" height="1448"/><figcaption>Schemat poglądowy budowy. Lista elementów i wymiary bazowe pochodzą z katalogu ProFence.</figcaption></figure>}
-{section.kind==='mounting'&&<div class="ed-mounting"><MountingSection /></div>}
-{section.kind==='texture'&&<figure><img src="/brand/editorial/ddb3f.png" alt="Zbliżenie powierzchni deski kompozytowej" loading="lazy"/><figcaption>Powierzchnię i kolor warto ocenić na fizycznej próbce.</figcaption></figure>}
+{section.kind==='mounting'&&<div class="ed-mounting"><MountingSection article /></div>}
+{section.kind==='texture'&&<figure class="ed-texture-figure"><img src="/brand/editorial/ddb3f.png" alt="Zbliżenie powierzchni deski kompozytowej" loading="lazy"/><figcaption>Powierzchnię i kolor warto ocenić na fizycznej próbce.</figcaption></figure>}
 {section.kind==='surfaces'&&<div class="ed-surface-examples">{[['Ryflowana','f3e23'],['Gładka','eff0a'],['Słój 3D','43181'],['Szczotkowana','a78ad'],['Słój drewna','e5c52']].map(([label,image])=><figure><img src={`/brand/surfaces/${image}.png`} alt={label+' — powierzchnia deski WPC'} loading="lazy"/><figcaption>{label}</figcaption></figure>)}</div>}
 </section>)}
-<section class="ed-sources" aria-label="Źródła i podstawa opracowania"><h2>Źródła i podstawa opracowania</h2><p>Opracowanie ProFence, 5 grudnia 2026. Budowę systemu, warianty i powierzchnie opisano na podstawie katalogu ProFence.{item.slug==='co-obejmuje-wycena-ogrodzenia'?' Przykładowe kwoty obliczono z modelu budżetowego używanego w kalkulatorze ProFence.':''}</p>{item.sources.length>0&&<><ul>{item.sources.map(source=><li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul><p>Materiały innych producentów służą wyjaśnieniu zagadnień ogólnych. Ich parametry i gwarancje nie są deklaracjami dotyczącymi produktów ProFence.</p></>}</section>
-<div class="ed-author ed-author-card"><img src="/profence/contact.webp" width="64" height="64" alt="Michał Błach" loading="lazy" /><div><h3>Michał Błach</h3><p>ProFence</p><p>Pomogę dobrać wariant oraz zebrać informacje potrzebne do oferty.</p><div class="ed-author-links"><a href="tel:+48607268457"><Icon src="/brand/editorial/c7f99.svg" />+48 607 268 457</a><a href="mailto:m.blach@sppro.io">m.blach@sppro.io</a></div></div></div>
+<section class="ed-sources" aria-label="Źródła i podstawa opracowania"><h2>Źródła i podstawa opracowania</h2><p>Opracowanie ProFence, 5 grudnia 2026. {item.sourceNote || 'Budowę systemu, warianty i powierzchnie opisano na podstawie katalogu ProFence.'}{item.slug==='co-obejmuje-wycena-ogrodzenia'?' Przykładowe kwoty obliczono z modelu budżetowego używanego w kalkulatorze ProFence.':''}</p>{item.sources.length>0&&<><ul>{item.sources.map(source=><li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul><p>Materiały innych producentów służą wyjaśnieniu zagadnień ogólnych. Ich parametry i gwarancje nie są deklaracjami dotyczącymi produktów ProFence.</p></>}</section>
+<div class="ed-author ed-author-card"><img src="/profence/contact.webp" width="64" height="64" alt="Michał Błach" loading="lazy" /><div><h3><a href={author.path} rel="author">{author.displayName}</a></h3><p>Autor poradnika ProFence</p><p>{author.description}</p><p><a href={author.path}>Poznaj autora →</a></p><div class="ed-author-links"><a href="tel:+48607268457"><Icon src="/brand/editorial/c7f99.svg" />+48 607 268 457</a><a href="mailto:m.blach@sppro.io">m.blach@sppro.io</a></div></div></div>
 </article></div>
 <div class="ed-article-cta"><GuideCTA article /></div><section class="ed-related"><div class="pf-wrap"><div class="ed-list-title"><h2>Czytaj dalej</h2><a class="ed-read" href="/poradnik">Wszystkie artykuły <Icon src="/brand/editorial/4c4e1.svg" /></a></div><div class="ed-cards">{related.map(article=><ArticleCard item={article} compact />)}</div></div></section>
 </main><Footer /></Layout>
 <script>
+const toc=document.querySelector<HTMLDetailsElement>('.ed-toc-details');
+const smallScreen=matchMedia('(max-width:760px)');
+const updateToc=()=>{if(toc)toc.open=!smallScreen.matches;};
+updateToc();smallScreen.addEventListener('change',updateToc);
 const links=document.querySelectorAll<HTMLAnchorElement>('.ed-toc nav a');const sections=document.querySelectorAll('.ed-prose>section');
 const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(!visible)return;links.forEach(link=>{if(link.hash==='#'+visible.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});},{rootMargin:'-10% 0px -65% 0px',threshold:0});sections.forEach(section=>observer.observe(section));
 </script>

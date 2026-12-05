@@ -1,6 +1,6 @@
 ## 1. Kto odpowiada za stronę
 
-Serwis ProFence prowadzi SOFTWARE PARTNER sp. z o.o., ul. Klecińska 125, 54-413 Wrocław, KRS 0000889557, NIP 8943165368. Kontakt: [m.blach@sppro.io](mailto:m.blach@sppro.io). Dokument dotyczy https://profence-lp.web.app. Informacje o danych i prawach użytkownika są w [polityce prywatności](/polityka-prywatnosci).
+Serwis ProFence prowadzi SOFTWARE PARTNER sp. z o.o., ul. Klecińska 125, 54-413 Wrocław, KRS 0000889557, NIP 8943165368. Kontakt: [m.blach@sppro.io](mailto:m.blach@sppro.io). Dokument dotyczy https://profence.pro. Informacje o danych i prawach użytkownika są w [polityce prywatności](/polityka-prywatnosci).
 
 ## 2. Jakie technologie wykorzystujemy
 

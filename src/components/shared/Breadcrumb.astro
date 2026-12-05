@@ -1,0 +1,19 @@
+---
+import Icon from './FigmaIcon.astro';
+import { seoEnvironment } from '../../lib/seo-config';
+import { breadcrumbSchema } from '../../lib/structured-data';
+import { serializeJsonLd } from '../../lib/site-config.mjs';
+interface Props { label: string; article?: boolean; }
+const { label, article = false } = Astro.props;
+const items = [{ name: 'Strona główna', path: '/' }, ...(article ? [{ name: 'Poradnik', path: '/poradnik' }] : []), { name: label, path: Astro.url.pathname }];
+---
+<script type="application/ld+json" set:html={serializeJsonLd({'@context': 'https://schema.org', ...breadcrumbSchema(items, seoEnvironment.siteUrl)})} />
+<nav class="pf-breadcrumb" aria-label="Ścieżka nawigacji">
+ <a href="/">Strona główna</a><Icon src="/brand/editorial/4cc66.svg" />
+ {article && <><a href="/poradnik">Poradnik</a><Icon src="/brand/editorial/4cc66.svg" /></>}
+ <span aria-current="page">{label}</span>
+</nav>
+<style>
+.pf-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:8px; color:#ffffff99; font-size:14px; line-height:20px; margin-bottom:40px; }
+.pf-breadcrumb a:hover { color:white; text-decoration:underline; text-underline-offset:3px; }
+</style>

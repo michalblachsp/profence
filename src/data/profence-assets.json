@@ -1,7 +1,8 @@
 {
-  "488": {
-    "imgImg": "/brand/landing/31a5b.svg",
-    "imgImg1": "/brand/landing/af2b1.svg"
+  "52": {
+    "imgOgrodzenieMieszane": "/brand/landing/c7a75.png",
+    "imgOgrodzeniePionowe": "/brand/landing/295ef.png",
+    "imgImg2": "/brand/landing/ff6e0.svg"
   },
   "328": {
     "imgImg": "/brand/landing/3a68c.svg",
@@ -9,61 +10,14 @@
     "imgImg2": "/brand/landing/731a6.svg"
   },
   "28": {
-    "imgOgrodzenieKompozytoweWpcPrzyNowoczesnymDomuZOgrodem": "/brand/landing/6066f.png",
-    "imgVector": "/brand/landing/577c0.svg",
-    "imgImg": "/brand/landing/267a2.svg"
+    "imgVector": "/brand/landing/577c0.svg"
   },
-  "128": {
-    "imgImg": "/brand/landing/d495d.svg",
-    "imgImg1": "/brand/landing/2d715.svg",
-    "imgImg2": "/brand/landing/717a6.svg",
-    "imgImg3": "/brand/landing/a8f35.svg"
-  },
-  "172": {
-    "imgImg": "/brand/landing/11124.svg",
-    "imgImg1": "/brand/landing/c005a.svg",
-    "imgImg2": "/brand/landing/c5c2a.svg",
-    "imgImg3": "/brand/landing/b1e29.svg"
-  },
-  "367": {
-    "imgPelnaOslonaPrzyTarasie": "/brand/landing/27bab.png",
-    "imgOgrodzenieZPrzeswitamiPrzyOgrodzie": "/brand/landing/5c62c.png",
-    "imgPolaczenieDesekISlupka": "/brand/landing/04f44.png",
-    "imgFakturaDeskiWSwietleDziennym": "/brand/landing/7b082.png"
+  "488": {
+    "imgImg1": "/brand/landing/af2b1.svg",
+    "imgImg": "/brand/landing/31a5b.svg"
   },
   "604": {
-    "imgSvg": "/brand/landing/ffa9c.svg",
     "imgImg": "/brand/landing/96678.svg",
     "imgImg1": "/brand/landing/906cf.svg"
-  },
-  "406": {
-    "imgImg": "/brand/landing/e4935.svg"
-  },
-  "52": {
-    "imgOgrodzeniePelne": "/brand/landing/c0a32.png",
-    "imgOgrodzenieZPrzeswitami": "/brand/landing/97c73.png",
-    "imgOgrodzenieMieszane": "/brand/landing/c7a75.png",
-    "imgOgrodzeniePionowe": "/brand/landing/295ef.png",
-    "imgImg": "/brand/landing/4c4e1.svg",
-    "imgImg1": "/brand/landing/8b8d1.svg",
-    "imgImg2": "/brand/landing/ff6e0.svg"
-  },
-  "545": {
-    "imgVector": "/brand/landing/577c0.svg",
-    "imgImg": "/brand/landing/f7824.svg"
-  },
-  "237": {
-    "imgFurtkaZDesekWpc": "/brand/landing/5a2e5.png",
-    "imgBramaPrzesuwnaZDesekWpc": "/brand/landing/dda16.png"
-  },
-  "442": {
-    "imgMichalBlach": "/brand/landing/cc461.png",
-    "imgImg": "/brand/landing/c7f99.svg",
-    "imgImg1": "/brand/landing/136c7.svg",
-    "imgImg2": "/brand/landing/8a36e.svg",
-    "imgSvg": "/brand/landing/e5ae1.svg"
-  },
-  "3": {
-    "imgSvg": "/brand/landing/16531.svg"
   }
 }

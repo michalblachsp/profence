@@ -7,6 +7,5 @@
 - Publiczna polityka prywatności dostępna przez stopkę; dane spółki i wersja dokumentu widoczne.
 - GA4: retencja zdarzeń 2 miesiące; retencja użytkowników zmieniona z 14 na 2 miesiące, automatyczny reset po aktywności wyłączony i zapisany. Panel informuje o zastosowaniu zmian po 24 godzinach.
 - Wcześniejsza weryfikacja integracji: GA4 realtime zarejestrował użytkownika/odsłonę, Clarity pokazało użytkownika online. Obecne testy nie stanowią dowodu dostarczenia każdego nowego zdarzenia do raportów historycznych.
-- Dowody wizualne: output/analytics-verification/consent-live.jpg, ga4-retention.jpg, ga4-live.jpg.
 
 Ograniczenia: testy nie audytują wewnętrznych systemów dostawców ani rzeczywistej realizacji procedur w spółce. Nie potwierdzono indywidualnych umów kont pocztowych i chmurowych. Zgody są zapisane lokalnie, bez centralnego rejestru. Wysyłka zapytań następuje w programie pocztowym, więc zdarzenie inquiry_prepared nie potwierdza wysłania wiadomości. Wewnętrzne dokumenty pozostają poza hostingiem.

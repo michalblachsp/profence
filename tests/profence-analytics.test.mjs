@@ -37,3 +37,6 @@ test('campaign, URL, event parameters exclude personal payloads',()=>{
  a.window.profenceTrack('inquiry_prepared',{form_id:'contact',email:'private@example.com'});const event=a.window.dataLayer.at(-1);assert.equal(event[1],'inquiry_prepared');assert.deepEqual(Object.keys(event[2]),['form_id']);
  const count=a.window.dataLayer.length;a.window.profenceTrack('generate_lead',{email:'private@example.com'});assert.equal(a.window.dataLayer.length,count);
 });
+test('production custom domain enables consented analytics',()=>{
+ for(const host of ['profence.pro','www.profence.pro'])assert.equal(boot(saved(true,true),host).scripts.length,2);
+});

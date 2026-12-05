@@ -5,19 +5,28 @@ import assets from "../../data/profence-assets.json";
 ---
 <footer class="pf-footer" data-figma-node="4:604">
  <div class="pf-wrap footer-grid">
-  <div><Brand dark /><p class="brand-description">ProFence — ogrodzenia kompozytowe WPC, furtki i bramy. Dobierz system do swojego domu, ogrodu lub inwestycji.</p></div>
-  <nav aria-label="Nawigacja w stopce"><h2>Nawigacja</h2><a href="/#modele">Modele ogrodzeń</a><a href="/#bramy">Bramy i furtki</a><a href="/dla-inwestorow">Dla inwestorów</a><a href="/poradnik">Poradnik</a><a href="/kontakt">Kontakt</a></nav>
-  <div><h2>Kontakt</h2><a class="footer-contact" href="tel:+48607268457"><Icon src={assets['604'].imgImg} />+48 607 268 457</a><a class="footer-contact" href="mailto:m.blach@sppro.io"><Icon src={assets['604'].imgImg1} />m.blach@sppro.io</a><p>Michał Błach<br />ProFence</p></div>
+  <div><Brand dark /><p class="brand-description">Ogrodzenia kompozytowe WPC, furtki i bramy. Dobierz system do swojego domu, ogrodu lub inwestycji.</p><a class="pf-button caramel footer-cta" href="/kalkulator">Wyceń ogrodzenie</a></div>
+  <nav aria-label="Oferta w stopce"><h2>Oferta</h2><a href="/#model-tab-0">Ogrodzenia pełne</a><a href="/#model-tab-1">Ogrodzenia z prześwitami</a><a href="/#model-tab-2">Ogrodzenia mieszane</a><a href="/#model-tab-3">Ogrodzenia pionowe</a><a href="/#bramy">Furtki i bramy</a><a href="/dla-inwestorow">Dla inwestorów</a></nav>
+  <nav aria-label="Informacje przed zakupem"><h2>Przed zakupem</h2><a href="/kalkulator">Kalkulator wyceny</a><a href="/poradnik/jak-zmierzyc-ogrodzenie">Jak zmierzyć ogrodzenie</a><a href="/#proces">Dostawa i terminy</a><a href="/poradnik/montaz-na-betonie-czy-w-gruncie">Montaż i podłoże</a><a href="/#kolory">Kolory i wzornik</a><a href="/poradnik">Poradnik</a></nav>
+  <div><h2>Kontakt</h2><a class="footer-contact" href="tel:+48607268457"><Icon src={assets['604'].imgImg} />+48 607 268 457</a><a class="footer-contact" href="mailto:m.blach@sppro.io"><Icon src={assets['604'].imgImg1} />m.blach@sppro.io</a><a class="footer-contact" href="/kontakt">Kontakt z doradcą</a><p>Michał Błach · ProFence</p><p class="footer-company">Serwis prowadzi<br /><strong>SOFTWARE PARTNER sp. z o.o.</strong><br />ul. Klecińska 125<br />54-413 Wrocław<br />NIP: 8943165368<br />KRS: 0000889557</p><details class="footer-register"><summary>Pełne dane firmy</summary><p>REGON: 388432121<br />Kapitał zakładowy: 22 000 zł<br />Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu, VI Wydział Gospodarczy Krajowego Rejestru Sądowego.</p></details></div>
  </div>
- <div class="footer-bottom"><div class="pf-wrap"><span>© {new Date().getFullYear()} ProFence</span><a href="mailto:m.blach@sppro.io">Zapytaj o warunki sprzedaży</a></div></div>
+ <div class="pf-wrap footer-estimate"><p>Kalkulator przedstawia orientacyjny koszt. Ostateczną cenę, zakres i termin dostawy potwierdzamy w indywidualnej ofercie.</p></div>
+ <div class="footer-bottom"><div class="pf-wrap"><span>© {new Date().getFullYear()} ProFence</span><nav aria-label="Prywatność i informacje prawne"><a href="/polityka-prywatnosci">Polityka prywatności</a><a href="/cookies">Polityka cookies</a><button type="button" data-pf-cookie-settings aria-controls="pf-consent" aria-expanded="false">Ustawienia cookies</button><a href="/regulamin">Regulamin serwisu</a></nav></div></div>
 </footer>
 <style>
 .pf-footer { background:#0a1f33; color:#ffffffb3; }
-.footer-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:40px; padding-block:56px; }
+.footer-grid { display:grid; grid-template-columns:1.2fr 1fr 1fr 1.3fr; gap:32px; padding-block:56px 32px; }
 .pf-footer h2 { color:white; font-size:14px; line-height:20px; font-weight:700; letter-spacing:0; margin-bottom:16px; }
 .pf-footer p { font-size:14px; line-height:24px; margin-top:20px; }.brand-description { max-width:320px; }
-.pf-footer nav a { display:block; font-size:14px; line-height:20px; margin-bottom:8px; }
+.footer-grid nav a { display:block; font-size:14px; line-height:22px; margin-bottom:12px; }
 .footer-contact { display:flex; align-items:center; gap:8px; font-size:14px; margin-bottom:12px; }
-.footer-bottom { border-top:1px solid #ffffff1a; padding-block:20px; font-size:12px; line-height:16px; color:#ffffff80; }.footer-bottom>div { display:flex; justify-content:space-between; gap:24px; }
-@media(max-width:700px) { .footer-grid { grid-template-columns:1fr; gap:32px; }.footer-bottom>div { flex-wrap:wrap; } }
+.footer-cta {margin-top:24px;}.footer-contact{overflow-wrap:anywhere;}.footer-contact :global(img){flex-shrink:0;}.footer-company strong{color:white;font-weight:600;}.footer-register{margin-top:12px;font-size:13px;line-height:22px;}.footer-register summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px;}.footer-register p{margin-top:12px;font-size:13px;line-height:22px;}.footer-estimate{padding-bottom:28px;}.footer-estimate p{margin:0;font-size:12px;line-height:20px;max-width:760px;}
+.footer-bottom { border-top:1px solid #ffffff1a; padding-block:20px; font-size:12px; line-height:20px; color:#ffffffb3; }.footer-bottom>div { display:flex; justify-content:space-between; gap:24px; }.footer-bottom nav{display:flex;flex-wrap:wrap;gap:12px 24px;}.footer-bottom button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;}.pf-footer a:hover,.footer-bottom button:hover{color:white;text-decoration:underline;text-underline-offset:4px;}.pf-footer :is(a,button,summary):focus-visible{outline:3px solid #d5a77d;outline-offset:4px;}.footer-cta:hover{color:#0f2a43!important;}
+@media(max-width:1100px) { .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; } }
+@media(max-width:600px) { .footer-grid { grid-template-columns:1fr; gap:32px; padding-top:40px; }.footer-bottom>div { flex-direction:column; }.footer-bottom nav{gap:16px 24px;} }
+@media(max-width:1100px), (pointer:coarse) {
+ .footer-grid nav a,.footer-contact,.footer-register summary,.footer-bottom :is(a,button) { min-height:44px; display:flex; align-items:center; }
+ .footer-grid nav a,.footer-contact { margin-bottom:4px; }
+ .footer-bottom nav { gap:4px 24px; }
+}
 </style>

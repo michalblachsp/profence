@@ -1,0 +1,168 @@
+{
+  "state": "LOCAL_DRAFT_NOT_CREATED",
+  "account": "198-869-7211",
+  "account_name": "SPP Sp. z o.o.",
+  "account_and_poland_confirmed": true,
+  "name": "ProFence | Search | Panelowe i WPC | PL",
+  "daily_budget_pln": 50,
+  "currency_verification_required": true,
+  "type": "SEARCH",
+  "location": "Polska",
+  "location_matching": "PRESENCE",
+  "language": "pl",
+  "networks": {
+    "google_search": true,
+    "search_partners": false,
+    "display": false
+  },
+  "bidding_proposal": "MAXIMIZE_CLICKS",
+  "max_cpc_pln_proposal": 3,
+  "bidding_note": "Początkowy limit testowy, nie wynik prognozy CPC. Brak danych Planera.",
+  "schedule": "24/7",
+  "end_date": null,
+  "keyword_match_types": [
+    "EXACT",
+    "PHRASE"
+  ],
+  "negative_match_type": "PHRASE",
+  "negative_keywords": [
+    "2d",
+    "3d",
+    "siatka",
+    "druciane",
+    "druciany",
+    "używane",
+    "używany",
+    "oddam",
+    "za darmo",
+    "praca",
+    "castorama",
+    "leroy merlin",
+    "obi",
+    "allegro",
+    "olx",
+    "sztachety",
+    "deski tarasowe",
+    "jak zrobić",
+    "siatki",
+    "drut",
+    "drutu",
+    "drucianych",
+    "fi4",
+    "fi5",
+    "fi 4",
+    "fi 5",
+    "obejmy",
+    "obejma",
+    "taśma ogrodzeniowa",
+    "taśmy ogrodzeniowe"
+  ],
+  "url_suffix": "utm_source=google&utm_medium=cpc&utm_campaign=profence_wpc_pl&utm_content={adgroupid}&utm_term={keyword}",
+  "ad_groups": [
+    {
+      "name": "Ogrodzenia panelowe — WPC",
+      "keywords": [
+        "ogrodzenia panelowe",
+        "ogrodzenie panelowe",
+        "ogrodzenia panelowe pełne",
+        "ogrodzenie panelowe pełne",
+        "ogrodzenia panelowe nowoczesne"
+      ],
+      "keyword_match_types": [
+        "EXACT",
+        "PHRASE"
+      ],
+      "url": "https://profence.pro/ogrodzenia-panelowe",
+      "headlines": [
+        "Ogrodzenia panelowe WPC",
+        "Pełne panele kompozytowe",
+        "Ogrodzenie panelowe do domu",
+        "ProFence – wybierz model",
+        "Dobierz układ i kolor",
+        "Zapytaj o wycenę ogrodzenia",
+        "Osłoń swój ogród i taras",
+        "Furtki i bramy do ogrodzenia"
+      ],
+      "descriptions": [
+        "Poznaj ogrodzenia panelowe z desek WPC. Wybierz układ pełny, z prześwitami lub mieszany.",
+        "Szukasz osłony ogrodu? Dobierz panele kompozytowe do posesji i zapytaj o wycenę.",
+        "Podaj długość i wysokość ogrodzenia. Przygotujemy wstępną ofertę na wybrany zestaw."
+      ],
+      "pin_headline_1": "Ogrodzenia panelowe WPC"
+    },
+    {
+      "name": "Ogrodzenia kompozytowe WPC",
+      "keywords": [
+        "ogrodzenie kompozytowe",
+        "ogrodzenia kompozytowe",
+        "ogrodzenia wpc",
+        "ogrodzenie kompozytowe wpc",
+        "ogrodzenia panelowe kompozytowe",
+        "panele ogrodzeniowe kompozytowe"
+      ],
+      "url": "https://profence.pro/",
+      "headlines": [
+        "Ogrodzenia kompozytowe WPC",
+        "ProFence – ogrodzenia WPC",
+        "Ogrodzenie do Twojej posesji",
+        "Pełne przęsła kompozytowe",
+        "Wybierz układ i kolor",
+        "Zapytaj o wycenę ogrodzenia",
+        "Furtki i bramy do ogrodzenia",
+        "Zobacz modele ProFence"
+      ],
+      "descriptions": [
+        "Poznaj modułowe ogrodzenia kompozytowe WPC. Dobierz układ i kolor do swojej posesji.",
+        "Podaj wymiary ogrodzenia. Przygotujemy wstępną ofertę dopasowaną do konfiguracji.",
+        "Planujesz także furtkę lub bramę? Omów z nami elementy swojego ogrodzenia."
+      ]
+    },
+    {
+      "name": "Cena i wycena WPC",
+      "keywords": [
+        "ogrodzenie kompozytowe cena",
+        "ogrodzenia kompozytowe cena"
+      ],
+      "url": "https://profence.pro/kalkulator",
+      "headlines": [
+        "Wyceń ogrodzenie kompozytowe",
+        "Kalkulator ogrodzenia WPC",
+        "ProFence – zapytaj o ofertę",
+        "Dobierz długość i wysokość",
+        "Wybierz model ogrodzenia",
+        "Poznaj koszt konfiguracji"
+      ],
+      "descriptions": [
+        "Skonfiguruj ogrodzenie WPC i przygotuj zapytanie o wycenę. Zacznij od wymiarów.",
+        "Cena zależy od modelu, wymiarów i zakresu zestawu. Szczegóły ustalimy w ofercie.",
+        "Dobierz układ, kolor oraz wysokość. Sprawdź dostępne możliwości w ProFence."
+      ]
+    }
+  ],
+  "assets": [
+    "assets/grafitowe/ogrodzenie-grafitowe-1200x628.jpg",
+    "assets/grafitowe/ogrodzenie-grafitowe-600x314.jpg",
+    "assets/grafitowe/ogrodzenie-grafitowe-960x960.jpg",
+    "assets/grafitowe/ogrodzenie-grafitowe-600x600.jpg",
+    "assets/grafitowe/ogrodzenie-grafitowe-300x300.jpg"
+  ],
+  "launch_blockers": [
+    "Supermetrics Google Ads NOT_AUTHENTICATED; wymagana autoryzacja przed utworzeniem kampanii."
+  ],
+  "measurement_note": "Formularze mailto nie potwierdzają wysłania zapytania. Nie traktować przygotowania wiadomości jako pozyskanego leada.",
+  "selected_image": "ogrodzenie-grafitowe",
+  "budget_note": "Łącznie 50 PLN/dzień dla całej kampanii; grupy nie mają osobnych budżetów. Bez zwiększenia wydatków.",
+  "launch_checks": [
+    "Odnowić autoryzację Google Ads",
+    "Sprawdzić walutę, płatności i istniejące kampanie",
+    "Przypiąć nagłówek Ogrodzenia panelowe WPC na pozycji 1 w grupie panelowej"
+  ],
+  "landing_page_verified": {
+    "url": "https://profence.pro/ogrodzenia-panelowe",
+    "status": 200,
+    "https": true,
+    "indexable": true,
+    "sitemap": true,
+    "date": "2026-12-05"
+  }
+}

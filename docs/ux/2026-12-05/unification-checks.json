@@ -1,0 +1,5238 @@
+{
+  "groups": [
+    {
+      "width": 320,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    },
+    {
+      "width": 390,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    },
+    {
+      "width": 768,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    },
+    {
+      "width": 1101,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "headerVariants": 1,
+      "navVariants": 1,
+      "footerVariants": 1,
+      "menuVariants": 1,
+      "issues": []
+    }
+  ],
+  "all": [
+    {
+      "width": 320,
+      "path": "/",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/kontakt",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/kalkulator",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/cookies",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/regulamin",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 320,
+      "path": "/404",
+      "header": {
+        "x": 20,
+        "width": 280,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 173.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 280,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 280,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/kontakt",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/kalkulator",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/cookies",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/regulamin",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "path": "/404",
+      "header": {
+        "x": 20,
+        "width": 350,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 243.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 350,
+        "height": 648.5,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "32px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 350,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/kontakt",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/kalkulator",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/cookies",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/regulamin",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 768,
+      "path": "/404",
+      "header": {
+        "x": 20,
+        "width": 728,
+        "height": 72,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 20,
+        "width": 621.546875,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 0,
+        "width": 0,
+        "height": 0,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 20,
+        "width": 728,
+        "height": 295,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false,
+      "menu": {
+        "x": 20,
+        "width": 728,
+        "height": 348,
+        "overflow": false
+      }
+    },
+    {
+      "width": 1101,
+      "path": "/",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/kontakt",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/kalkulator",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/cookies",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/regulamin",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1101,
+      "path": "/404",
+      "header": {
+        "x": 40,
+        "width": 1021,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 40,
+        "width": 210.78125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 278.78125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 893.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 40,
+        "width": 1021,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/kontakt",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/kalkulator",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/cookies",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/regulamin",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/404",
+      "header": {
+        "x": 120,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 120,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 448.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1152.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 120,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/dla-inwestorow",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/kontakt",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/kalkulator",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/kompozyt-czy-lite-drewno",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/montaz-na-betonie-czy-w-gruncie",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/jak-dopasowac-kolor-ogrodzenia",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/piec-powierzchni-desek-wpc",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/jak-zmierzyc-ogrodzenie",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/deski-wspolwytlaczane",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/poradnik/co-obejmuje-wycena-ogrodzenia",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/polityka-prywatnosci",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/cookies",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/regulamin",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "path": "/404",
+      "header": {
+        "x": 360,
+        "width": 1200,
+        "height": 80,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "28px"
+      },
+      "brand": {
+        "x": 360,
+        "width": 300.28125,
+        "height": 36,
+        "fontSize": "24px",
+        "fontWeight": "800",
+        "lineHeight": "32px",
+        "gap": "8px"
+      },
+      "nav": {
+        "x": 688.28125,
+        "width": 543.4375,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "gap": "32px"
+      },
+      "quote": {
+        "x": 1392.703125,
+        "width": 167.296875,
+        "height": 44,
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "gap": "8px"
+      },
+      "footer": {
+        "x": 360,
+        "width": 1200,
+        "height": 288,
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "gap": "40px"
+      },
+      "footerCount": 1,
+      "overflow": false
+    }
+  ]
+}

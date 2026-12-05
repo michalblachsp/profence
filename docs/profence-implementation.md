@@ -13,8 +13,8 @@
 - Responsive menu, section navigation, FAQ accordion, optional form fields, model preselection, gate selection, full-size gallery image links.
 - Form validates input and prepares a mailto message addressed to m.blach@sppro.io. It does NOT send mail, save leads or claim successful submission. User must send the prepared message in their email client.
 - Dedicated investor page at /dla-inwestorow.
-- ProFence has dedicated consent-gated GA4 and Clarity analytics in the shared Layout; no analytics or API calls to Usterka.
-- Indexing remains disabled unless production SEO environment and domain are explicitly configured.
+- ProFence has dedicated consent-gated GA4 and Clarity analytics in the shared Layout.
+- Production builds use the confirmed canonical domain https://profence.pro and allow indexing. Development and explicit SEO_ENV=preview builds remain noindex. See docs/seo/2026-12-05/techniczne-seo-geo.md.
 
 ## Intentional differences / work remaining before launch
 
@@ -22,7 +22,6 @@
 - Undefined installation and warranty promises replaced by neutral wording requiring individual confirmation.
 - Source design form expanded into real accessible controls; transparent mailto explanation replaces simulated server submission.
 - Product CTAs currently select a model in the quote form. Full model catalog pages remain future work.
-- Other pages, scripts, SEO helpers and tests inherited from Usterka remain in the copied scaffold, outside the redesigned home/investor pages. They must be removed or adapted before launch; do not publish the copied sitemap or legacy pages.
 
 
 ## Updated first two sections (Figma 10:652)
@@ -43,7 +42,7 @@ The bottom home quote form was removed. Quote links now go to `/kalkulator`; mod
 
 - GA4 account SPProducts (377238613), property ProFence (567389009), web stream 16482332395, measurement ID `G-F8EKWQ3239`. Reporting timezone Poland; currency PLN. Industry Home & Garden; initial company-size setup assumption 1–10 employees.
 - Clarity project ProFence: `zo15jk1b3x`, https://clarity.microsoft.com/projects/view/zo15jk1b3x/dashboard.
-- Website stream: https://profence-lp.web.app. Tags run only on profence-lp.web.app and profence-lp.firebaseapp.com; update the allowlist when moving to a custom domain.
+- Original website stream: https://profence-lp.web.app. Tags allow profence.pro, www.profence.pro and the two Firebase aliases after consent. Update the GA4 stream URL in the provider console after the domain migration.
 - `src/components/analytics/ProFenceAnalytics.astro` loads both providers only after explicit analytics consent. Advertising consent stays denied. The choice lasts 180 days; the footer settings button allows withdrawal, which clears first-party analytics cookies and reloads without tags.
 - GA4 collects page views and enabled enhanced scroll/video/download events; automatic outbound links, site search and form interactions are disabled. `contact_click` includes only phone/email category. Mailto preparation is not reported as a successful lead. Explicit page location/referrer omit query strings.
 - Clarity masks forms using `data-clarity-mask`. No form values are sent as custom events.

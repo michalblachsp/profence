@@ -18,3 +18,24 @@ Weryfikacja:
 - Obejrzano zrzuty desktopowe oraz mobilne próbki układu. To przegląd ekspercki i techniczny, nie gwarancja braku każdego możliwego błędu ani test na fizycznych urządzeniach.
 
 Zmiany lokalne; nie wykonano publikacji. Wyniki szczegółowe: layout-checks.json.
+
+## Unifikacja wspólnych elementów
+
+- Wspólny nagłówek: 80 px desktop / 72 px mobile, stałe odstępy nawigacji, grubość i interlinia tekstu, jednakowy przycisk. Jasny i ciemny wariant różnią się kolorami, nie geometrią.
+- Aktywna pozycja menu ma podkreślenie bez zmiany wysokości lub przesunięcia tekstu; usunięto lokalny wyjątek inwestorski.
+- Menu mobilne ma jednolite odstępy, rozmiary i aktywne pozycje.
+- Kalkulator korzysta z tej samej stopki co pozostałe strony; usunięto osobny wariant i jego CSS.
+- Wspólny komponent Breadcrumb dla kalkulatora, kontaktu, poradnika i artykułów. Ujednolicone odstępy początku hero kalkulatora.
+- CTA nagłówka na stronie inwestorów prowadzi na /kontakt.
+
+Sprawdzenie 16 widoków przy 6 szerokościach (320–1920 px): identyczna geometria nagłówka, menu i stopki w obrębie każdej szerokości, jeden wspólny footer na stronę, bez poziomego przepełnienia. Szczegóły: unification-checks.json. Build i kontrola typów przeszły. Nie publikowano zmian.
+
+## Kontrast CTA i zdjęcia bram — dodatkowa korekta
+
+- Zastąpiono przezroczyste CTA na ciemnych sekcjach białym wypełnieniem i granatowym tekstem, również w hero i przy kontakcie z doradcą. Dodano dwukolorowy fokus wspólnych przycisków.
+- Przyciemniono tekst karmelowych CTA bez zmiany koloru marki. Poprawiono kontrast małych nadtytułów na granacie, metadanych i spisu treści poradnika, opisów pomocniczych, numerów kroków oraz podpisów Maple/Gray.
+- Wzmocniono obramowanie przycisku zmniejszania liczby furtek.
+- Zdjęcia w sekcji bram i furtek: brak poziomego powiększenia i przesunięcia; object-fit:contain, pełny obraz, pole 4:3. Potwierdzone na desktopie i telefonie.
+- Po zmianach skontrolowano 18 aktualnych widoków przy 390, 768 i 1440 px: brak przepełnienia dokumentu, uszkodzonych obrazów, kotwic i ścieżek wewnętrznych.
+- Dodatkowo sprawdzono 62 widoczne CTA w stanie hover na 6 reprezentatywnych stronach przy 1440/390 px: kontrast tekstu co najmniej 4,5:1, brak uciętych etykiet i przesłaniania środka przycisku.
+- Odczyt kontrastu CSS dotyczy jednolitych teł; numery na schematach SVG i teksty na zdjęciach wymagają oceny wizualnej, więc zostały wyłączone z automatycznej oceny kolorów. Nie jest to pełny audyt zgodności WCAG.
